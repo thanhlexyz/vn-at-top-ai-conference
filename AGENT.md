@@ -60,7 +60,7 @@ Do not stop at a passing build: say what changed in numbers, and anything uncert
 |---|---|
 | `backend/data/csv/roster.csv` | everyone considered: `approved` (`yes` on the site, `no` checked and left off with the reason in `notes`, empty = waiting), name forms, institution, `rank` (as on OpenReview), `vn_since`, `openreview_ids`, `homepage`, `pages`, `to_confirm`, `notes`, `slug`, `name_vi`, `role`, `role_vi`, `role_source`, `page_note`, `page_note_vi`. CRLF line endings; edit with Python `csv`, never `sed` (fields with commas break). |
 | `backend/data/csv/review.csv` | uncertain matches; the build appends rows, a human answer goes in `decision` (`yes`/`no`) with a dated `note`. |
-| `backend/data/csv/self_reported.csv` | papers from professors' pages, co-authors' pages and announcements; `track` is `main` or `findings`. |
+| `backend/data/csv/self_reported.csv` | papers from professors' pages, co-authors' pages and announcements; `track` is `main` or `findings`. `coauthors` in the paper's order; the professor is shown last (tracked people are professors, usually the last author) unless their own name is in `coauthors`, which then gives their place (the maintainer's rule, 2026-12-02). |
 | `backend/data/csv/affiliations.csv` | per-author affiliations read from the PDF where a list prints none (`fetch_affiliations.py`, each row checked by hand, `checked=yes`). |
 | `backend/data/csv/affiliation_fixes.csv` | one author's affiliation as the paper prints it, where the list differs (virtual sites copy author profiles). |
 | `backend/data/csv/images.csv` | photos and logos, with source page and a dated note. |
