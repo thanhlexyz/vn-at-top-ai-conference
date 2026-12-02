@@ -29311,8 +29311,8 @@
   "name": "AAAI",
   "full_name": "AAAI Conference on Artificial Intelligence",
   "rejections": "none",
-  "accepted": 27,
-  "own_page": 2,
+  "accepted": 28,
+  "own_page": 3,
   "official": 25,
   "venues": {
    "iclr": {
@@ -29396,13 +29396,13 @@
     "official": 0
    },
    "aaai": {
-    "accepted": 27,
+    "accepted": 28,
     "rejected": 0,
     "withdrawn": 0,
     "desk_rejected": 0,
     "not_accepted": 0,
-    "submitted": 27,
-    "own_page": 2,
+    "submitted": 28,
+    "own_page": 3,
     "official": 25
    },
    "ijcai": {
@@ -30809,13 +30809,13 @@
       "provisional": false
      },
      "aaai": {
-      "accepted": 2,
+      "accepted": 3,
       "rejected": 0,
       "withdrawn": 0,
       "desk_rejected": 0,
       "not_accepted": 0,
-      "submitted": 2,
-      "own_page": 2,
+      "submitted": 3,
+      "own_page": 3,
       "official": 0,
       "available": false,
       "held": true,
@@ -30874,8 +30874,8 @@
       "provisional": false
      }
     },
-    "accepted": 2,
-    "own_page": 2,
+    "accepted": 3,
+    "own_page": 3,
     "official": 0,
     "rejected_estimated": 4
    }
@@ -30923,6 +30923,49 @@
      }
     ],
     "id": "aaai2027-amode-action-grounded-motion-decomposition-for-efficient-vis"
+   },
+   {
+    "year": 2027,
+    "venue": "aaai",
+    "venue_name": "AAAI",
+    "title": "PGE-SAM: Prompt-Guided Feature Enhancement for Interactive Segmentation under Degradation",
+    "ai_key": "aaai-2027-pgesampromptguidedfeatureenhancementfori",
+    "url": "",
+    "status": "accepted",
+    "status_label": "accepted",
+    "pres": "",
+    "authors": "Duc-Trong Le, Tuan-Duc Nguyen, Tuan Anh Mai",
+    "match": "listed on a screenshot of the AAAI 2027 OpenReview page; not in the official list yet",
+    "note": "",
+    "reason": "",
+    "later": "",
+    "unofficial": true,
+    "workshop": "",
+    "potential": false,
+    "professors": [
+     {
+      "slug": "duc-trong-le",
+      "name": "Duc-Trong Le",
+      "name_vi": "Lê Đức Trọng"
+     }
+    ],
+    "reviews": "",
+    "sub_id": "",
+    "author_links": [
+     {
+      "name": "Duc-Trong Le",
+      "slug": "duc-trong-le"
+     },
+     {
+      "name": "Tuan-Duc Nguyen",
+      "slug": ""
+     },
+     {
+      "name": "Tuan Anh Mai",
+      "slug": ""
+     }
+    ],
+    "id": "aaai2027-pge-sam-prompt-guided-feature-enhancement-for-interactive-se"
    },
    {
     "year": 2027,
@@ -32288,13 +32331,13 @@
   "rejected_estimated": 48,
   "acceptance_rate": 33,
   "recent": {
-   "accepted": 2,
+   "accepted": 3,
    "rejected": 0,
    "withdrawn": 0,
    "desk_rejected": 0,
    "not_accepted": 0,
-   "submitted": 2,
-   "own_page": 2,
+   "submitted": 3,
+   "own_page": 3,
    "official": 0,
    "rejected_estimated": 4,
    "acceptance_rate": 36,
@@ -32303,7 +32346,7 @@
   },
   "reported_rate": 21,
   "reported_detail": "11727 / 56264 (2020–2025)",
-  "ratio": "2.8",
+  "ratio": "2.7",
   "chart": {
    "en": "<svg class=\"chart\" viewBox=\"0 0 640 300\" role=\"img\" aria-label=\"Papers accepted and rejected per year at AAAI\"><rect class=\"acc\" x=\"40\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"58\" y=\"18\">Accepted</text><rect class=\"est\" x=\"121.2\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"139.2\" y=\"18\">Rejected, estimated</text><line class=\"axis\" x1=\"40\" y1=\"270.0\" x2=\"628\" y2=\"270.0\"/><text class=\"tick\" x=\"34\" y=\"274.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"40\" y1=\"225.2\" x2=\"628\" y2=\"225.2\"/><text class=\"tick\" x=\"34\" y=\"229.2\" text-anchor=\"end\">5</text><line class=\"grid\" x1=\"40\" y1=\"180.4\" x2=\"628\" y2=\"180.4\"/><text class=\"tick\" x=\"34\" y=\"184.4\" text-anchor=\"end\">10</text><line class=\"grid\" x1=\"40\" y1=\"135.6\" x2=\"628\" y2=\"135.6\"/><text class=\"tick\" x=\"34\" y=\"139.6\" text-anchor=\"end\">15</text><line class=\"grid\" x1=\"40\" y1=\"90.8\" x2=\"628\" y2=\"90.8\"/><text class=\"tick\" x=\"34\" y=\"94.8\" text-anchor=\"end\">20</text><line class=\"grid\" x1=\"40\" y1=\"46.0\" x2=\"628\" y2=\"46.0\"/><text class=\"tick\" x=\"34\" y=\"50.0\" text-anchor=\"end\">25</text><text class=\"tick\" x=\"76.8\" y=\"288\" text-anchor=\"middle\">2020</text><text class=\"tick\" x=\"150.2\" y=\"288\" text-anchor=\"middle\">2021</text><path class=\"acc\" d=\"M138.2,270.0 V265.0 Q138.2,261.0 142.2,261.0 H158.2 Q162.2,261.0 162.2,265.0 V270.0 Z\"><title>2021: 1 accepted</title></path><text class=\"value\" x=\"150.2\" y=\"255.0\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"223.8\" y=\"288\" text-anchor=\"middle\">2022</text><path class=\"acc\" d=\"M211.8,270.0 V261.0 Q211.8,261.0 211.8,261.0 H235.8 Q235.8,261.0 235.8,261.0 V270.0 Z\"><title>2022: 1 accepted</title></path><path class=\"est\" d=\"M211.8,259.0 V247.1 Q211.8,243.1 215.8,243.1 H231.8 Q235.8,243.1 235.8,247.1 V259.0 Z\"><title>2022: about 2 rejected (estimate)</title></path><text class=\"value\" x=\"223.8\" y=\"237.1\" text-anchor=\"middle\">about 3</text><text class=\"tick\" x=\"297.2\" y=\"288\" text-anchor=\"middle\">2023</text><path class=\"acc\" d=\"M285.2,270.0 V252.1 Q285.2,252.1 285.2,252.1 H309.2 Q309.2,252.1 309.2,252.1 V270.0 Z\"><title>2023: 2 accepted</title></path><path class=\"est\" d=\"M285.2,250.1 V220.2 Q285.2,216.2 289.2,216.2 H305.2 Q309.2,216.2 309.2,220.2 V250.1 Z\"><title>2023: about 4 rejected (estimate)</title></path><text class=\"value\" x=\"297.2\" y=\"210.2\" text-anchor=\"middle\">about 6</text><text class=\"tick\" x=\"370.8\" y=\"288\" text-anchor=\"middle\">2024</text><path class=\"acc\" d=\"M358.8,270.0 V225.2 Q358.8,225.2 358.8,225.2 H382.8 Q382.8,225.2 382.8,225.2 V270.0 Z\"><title>2024: 5 accepted</title></path><path class=\"est\" d=\"M358.8,223.2 V139.6 Q358.8,135.6 362.8,135.6 H378.8 Q382.8,135.6 382.8,139.6 V223.2 Z\"><title>2024: about 10 rejected (estimate)</title></path><text class=\"value\" x=\"370.8\" y=\"129.6\" text-anchor=\"middle\">about 15</text><text class=\"tick\" x=\"444.2\" y=\"288\" text-anchor=\"middle\">2025</text><path class=\"acc\" d=\"M432.2,270.0 V198.3 Q432.2,198.3 432.2,198.3 H456.2 Q456.2,198.3 456.2,198.3 V270.0 Z\"><title>2025: 8 accepted</title></path><path class=\"est\" d=\"M432.2,196.3 V94.8 Q432.2,90.8 436.2,90.8 H452.2 Q456.2,90.8 456.2,94.8 V196.3 Z\"><title>2025: about 12 rejected (estimate)</title></path><text class=\"value\" x=\"444.2\" y=\"84.8\" text-anchor=\"middle\">about 20</text><text class=\"tick\" x=\"517.8\" y=\"288\" text-anchor=\"middle\">2026</text><path class=\"acc\" d=\"M505.8,270.0 V198.3 Q505.8,198.3 505.8,198.3 H529.8 Q529.8,198.3 529.8,198.3 V270.0 Z\"><title>2026: 8 accepted</title></path><path class=\"est\" d=\"M505.8,196.3 V59.0 Q505.8,55.0 509.8,55.0 H525.8 Q529.8,55.0 529.8,59.0 V196.3 Z\"><title>2026: about 16 rejected (estimate)</title></path><text class=\"value\" x=\"517.8\" y=\"49.0\" text-anchor=\"middle\">about 24</text><text class=\"tick off\" x=\"591.2\" y=\"288\" text-anchor=\"middle\">2027</text></svg>",
    "vi": "<svg class=\"chart\" viewBox=\"0 0 640 300\" role=\"img\" aria-label=\"Số bài được nhận và bị từ chối theo năm tại AAAI\"><rect class=\"acc\" x=\"40\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"58\" y=\"18\">Được nhận</text><rect class=\"est\" x=\"127.6\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"145.6\" y=\"18\">Bị từ chối, ước tính</text><line class=\"axis\" x1=\"40\" y1=\"270.0\" x2=\"628\" y2=\"270.0\"/><text class=\"tick\" x=\"34\" y=\"274.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"40\" y1=\"225.2\" x2=\"628\" y2=\"225.2\"/><text class=\"tick\" x=\"34\" y=\"229.2\" text-anchor=\"end\">5</text><line class=\"grid\" x1=\"40\" y1=\"180.4\" x2=\"628\" y2=\"180.4\"/><text class=\"tick\" x=\"34\" y=\"184.4\" text-anchor=\"end\">10</text><line class=\"grid\" x1=\"40\" y1=\"135.6\" x2=\"628\" y2=\"135.6\"/><text class=\"tick\" x=\"34\" y=\"139.6\" text-anchor=\"end\">15</text><line class=\"grid\" x1=\"40\" y1=\"90.8\" x2=\"628\" y2=\"90.8\"/><text class=\"tick\" x=\"34\" y=\"94.8\" text-anchor=\"end\">20</text><line class=\"grid\" x1=\"40\" y1=\"46.0\" x2=\"628\" y2=\"46.0\"/><text class=\"tick\" x=\"34\" y=\"50.0\" text-anchor=\"end\">25</text><text class=\"tick\" x=\"76.8\" y=\"288\" text-anchor=\"middle\">2020</text><text class=\"tick\" x=\"150.2\" y=\"288\" text-anchor=\"middle\">2021</text><path class=\"acc\" d=\"M138.2,270.0 V265.0 Q138.2,261.0 142.2,261.0 H158.2 Q162.2,261.0 162.2,265.0 V270.0 Z\"><title>2021: 1 bài được nhận</title></path><text class=\"value\" x=\"150.2\" y=\"255.0\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"223.8\" y=\"288\" text-anchor=\"middle\">2022</text><path class=\"acc\" d=\"M211.8,270.0 V261.0 Q211.8,261.0 211.8,261.0 H235.8 Q235.8,261.0 235.8,261.0 V270.0 Z\"><title>2022: 1 bài được nhận</title></path><path class=\"est\" d=\"M211.8,259.0 V247.1 Q211.8,243.1 215.8,243.1 H231.8 Q235.8,243.1 235.8,247.1 V259.0 Z\"><title>2022: khoảng 2 bài bị từ chối (ước tính)</title></path><text class=\"value\" x=\"223.8\" y=\"237.1\" text-anchor=\"middle\">~3</text><text class=\"tick\" x=\"297.2\" y=\"288\" text-anchor=\"middle\">2023</text><path class=\"acc\" d=\"M285.2,270.0 V252.1 Q285.2,252.1 285.2,252.1 H309.2 Q309.2,252.1 309.2,252.1 V270.0 Z\"><title>2023: 2 bài được nhận</title></path><path class=\"est\" d=\"M285.2,250.1 V220.2 Q285.2,216.2 289.2,216.2 H305.2 Q309.2,216.2 309.2,220.2 V250.1 Z\"><title>2023: khoảng 4 bài bị từ chối (ước tính)</title></path><text class=\"value\" x=\"297.2\" y=\"210.2\" text-anchor=\"middle\">~6</text><text class=\"tick\" x=\"370.8\" y=\"288\" text-anchor=\"middle\">2024</text><path class=\"acc\" d=\"M358.8,270.0 V225.2 Q358.8,225.2 358.8,225.2 H382.8 Q382.8,225.2 382.8,225.2 V270.0 Z\"><title>2024: 5 bài được nhận</title></path><path class=\"est\" d=\"M358.8,223.2 V139.6 Q358.8,135.6 362.8,135.6 H378.8 Q382.8,135.6 382.8,139.6 V223.2 Z\"><title>2024: khoảng 10 bài bị từ chối (ước tính)</title></path><text class=\"value\" x=\"370.8\" y=\"129.6\" text-anchor=\"middle\">~15</text><text class=\"tick\" x=\"444.2\" y=\"288\" text-anchor=\"middle\">2025</text><path class=\"acc\" d=\"M432.2,270.0 V198.3 Q432.2,198.3 432.2,198.3 H456.2 Q456.2,198.3 456.2,198.3 V270.0 Z\"><title>2025: 8 bài được nhận</title></path><path class=\"est\" d=\"M432.2,196.3 V94.8 Q432.2,90.8 436.2,90.8 H452.2 Q456.2,90.8 456.2,94.8 V196.3 Z\"><title>2025: khoảng 12 bài bị từ chối (ước tính)</title></path><text class=\"value\" x=\"444.2\" y=\"84.8\" text-anchor=\"middle\">~20</text><text class=\"tick\" x=\"517.8\" y=\"288\" text-anchor=\"middle\">2026</text><path class=\"acc\" d=\"M505.8,270.0 V198.3 Q505.8,198.3 505.8,198.3 H529.8 Q529.8,198.3 529.8,198.3 V270.0 Z\"><title>2026: 8 bài được nhận</title></path><path class=\"est\" d=\"M505.8,196.3 V59.0 Q505.8,55.0 509.8,55.0 H525.8 Q529.8,55.0 529.8,59.0 V196.3 Z\"><title>2026: khoảng 16 bài bị từ chối (ước tính)</title></path><text class=\"value\" x=\"517.8\" y=\"49.0\" text-anchor=\"middle\">~24</text><text class=\"tick off\" x=\"591.2\" y=\"288\" text-anchor=\"middle\">2027</text></svg>"
