@@ -124,7 +124,7 @@
 		{{- range $k, $v := slice .collab.avg_coauthors .collab.min_coauthors .collab.max_coauthors .collab.avg_domestic .collab.avg_foreign .collab.avg_same_institution .collab.avg_other_institution .collab.topic_count }}
 		{{- $c := index $cls $k }}
 		{{- if eq $k 7 }}
-		{{- if $mine }}<td class="l">{{ range $i, $t := $mine }}{{ with where $topics "key" $t.key }}{{ with index . 0 }}{{ if $i }}, {{ end }}<a href="{{ printf "research/#topic-%s" .key | relLangURL }}">{{ if eq site.Language.Lang "vi" }}{{ .title_vi }}{{ else }}{{ .title }}{{ end }}</a>{{ end }}{{ end }}{{ end }}</td>
+		{{- if $mine }}<td class="l topics">{{ range $i, $t := $mine }}{{ with where $topics "key" $t.key }}{{ with index . 0 }}<a href="{{ printf "research/#topic-%s" .key | relLangURL }}">{{ if eq site.Language.Lang "vi" }}{{ .title_vi }}{{ else }}{{ .title }}{{ end }}</a>{{ end }}{{ end }}{{ end }}</td>
 		{{- else }}<td class="na">&ndash;</td>{{ end }}
 		{{- else if and $brief (lt $k 7) }}
 		{{- else if eq (string $v) "" }}

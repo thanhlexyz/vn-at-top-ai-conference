@@ -135,6 +135,13 @@ td.l, th.l {
     text-align: left ;
 }
 
+td.topics a {
+    display: block ;
+    white-space: nowrap ;
+    font-size: 0.85em ;
+    line-height: 1.3 ;
+}
+
 td.total, tr.total td {
     font-weight: bold ;
 }
