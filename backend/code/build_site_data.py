@@ -123,7 +123,7 @@ def load_self_reported(roster):
             authors = [names[slug] if norm_name(c) in own else c for c in coauthors]
             coauthors = [c for c in coauthors if norm_name(c) not in own]
         else:
-            authors = [names[slug], *coauthors]
+            authors = [*coauthors, names[slug]]
         row = {**r, "year": int(r["year"]), "track": r["track"].strip() or "main", "owner": names[slug],
                "authors": authors, "label": (r.get("source_label") or "").strip() or "their own page"}
         papers[slug].append({**row, "role": "own"})

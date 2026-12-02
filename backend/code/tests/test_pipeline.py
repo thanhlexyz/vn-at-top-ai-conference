@@ -485,6 +485,7 @@ class Counting(unittest.TestCase):
         papers, announced = build.load_self_reported(roster)
         self.assertEqual([(r["role"], r["track"], r["year"]) for r in papers["c-d"]], [("own", "main", 2026)])
         self.assertEqual([(r["role"], r["owner"]) for r in papers["a-b"]], [("coauthor", "C D")])
+        self.assertEqual(papers["c-d"][0]["authors"], ["A B", "E F", "C D"])
         self.assertEqual(announced["c-d"][("neurips", 2026)]["announced"], "5")
 
     def test_later_acceptance(self):
