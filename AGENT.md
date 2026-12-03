@@ -266,8 +266,10 @@ professors' scores in each of the five areas, combined as CSRankings does: the g
 (area count + 1) (`score_areas` and `score` in `build_site_data.py`).
 The front table marks each professor's rank change (▲n / ▼n; the beginner mark for anyone with no accepted paper
 outside it, i.e. new to the list) against the same ranking
-without the papers of `RANK_BASELINE` in `build_site_data.py`: today "potential", the potential ICLR 2027
-acceptances (`potential_records`); when ICLR's decisions arrive, set it to the next venue-year with results. Shown only for professors with accepted papers.
+without the papers of `RANK_BASELINE` in `build_site_data.py`, a list of "potential" (the potential ICLR 2027
+acceptances, `potential_records`) and venue-years: today `["potential", ("aaai", 2027)]`, so the unofficial AAAI 2027
+acceptances move the arrows too (the maintainer's request, 2026-12-03). When a venue-year's results are old news or
+ICLR's decisions arrive, replace its entry with the next venue-year with results. Shown only for professors with accepted papers.
 It is explained in About and in two callouts: the professor score on the front page, the institution score on the Institutions page; keep them in step.
 
 ## Tables, sorting and cups (`frontend/static/site.js`, `partials/professor-table.html`)

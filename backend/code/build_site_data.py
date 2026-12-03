@@ -28,7 +28,7 @@ TRACK_REASON = {"datasets_benchmarks": "Datasets & Benchmarks track", "position"
                 "findings": "Findings track", "journal": "journal track", "blog": "blog-post track",
                 "tiny_papers": "Tiny Papers track"}
 MAX_CANDIDATES_ON_SITE = 250
-RANK_BASELINE = "potential"
+RANK_BASELINE = ["potential", ("aaai", 2027)]
 FOREIGN_MIN_PAPERS = 4
 AREA_ALIAS = {"Miscellaneous Aspects of Machine Learning": "General Machine Learning"}
 
@@ -722,9 +722,9 @@ def submission_id(url):
     return submission_id.table.get(m.group(1), "") if m else ""
 
 
-def rank_keys_without(counted, venue_year):
-    rest = [r for r in counted if not r.get("potential")] if venue_year == "potential" else \
-        [r for r in counted if (r["venue"], r["year"]) != venue_year]
+def rank_keys_without(counted, baseline):
+    rest = [r for r in counted if not any(r.get("potential") if b == "potential" else (r["venue"], r["year"]) == b
+                                          for b in baseline)]
     acc = [r for r in rest if r["status"] == "accepted"]
     main = [r for r in rest if r.get("track", "main") == "main"]
     return {"score": round(sum(1 / max(len(r["authors"]), 1) for r in acc), 2), "accepted": len(acc),
@@ -1691,8 +1691,8 @@ def main():
         "generated_date": now.strftime("%Y-%m-%d"),
         "first_year": YEARS[0], "last_year": YEARS[-1], "years": YEARS,
         "recent_from": RECENT_FROM[:7],
-        "rank_baseline": f"ICLR'{LAST_YEAR % 100:02d}" if RANK_BASELINE == "potential" else
-                         f"{VENUE_NAME[RANK_BASELINE[0]]}'{RANK_BASELINE[1] % 100:02d}",
+        "rank_baseline": " + ".join(f"ICLR'{LAST_YEAR % 100:02d}" if b == "potential" else
+                                    f"{VENUE_NAME[b[0]]}'{b[1] % 100:02d}" for b in RANK_BASELINE),
         "venues": VENUES, "venue_keys": VENUE_KEYS, "venue_groups": VENUE_GROUPS, "coverage": coverage,
         "professors": len(professors), "papers": len(papers),
         "accepted": sum(r["status"] == "accepted" for r in papers),
