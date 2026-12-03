@@ -154,11 +154,11 @@ other = "Conference papers by professors and lecturers in Vietnam, {{ .First }}&
 [inst_score_callout]
 other = "<strong>How a university's score is calculated:</strong> A university's overall score aggregates its faculty's adjusted counts across the five areas (AI, ML, CV, NLP, RB) and computes the geometric mean of these five totals (each plus 1), following the CSRankings methodology."
 [rank_was]
-other = "Rank without the potential {{ .Base }} acceptances: {{ .Rank }}"
+other = "Rank without the new {{ .Base }} acceptances (potential or unofficial): {{ .Rank }}"
 [rank_new]
-other = "New on the list with a potential {{ .Base }} acceptance"
+other = "New on the list with a new {{ .Base }} acceptance"
 [rank_note]
-other = "<span class=\"rk up\">&#9650;</span> / <span class=\"rk down\">&#9660;</span> places gained or lost with the potential {{ .Base }} acceptances (+N); <span class=\"rk new\"></span> new to the list."
+other = "<span class=\"rk up\">&#9650;</span> / <span class=\"rk down\">&#9660;</span> places gained or lost with the new {{ .Base }} acceptances (potential or unofficial, +N); <span class=\"rk new\"></span> new to the list."
 [home_score_callout]
 other = "<strong>How the score is calculated:</strong> We use the adjusted count model from <a href=\"https://csrankings.org/\">CSRankings</a>. Each accepted paper awards <strong>1 divided by its total number of authors</strong> (1/N) to each listed faculty co-author, and a professor's score is the sum of these fractional credits across all their papers (e.g., a paper with 4 authors adds 0.25 points; a paper with 10 adds 0.10). The tables open on the last year (papers decided since {{ .From }}); click <strong>Last year</strong> in a table heading to see the totals since 2020, and <strong>Total</strong> to go back."
 [cols_hidden]

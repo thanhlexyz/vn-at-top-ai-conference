@@ -154,11 +154,11 @@ other = "Bài báo tại các hội nghị AI hàng đầu của giảng viên �
 [inst_score_callout]
 other = "<strong>Cách tính điểm của trường:</strong> Điểm tổng hợp của một trường được tính bằng cách cộng điểm của các giảng viên theo từng lĩnh vực trong 5 lĩnh vực (AI, ML, CV, NLP, RB), sau đó lấy trung bình nhân (geometric mean) của 5 giá trị này (mỗi giá trị cộng thêm 1) theo phương pháp của CSRankings."
 [rank_was]
-other = "Hạng khi chưa tính các bài có thể được nhận ở {{ .Base }}: {{ .Rank }}"
+other = "Hạng khi chưa tính các bài mới ở {{ .Base }} (có thể được nhận hoặc chưa chính thức): {{ .Rank }}"
 [rank_new]
-other = "Mới vào danh sách nhờ một bài có thể được nhận ở {{ .Base }}"
+other = "Mới vào danh sách nhờ một bài mới ở {{ .Base }}"
 [rank_note]
-other = "<span class=\"rk up\">&#9650;</span> / <span class=\"rk down\">&#9660;</span> số bậc tăng hoặc giảm khi tính các bài có thể được nhận ở {{ .Base }} (+N); <span class=\"rk new\"></span> mới vào danh sách."
+other = "<span class=\"rk up\">&#9650;</span> / <span class=\"rk down\">&#9660;</span> số bậc tăng hoặc giảm khi tính các bài mới ở {{ .Base }} (có thể được nhận hoặc chưa chính thức, +N); <span class=\"rk new\"></span> mới vào danh sách."
 [home_score_callout]
 other = "<strong>Cách tính điểm:</strong> Điểm số được tính theo phương pháp hiệu chỉnh của <a href=\"https://csrankings.org/\">CSRankings</a>: mỗi bài báo được nhận có giá trị <strong>1 chia cho tổng số tác giả</strong> (1/N). Điểm của mỗi giảng viên là tổng điểm đóng góp từ các bài báo của mình (ví dụ: bài có 4 tác giả đóng góp 0,25 điểm; bài có 10 tác giả đóng góp 0,1 điểm). Các bảng mở ở chế độ năm qua (các bài có kết quả từ {{ .From }}); bấm <strong>Năm qua</strong> ở tiêu đề bảng để xem tổng từ năm 2020, bấm <strong>Tổng</strong> để quay lại."
 [cols_hidden]
