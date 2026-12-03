@@ -12,6 +12,7 @@ import common
 import fetch_accepted
 import fetch_openreview
 import find_candidates
+import graph
 from common import (classify_status, in_vietnam, name_key, norm_name, norm_title, openreview_venue,
                     same_institution, virtual_track, vn_institution)
 
@@ -533,6 +534,23 @@ class Counting(unittest.TestCase):
                   "decision": "", "invitations": ["ICLR.cc/2025/Conference/-/Submission"], "authors": []}]
         counted, _, _, _ = self.records(notes)
         self.assertEqual([r["status"] for r in counted if r["title"] == "Accepted at ICLR"], ["accepted"])
+
+
+class Graph(unittest.TestCase):
+
+    def test_parallel_jobs_keep_their_order(self):
+        jobs = [lambda k=k: {"n": [k * 1.5, k / 3]} for k in range(9)]
+        self.assertEqual(graph.in_parallel(jobs), [job() for job in jobs])
+        self.assertEqual(graph.in_parallel(jobs[:1]), [jobs[0]()])
+
+    def test_layout_is_repeatable(self):
+        ids = [f"n{k}" for k in range(7)]
+        edges = {(ids[k], ids[k + 1]): 1 + k % 2 for k in range(6)}
+        edges[(ids[0], ids[3])] = 1
+        labels = {i: "Name " + i for i in ids}
+        first = graph.layout(set(ids), dict(edges), labels)
+        self.assertEqual(first, graph.layout(set(ids), dict(edges), labels))
+        self.assertEqual(set(first[0]), set(ids))
 
 
 if __name__ == "__main__":

@@ -340,8 +340,7 @@
 	var button = document.querySelector("nav .theme");
 	if (!button) return;
 	var root = document.documentElement;
-	var media = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
-	function current() { return root.dataset.theme || (media && media.matches ? "dark" : "light"); }
+	function current() { return root.dataset.theme === "light" ? "light" : "dark"; }
 	function show() { button.textContent = current() === "dark" ? "☀️" : "🌙"; }
 	button.addEventListener("click", function () {
 		var next = current() === "dark" ? "light" : "dark";
@@ -349,7 +348,6 @@
 		try { localStorage.setItem("theme", next); } catch (e) {}
 		show();
 	});
-	if (media && media.addEventListener) media.addEventListener("change", show);
 	show();
 })();
 

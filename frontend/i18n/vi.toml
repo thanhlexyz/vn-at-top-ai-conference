@@ -64,8 +64,6 @@ other = "Đồng tác giả"
 other = "Workshop"
 [tip_workshop]
 other = "Số bài workshop ở ICLR, NeurIPS và ICML có trên OpenReview, cùng các bài được xếp vào Findings. Liệt kê ở trang của từng người để tham khảo; không được tính trong thống kê."
-[th_topic_area]
-other = "Lĩnh vực"
 [th_topic]
 other = "Chủ đề"
 [th_papers]
@@ -228,8 +226,6 @@ other = "Hình 2. Tổng số bài được chấp nhận và tổng số bài b
 other = "Theo năm"
 [chart_title]
 other = "Số bài nộp và được nhận theo năm"
-[topics_line]
-other = "{{ .Topics }} chủ đề thuộc {{ .Count }} lĩnh vực, theo nhãn chủ đề do hội nghị gán cho {{ .With }}/{{ .Papers }} bài:"
 [accepted_papers]
 other = "Bài được nhận ({{ . }})"
 [rejected_papers]

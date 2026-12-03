@@ -31,7 +31,6 @@ _timeouts()
 
 PDF_DIR = WORK / "pdf"
 OUT = WORK / "challenges"
-FORUMS = WORK / "challenge_forums.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; paper archive script)"}
 OPENREVIEW = {"iclr", "neurips", "icml"}
 AREA = {v: g["key"] for g in VENUE_GROUPS for v in g["venues"]}

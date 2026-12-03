@@ -1,6 +1,8 @@
 import collections
 import itertools
 import math
+import multiprocessing
+import os
 import random
 
 from common import PARENT, norm_title, slugify, vn_institutions
@@ -9,6 +11,26 @@ W, H = 1000, 720
 PAGE_WIDTH = 1500
 BIG_GROUP = 5
 BAND_HEIGHT = 360
+
+
+JOBS = []
+
+
+def run_job(k):
+    return JOBS[k]()
+
+
+def in_parallel(jobs):
+    global JOBS
+    workers = min(len(jobs), os.cpu_count() or 1)
+    if workers < 2 or multiprocessing.current_process().daemon:
+        return [job() for job in jobs]
+    JOBS = jobs
+    try:
+        with multiprocessing.get_context("fork").Pool(workers) as pool:
+            return pool.map(run_job, range(len(jobs)), chunksize=1)
+    finally:
+        JOBS = []
 
 
 def paper_key(r):
@@ -280,6 +302,85 @@ def untangle(pos, edges, labels, rounds=40, gap=40, cross_cost=100000):
                 c += 100
         return c
 
+    def scorer(p, moved):
+        plan, fixed_cross, mixed_cross = [], 0, []
+        live = [a in moved or b in moved for (a, b) in edges]
+        for (k, (a, b)), (m, (x, y)) in itertools.combinations(enumerate(edges), 2):
+            if len({a, b, x, y}) != 4:
+                continue
+            if live[k] or live[m]:
+                mixed_cross.append((a, b, x, y))
+            elif crosses(p[a], p[b], p[x], p[y]):
+                fixed_cross += 1
+        for k, (a, b) in enumerate(edges):
+            rest = rest_length(weight.get((a, b), 1))
+            if live[k]:
+                plan.append((True, a, b, rest, 0, 0, 0, 0, 0))
+                continue
+            (ax, ay), (bx, by) = p[a], p[b]
+            dx, dy = bx - ax, by - ay
+            l2 = dx * dx + dy * dy or 1
+            near = 0
+            for n, (cx, cy) in p.items():
+                if n in (a, b) or n in moved:
+                    continue
+                t = ((cx - ax) * dx + (cy - ay) * dy) / l2
+                if 0 < t < 1 and math.hypot(cx - ax - t * dx, cy - ay - t * dy) < gap:
+                    near += 1
+            plan.append((False, ax, ay, 0.004 * (math.sqrt(l2) - rest) ** 2, dx, dy, l2, near, 0))
+        fixed_hits, mixed_pairs = 0, []
+        for a, b in itertools.combinations(p, 2):
+            if a in moved or b in moved:
+                mixed_pairs.append((a, b))
+                continue
+            (ax, ay), (bx, by) = p[a], p[b]
+            left, right = (a, b) if ax <= bx else (b, a)
+            fixed_hits += p[left][0] + box[left][0] > p[right][0] and abs(ay - by) < 24
+            fixed_hits += math.hypot(ax - bx, ay - by) < 40
+        movers = [n for n in p if n in moved]
+
+        def score():
+            n_cross = fixed_cross
+            for a, b, x, y in mixed_cross:
+                if crosses(p[a], p[b], p[x], p[y]):
+                    n_cross += 1
+            c = 0.0
+            for _ in range(n_cross):
+                c += cross_cost
+            for is_live, a, b, rest, dx, dy, l2, near, _ in plan:
+                if is_live:
+                    (ax, ay), (bx, by) = p[a], p[b]
+                    dx, dy = bx - ax, by - ay
+                    l2 = dx * dx + dy * dy or 1
+                    c += 0.004 * (math.sqrt(l2) - rest) ** 2
+                    for n, (cx, cy) in p.items():
+                        if n in (a, b):
+                            continue
+                        t = ((cx - ax) * dx + (cy - ay) * dy) / l2
+                        if 0 < t < 1 and math.hypot(cx - ax - t * dx, cy - ay - t * dy) < gap:
+                            c += 300
+                    continue
+                ax, ay = a, b
+                c += rest
+                for n in movers:
+                    cx, cy = p[n]
+                    t = ((cx - ax) * dx + (cy - ay) * dy) / l2
+                    if 0 < t < 1 and math.hypot(cx - ax - t * dx, cy - ay - t * dy) < gap:
+                        near += 1
+                for _ in range(near):
+                    c += 300
+            hits = fixed_hits
+            for a, b in mixed_pairs:
+                (ax, ay), (bx, by) = p[a], p[b]
+                left, right = (a, b) if ax <= bx else (b, a)
+                hits += p[left][0] + box[left][0] > p[right][0] and abs(ay - by) < 24
+                hits += math.hypot(ax - bx, ay - by) < 40
+            for _ in range(hits):
+                c += 100
+            return c
+
+        return score
+
     current = cost(pos)
     home = {i: tuple(v) for i, v in pos.items()}
     degree = collections.Counter(n for e in edges for n in e)
@@ -304,11 +405,12 @@ def untangle(pos, edges, labels, rounds=40, gap=40, cross_cost=100000):
                         fx, fy = x1 + t * dx, y1 + t * dy
                         for push in (1.0, 1.4, 2.0):
                             spots.append((fx + (fx - ox) * push, fy + (fy - oy) * push))
+            score = scorer(pos, {i, *carried})
             for nx, ny in spots:
                 pos[i] = [nx, ny]
                 for j, (jx, jy) in carried.items():
                     pos[j] = [jx + nx - ox, jy + ny - oy]
-                c = cost(pos) + 0.05 * math.hypot(nx - home[i][0], ny - home[i][1])
+                c = score() + 0.05 * math.hypot(nx - home[i][0], ny - home[i][1])
                 if c < best - 1:
                     best, best_xy = c, (nx, ny)
             pos[i] = [ox, oy] if best_xy is None else list(best_xy)
@@ -322,10 +424,10 @@ def untangle(pos, edges, labels, rounds=40, gap=40, cross_cost=100000):
     return pos
 
 
-def on_lines(p, edges, gap):
+def on_lines(p, edges, gap, as_points=False):
     n = 0
     for (a, b) in edges:
-        (ax, ay), (bx, by) = p[a], p[b]
+        (ax, ay), (bx, by) = (a, b) if as_points else (p[a], p[b])
         dx, dy = bx - ax, by - ay
         l2 = dx * dx + dy * dy or 1
         for c, (cx, cy) in p.items():
@@ -357,8 +459,23 @@ def repair(pos, edges, gap=30, iters=6000, seed=11):
         c += 2 * sum(math.hypot(p[i][0] - home[i][0], p[i][1] - home[i][1]) for i in movers)
         return c
 
+    own = {i: [e for e in E if i in e] for i in movers}
+    others = {i: [e for e in E if i not in e] for i in movers}
+
+    def share(p, i):
+        n = on_lines(p, own[i], gap) + on_lines({i: p[i]}, [(p[a], p[b]) for a, b in others[i]], gap, True)
+        n = 3000 * n + 1000 * sum(1 for (a, b) in own[i] for (x, y) in E
+                                  if len({a, b, x, y}) == 4 and crosses(p[a], p[b], p[x], p[y]))
+        return n + 300 * sum(1 for j in p if j != i and math.hypot(p[i][0] - p[j][0], p[i][1] - p[j][1]) < 45)
+
     rng = random.Random(seed)
     cur = cost(pos)
+    moved = {i: math.hypot(pos[i][0] - home[i][0], pos[i][1] - home[i][1]) for i in movers}
+    fixed = (3000 * on_lines(pos, E, gap)
+             + 1000 * sum(1 for (a, b), (x, y) in itertools.combinations(E, 2)
+                          if len({a, b, x, y}) == 4 and crosses(pos[a], pos[b], pos[x], pos[y]))
+             + 300 * sum(1 for a, b in itertools.combinations(pos, 2)
+                         if math.hypot(pos[a][0] - pos[b][0], pos[a][1] - pos[b][1]) < 45))
     best = (cur, {i: list(v) for i, v in pos.items()})
     temp = 800.0
     for _ in range(iters):
@@ -369,14 +486,17 @@ def repair(pos, edges, gap=30, iters=6000, seed=11):
         nx, ny = ox + r * math.cos(ang), oy + r * math.sin(ang)
         if not (x0 <= nx <= x1 and y0 <= ny <= y1):
             continue
+        before, was = share(pos, i), moved[i]
         pos[i] = [nx, ny]
-        c = cost(pos)
+        after = fixed - before + share(pos, i)
+        moved[i] = math.hypot(nx - home[i][0], ny - home[i][1])
+        c = after + 2 * sum(moved[m] for m in movers)
         if c < cur or rng.random() < math.exp((cur - c) / temp):
-            cur = c
+            cur, fixed = c, after
             if c < best[0]:
                 best = (c, {k: list(v) for k, v in pos.items()})
         else:
-            pos[i] = [ox, oy]
+            pos[i], moved[i] = [ox, oy], was
         temp *= 0.999
     return best[1]
 
@@ -431,16 +551,16 @@ def layout(nodes, edges, labels, prefer="weights"):
         if kk:
             starts.append(lambda: untangle(fit(lie_flat(kk) if top > 70 else kk), edges, labels))
         best = None
-        for make in starts:
-            pos = make()
+        for pos in in_parallel(starts):
             score = (crossings(pos, edges), rule_breaks(pos, edges, labels), stress(pos, edges))
             if prefer != "rules":
                 score = (rule_breaks(pos, edges, labels) + score[0], score[0], stress(pos, edges))
             if best is None or score < best[0]:
                 best = (score, pos)
         if prefer == "rules" and best[0][0]:
-            for start, kept in planar_starts(members, edges):
-                pos = untangle(fit(relax_planar(start, edges)), edges, labels)
+            planar = [lambda start=start: untangle(fit(relax_planar(start, edges)), edges, labels)
+                      for start, kept in planar_starts(members, edges)]
+            for pos in in_parallel(planar):
                 score = (crossings(pos, edges), rule_breaks(pos, edges, labels), stress(pos, edges))
                 if score < best[0]:
                     best = (score, pos)

@@ -1,6 +1,7 @@
 import collections
 import csv
 import datetime
+import functools
 import gzip
 import html
 import json
@@ -115,16 +116,21 @@ STATUS_LABEL = {"accepted": "accepted", "rejected": "rejected", "withdrawn": "wi
                 "desk_rejected": "desk-rejected", "unknown": "unknown"}
 
 
+@functools.lru_cache(maxsize=None)
 def strip_accents(s):
+    if s.isascii():
+        return s
     s = s.replace("đ", "d").replace("Đ", "D")
     return "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c))
 
 
+@functools.lru_cache(maxsize=None)
 def norm_name(s):
     s = strip_accents(html.unescape(s or ""))
     return " ".join(re.sub(r"[^A-Za-z0-9]+", " ", s).lower().split())
 
 
+@functools.lru_cache(maxsize=None)
 def name_key(s):
     tokens = norm_name(s).split()
     full = [t for t in tokens if len(t) > 1]
@@ -161,6 +167,7 @@ def nice_title(title):
     return "".join(out)
 
 
+@functools.lru_cache(maxsize=None)
 def norm_title(s):
     s = strip_accents(html.unescape(s or ""))
     s = re.sub(r"\\[a-zA-Z]+|\\.", "", s)

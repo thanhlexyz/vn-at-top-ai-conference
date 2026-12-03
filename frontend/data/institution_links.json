@@ -43,6 +43,12 @@
    "url": "universities/hcmut/"
   },
   {
+   "id": "hue-university",
+   "name": "Hue University",
+   "full": "Hue University",
+   "url": "universities/hue-university/"
+  },
+  {
    "id": "hust",
    "name": "HUST",
    "full": "Hanoi University of Science and Technology",
@@ -234,6 +240,11 @@
   {
    "a": "hcmus",
    "b": "uit",
+   "weight": 1
+  },
+  {
+   "a": "hue-university",
+   "b": "vinuni",
    "weight": 1
   },
   {
