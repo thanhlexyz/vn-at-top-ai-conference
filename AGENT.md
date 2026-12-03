@@ -42,13 +42,19 @@ same command before running the script. Never print, log or commit the password.
 
 1. Edit the hand-kept files (below), or code.
 2. `cd backend/code && <python> build_site_data.py` (or `make data`): rebuilds `frontend/data/` and the page stubs.
-   A full build takes about 10 minutes, almost all of it the Domestic cooperation layout. When the graph's input has not
-   changed (no new paper with two or more professors, no roster change), run `build_site_data.py --keep-graph` (about
-   15 s): it keeps `graph_people.json`. Run the full build only when the maintainer asks or the graph must change.
+   A full build takes under a minute, of which the Domestic cooperation layout about 20 s (since 2026-12-03; it was 11
+   minutes): the layout candidates of a group run in parallel worker processes (`graph.in_parallel`, fork), and
+   `untangle` and `repair` rescore only what a move touches (`scorer`, `share`), adding the terms in the original order
+   so the result is the same to the last digit; when changing either, compare the graph output before and after. The name and title normalisers in
+   `common.py` are cached (`functools.lru_cache`): keep them pure. `build_site_data.py --keep-graph` (about 15 s) keeps
+   `graph_people.json`; use it when the graph's input has not changed (no new paper with two or more professors, no
+   roster change).
 3. `make build` (must show no warnings) and `make test PYTHON=<python>` (must pass).
 4. Look at what changed: diff the numbers you expected to move, and take headless screenshots
    (`chromium --headless --screenshot`, served with `python3 -m http.server` from `frontend/public`) of the pages
-   you touched, in both languages and, for colours, in dark mode (`--blink-settings=preferredColorScheme=0`).
+   you touched, in both languages and, for colours, in both themes. Dark is the default (`data-theme="dark"` on `<html>` in
+   `baseof.html`, the maintainer's choice of 2026-12-03); the theme button stores `light` or `dark` in `localStorage`, so for
+   a light screenshot use a temporary copy of the page with `data-theme="light"`.
    For behaviour in `site.js` (sorting, cups), test with a temporary copy of the page that clicks and reports back.
 5. Commit, push, publish (see Git and publishing). Then confirm on the live site with `curl`.
 
@@ -243,6 +249,9 @@ discussion-period dates; a missing PDF never means a paper states no limitations
 Hand matches go in `work/under_review_decisions.json`: `{"add": <arXiv id or page address>, "professors": [slugs]}` for a
 submission the automatic match misses (a page address when a professor's own page lists it as under review), `drop`
 for a namesake.
+A professor's own page beats arXiv (the maintainer's rule, 2026-12-03): arXiv versions can be stale (old titles, author
+lists, affiliations), so when the page and arXiv disagree, follow the page. A paper found only on arXiv (not on the
+page) still matches.
 A name match is skipped when OpenAlex puts that preprint author at a different known Vietnamese institution than the
 professor's (`elsewhere`, printed as a namesake); `professors` in a decision removes a namesake from a shared paper.
 `match_under_review.py` matches ICLR submissions still under review to public preprints by title (OpenAlex, an author in

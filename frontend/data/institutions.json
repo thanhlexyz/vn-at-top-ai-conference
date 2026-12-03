@@ -2440,6 +2440,7 @@
    "hieu-pham",
    "van-dinh-nguyen",
    "thanh-trung-huynh",
+   "duy-m-h-nguyen",
    "ngoc-nam-pham",
    "vu-n-duong",
    "thinh-pham",
@@ -2455,10 +2456,10 @@
    "iclr": {
     "accepted": 11,
     "rejected": 16,
-    "withdrawn": 16,
+    "withdrawn": 18,
     "desk_rejected": 0,
-    "not_accepted": 32,
-    "submitted": 43,
+    "not_accepted": 34,
+    "submitted": 45,
     "own_page": 5,
     "official": 6
    },
@@ -3659,10 +3660,10 @@
      "iclr": {
       "accepted": 3,
       "rejected": 6,
-      "withdrawn": 2,
+      "withdrawn": 3,
       "desk_rejected": 0,
-      "not_accepted": 8,
-      "submitted": 11,
+      "not_accepted": 9,
+      "submitted": 12,
       "own_page": 0,
       "official": 3,
       "available": true,
@@ -3837,10 +3838,10 @@
      "iclr": {
       "accepted": 5,
       "rejected": 0,
-      "withdrawn": 8,
+      "withdrawn": 9,
       "desk_rejected": 0,
-      "not_accepted": 8,
-      "submitted": 13,
+      "not_accepted": 9,
+      "submitted": 14,
       "own_page": 5,
       "official": 0,
       "available": false,
@@ -4009,9 +4010,9 @@
     "official": 0
    }
   ],
-  "workshop": 33,
-  "rejected_estimated": 157,
-  "acceptance_rate": 27,
+  "workshop": 36,
+  "rejected_estimated": 167,
+  "acceptance_rate": 26,
   "rate_trivial": false,
   "author_charts": {
    "first": {
@@ -4025,20 +4026,20 @@
   },
   "score_areas": {
    "AI": 2.27,
-   "ML": 7.65,
+   "ML": 7.93,
    "CV": 1.79,
    "NLP": 0.39,
    "RB": 0.25
   },
-  "score": 2.68,
+  "score": 2.69,
   "recent": {
-   "score": 1.91,
+   "score": 1.93,
    "accepted": 33,
    "own_page": 8,
    "official": 25,
-   "rejected": 19,
-   "rejected_estimated": 83,
-   "acceptance_rate": 28
+   "rejected": 21,
+   "rejected_estimated": 89,
+   "acceptance_rate": 27
   },
   "name_vi": "Trường Đại học VinUni",
   "image": "img/institutions/vinuni.png",

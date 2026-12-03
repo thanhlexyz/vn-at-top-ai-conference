@@ -12,20 +12,8 @@
     --score: #4d4318 ; --good: #1e3a29 ; --bad: #4a2325 ; --est: #4a3220 ; --sub: #30302e ; --rate: #1d3149 ; --callout: #1b2533 ; --callout-bar: #6aa5ea ; --same: #163d3e ; --other: #42213d ;
     --grid: #3a3a37 ; --axis: #5a5955 ; --chart-text: #c9c7c2 ; --chart-value: #f2f0ed ;
 }
-@media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-        color-scheme: dark ;
-        --bg: #1a1a19 ; --fg: #e8e6e3 ; --link: #8ab4f8 ; --line: #6b6a66 ; --muted: #b3b1ac ; --faint: #8a8885 ;
-        --th: #2a2a28 ; --before: #222220 ; --flag: #3a3420 ; --tag: #333331 ;
-        --score: #4d4318 ; --good: #1e3a29 ; --bad: #4a2325 ; --est: #4a3220 ; --sub: #30302e ; --rate: #1d3149 ; --callout: #1b2533 ; --callout-bar: #6aa5ea ; --same: #163d3e ; --other: #42213d ;
-        --grid: #3a3a37 ; --axis: #5a5955 ; --chart-text: #c9c7c2 ; --chart-value: #f2f0ed ;
-    }
-}
 
 :root[data-theme="dark"] figure.logo img, :root[data-theme="dark"] img.mini { background: #ffffff ; padding: 4px ; border-radius: 4px ; filter: brightness(0.62) ; }
-@media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) figure.logo img, :root:not([data-theme="light"]) img.mini { background: #ffffff ; padding: 4px ; border-radius: 4px ; filter: brightness(0.62) ; }
-}
 table.collapsed .xcol, table.collapsed [data-extra] { display: none ; }
 
 .table-box { width: fit-content ; max-width: 100% ; }
@@ -498,7 +486,7 @@ svg.net .ew { font-size: 13px ; font-weight: 700 ; fill: var(--chart-value) ; pa
 svg.net .node circle { stroke: var(--bg) ; stroke-width: 2px ; }
 svg.net .node text { font-size: 14px ; fill: var(--fg) ; paint-order: stroke ; stroke: var(--bg) ; stroke-width: 4px ; stroke-linejoin: round ; }
 svg.net .node text.deg { font-size: 12px ; font-weight: 700 ; fill: #ffffff ; stroke: none ; pointer-events: none ; }
-svg.net .node.c4 text.deg, svg.net .node.c0 text.deg { fill: #1d1d1f ; }
+svg.net .node.c0 text.deg { fill: #1d1d1f ; }
 svg.net .node { cursor: pointer ; transition: opacity .15s ; }
 svg.net { user-select: none ; -webkit-user-select: none ; }
 svg.net.zoomed { cursor: grab ; touch-action: none ; }
@@ -516,8 +504,6 @@ svg.net a.node:not([href]) { cursor: default ; }
 svg.net.focus .edge:not(.hl), svg.net.focus .ew:not(.hl), svg.net.focus .node:not(.hl) { opacity: 0.12 ; }
 svg.net.focus .edge.hl { stroke: var(--chart-value) ; }
 .c1 circle, .dot.c1 { fill: #2a78d6 ; background: #2a78d6 ; }
-.c3 circle, .dot.c3 { fill: #1baf7a ; background: #1baf7a ; }
-.c4 circle, .dot.c4 { fill: #eda100 ; background: #eda100 ; }
 .c0 circle, .dot.c0 { fill: #9a9890 ; background: #9a9890 ; }
 
 .c-red circle, .dot.c-red { fill: #ca5558 ; background: #ca5558 ; }

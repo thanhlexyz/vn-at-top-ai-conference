@@ -64,8 +64,6 @@ other = "Co-authors"
 other = "Workshop"
 [tip_workshop]
 other = "Workshop papers at ICLR, NeurIPS and ICML found on OpenReview, and papers placed in Findings. Listed on the professor's page for reference; not counted anywhere."
-[th_topic_area]
-other = "Topic area"
 [th_topic]
 other = "Topic"
 [th_papers]
@@ -228,8 +226,6 @@ other = "Fig. 2. Total accepted papers and total rejected papers per year."
 other = "By year"
 [chart_title]
 other = "Submitted and accepted per year"
-[topics_line]
-other = "{{ .Topics }} topics in {{ .Count }} areas, from the conference's own label on {{ .With }} of {{ .Papers }} papers:"
 [accepted_papers]
 other = "Accepted papers ({{ . }})"
 [rejected_papers]
