@@ -10430,8 +10430,8 @@
    },
    "total": 6
   },
-  "judged": 11,
-  "unknown": 0,
+  "judged": 12,
+  "unknown": 1,
   "by_year": [
    {
     "year": 2020,
@@ -10477,14 +10477,14 @@
    },
    {
     "year": 2026,
-    "accepted": 8,
-    "judged": 8,
+    "accepted": 9,
+    "judged": 9,
     "majority": 2,
     "first": 4
    },
    {
     "year": 2027,
-    "accepted": 0,
+    "accepted": 1,
     "judged": 0,
     "majority": 0,
     "first": 0
@@ -10497,14 +10497,15 @@
    "canh-v-pham",
    "tan-d-tran",
    "tuan-do",
+   "thuy-anh-ta",
    "nguyen-thi-hanh",
    "son-van-nguyen",
    "minhhuy-le"
   ],
   "iclr_complete": true,
-  "accepted": 11,
-  "own_page": 0,
-  "official": 11,
+  "accepted": 13,
+  "own_page": 1,
+  "official": 12,
   "venues": {
    "iclr": {
     "accepted": 0,
@@ -10587,24 +10588,24 @@
     "official": 1
    },
    "aaai": {
-    "accepted": 0,
+    "accepted": 1,
     "rejected": 0,
     "withdrawn": 0,
     "desk_rejected": 0,
     "not_accepted": 0,
-    "submitted": 0,
-    "own_page": 0,
+    "submitted": 1,
+    "own_page": 1,
     "official": 0
    },
    "ijcai": {
-    "accepted": 4,
+    "accepted": 5,
     "rejected": 0,
     "withdrawn": 0,
     "desk_rejected": 0,
     "not_accepted": 0,
-    "submitted": 4,
+    "submitted": 5,
     "own_page": 0,
-    "official": 4
+    "official": 5
    },
    "icra": {
     "accepted": 0,
@@ -11828,14 +11829,14 @@
       "provisional": false
      },
      "ijcai": {
-      "accepted": 2,
+      "accepted": 3,
       "rejected": 0,
       "withdrawn": 0,
       "desk_rejected": 0,
       "not_accepted": 0,
-      "submitted": 2,
+      "submitted": 3,
       "own_page": 0,
-      "official": 2,
+      "official": 3,
       "available": true,
       "held": true,
       "provisional": false
@@ -11880,9 +11881,9 @@
       "provisional": false
      }
     },
-    "accepted": 8,
+    "accepted": 9,
     "own_page": 0,
-    "official": 8
+    "official": 9
    },
    {
     "year": 2027,
@@ -11993,13 +11994,13 @@
       "provisional": false
      },
      "aaai": {
-      "accepted": 0,
+      "accepted": 1,
       "rejected": 0,
       "withdrawn": 0,
       "desk_rejected": 0,
       "not_accepted": 0,
-      "submitted": 0,
-      "own_page": 0,
+      "submitted": 1,
+      "own_page": 1,
       "official": 0,
       "available": false,
       "held": true,
@@ -12058,40 +12059,40 @@
       "provisional": false
      }
     },
-    "accepted": 0,
-    "own_page": 0,
+    "accepted": 1,
+    "own_page": 1,
     "official": 0
    }
   ],
   "workshop": 3,
-  "rejected_estimated": 36,
-  "acceptance_rate": 23,
+  "rejected_estimated": 42,
+  "acceptance_rate": 24,
   "rate_trivial": false,
   "author_charts": {
    "first": {
-    "svg": "<svg class=\"chart\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"Accepted papers per year: First author from Phenikaa\"><rect class=\"own-inst\" x=\"40\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"58\" y=\"18\">First author from Phenikaa</text><rect class=\"other-inst\" x=\"236.4\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"254.4\" y=\"18\">First author elsewhere</text><rect class=\"unjudged\" x=\"407.20000000000005\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"425.20000000000005\" y=\"18\">Affiliations not known yet</text><line class=\"axis\" x1=\"40\" y1=\"230.0\" x2=\"628\" y2=\"230.0\"/><text class=\"tick\" x=\"34\" y=\"234.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"40\" y1=\"184.0\" x2=\"628\" y2=\"184.0\"/><text class=\"tick\" x=\"34\" y=\"188.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"40\" y1=\"138.0\" x2=\"628\" y2=\"138.0\"/><text class=\"tick\" x=\"34\" y=\"142.0\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"40\" y1=\"92.0\" x2=\"628\" y2=\"92.0\"/><text class=\"tick\" x=\"34\" y=\"96.0\" text-anchor=\"end\">6</text><line class=\"grid\" x1=\"40\" y1=\"46.0\" x2=\"628\" y2=\"46.0\"/><text class=\"tick\" x=\"34\" y=\"50.0\" text-anchor=\"end\">8</text><text class=\"tick\" x=\"76.8\" y=\"248\" text-anchor=\"middle\">2020</text><text class=\"tick\" x=\"150.2\" y=\"248\" text-anchor=\"middle\">2021</text><text class=\"tick\" x=\"223.8\" y=\"248\" text-anchor=\"middle\">2022</text><text class=\"tick\" x=\"297.2\" y=\"248\" text-anchor=\"middle\">2023</text><path class=\"own-inst\" d=\"M285.2,230.0 V211.0 Q285.2,207.0 289.2,207.0 H305.2 Q309.2,207.0 309.2,211.0 V230.0 Z\"><title>2023: 1 first author from Phenikaa</title></path><text class=\"value\" x=\"297.2\" y=\"201.0\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"370.8\" y=\"248\" text-anchor=\"middle\">2024</text><path class=\"own-inst\" d=\"M358.8,230.0 V211.0 Q358.8,207.0 362.8,207.0 H378.8 Q382.8,207.0 382.8,211.0 V230.0 Z\"><title>2024: 1 first author from Phenikaa</title></path><text class=\"value\" x=\"370.8\" y=\"201.0\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"444.2\" y=\"248\" text-anchor=\"middle\">2025</text><path class=\"other-inst\" d=\"M432.2,230.0 V211.0 Q432.2,207.0 436.2,207.0 H452.2 Q456.2,207.0 456.2,211.0 V230.0 Z\"><title>2025: 1 first author elsewhere</title></path><text class=\"value\" x=\"444.2\" y=\"201.0\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"517.8\" y=\"248\" text-anchor=\"middle\">2026</text><path class=\"own-inst\" d=\"M505.8,230.0 V138.0 Q505.8,138.0 505.8,138.0 H529.8 Q529.8,138.0 529.8,138.0 V230.0 Z\"><title>2026: 4 first author from Phenikaa</title></path><path class=\"other-inst\" d=\"M505.8,136.0 V50.0 Q505.8,46.0 509.8,46.0 H525.8 Q529.8,46.0 529.8,50.0 V136.0 Z\"><title>2026: 4 first author elsewhere</title></path><text class=\"value\" x=\"517.8\" y=\"40.0\" text-anchor=\"middle\">8</text><text class=\"tick\" x=\"591.2\" y=\"248\" text-anchor=\"middle\">2027</text></svg>",
-    "svg_vi": "<svg class=\"chart\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"Bài được nhận theo năm: Tác giả đầu cùng Phenikaa\"><rect class=\"own-inst\" x=\"40\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"58\" y=\"18\">Tác giả đầu cùng Phenikaa</text><rect class=\"other-inst\" x=\"230.0\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"248.0\" y=\"18\">Tác giả đầu ở đơn vị khác</text><rect class=\"unjudged\" x=\"420.0\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"438.0\" y=\"18\">Chưa rõ đơn vị</text><line class=\"axis\" x1=\"40\" y1=\"230.0\" x2=\"628\" y2=\"230.0\"/><text class=\"tick\" x=\"34\" y=\"234.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"40\" y1=\"184.0\" x2=\"628\" y2=\"184.0\"/><text class=\"tick\" x=\"34\" y=\"188.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"40\" y1=\"138.0\" x2=\"628\" y2=\"138.0\"/><text class=\"tick\" x=\"34\" y=\"142.0\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"40\" y1=\"92.0\" x2=\"628\" y2=\"92.0\"/><text class=\"tick\" x=\"34\" y=\"96.0\" text-anchor=\"end\">6</text><line class=\"grid\" x1=\"40\" y1=\"46.0\" x2=\"628\" y2=\"46.0\"/><text class=\"tick\" x=\"34\" y=\"50.0\" text-anchor=\"end\">8</text><text class=\"tick\" x=\"76.8\" y=\"248\" text-anchor=\"middle\">2020</text><text class=\"tick\" x=\"150.2\" y=\"248\" text-anchor=\"middle\">2021</text><text class=\"tick\" x=\"223.8\" y=\"248\" text-anchor=\"middle\">2022</text><text class=\"tick\" x=\"297.2\" y=\"248\" text-anchor=\"middle\">2023</text><path class=\"own-inst\" d=\"M285.2,230.0 V211.0 Q285.2,207.0 289.2,207.0 H305.2 Q309.2,207.0 309.2,211.0 V230.0 Z\"><title>2023: 1 bài tác giả đầu cùng Phenikaa</title></path><text class=\"value\" x=\"297.2\" y=\"201.0\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"370.8\" y=\"248\" text-anchor=\"middle\">2024</text><path class=\"own-inst\" d=\"M358.8,230.0 V211.0 Q358.8,207.0 362.8,207.0 H378.8 Q382.8,207.0 382.8,211.0 V230.0 Z\"><title>2024: 1 bài tác giả đầu cùng Phenikaa</title></path><text class=\"value\" x=\"370.8\" y=\"201.0\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"444.2\" y=\"248\" text-anchor=\"middle\">2025</text><path class=\"other-inst\" d=\"M432.2,230.0 V211.0 Q432.2,207.0 436.2,207.0 H452.2 Q456.2,207.0 456.2,211.0 V230.0 Z\"><title>2025: 1 bài tác giả đầu ở đơn vị khác</title></path><text class=\"value\" x=\"444.2\" y=\"201.0\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"517.8\" y=\"248\" text-anchor=\"middle\">2026</text><path class=\"own-inst\" d=\"M505.8,230.0 V138.0 Q505.8,138.0 505.8,138.0 H529.8 Q529.8,138.0 529.8,138.0 V230.0 Z\"><title>2026: 4 bài tác giả đầu cùng Phenikaa</title></path><path class=\"other-inst\" d=\"M505.8,136.0 V50.0 Q505.8,46.0 509.8,46.0 H525.8 Q529.8,46.0 529.8,50.0 V136.0 Z\"><title>2026: 4 bài tác giả đầu ở đơn vị khác</title></path><text class=\"value\" x=\"517.8\" y=\"40.0\" text-anchor=\"middle\">8</text><text class=\"tick\" x=\"591.2\" y=\"248\" text-anchor=\"middle\">2027</text></svg>"
+    "svg": "<svg class=\"chart\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"Accepted papers per year: First author from Phenikaa\"><rect class=\"own-inst\" x=\"40\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"58\" y=\"18\">First author from Phenikaa</text><rect class=\"other-inst\" x=\"236.4\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"254.4\" y=\"18\">First author elsewhere</text><rect class=\"unjudged\" x=\"407.20000000000005\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"425.20000000000005\" y=\"18\">Affiliations not known yet</text><line class=\"axis\" x1=\"40\" y1=\"230.0\" x2=\"628\" y2=\"230.0\"/><text class=\"tick\" x=\"34\" y=\"234.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"40\" y1=\"193.2\" x2=\"628\" y2=\"193.2\"/><text class=\"tick\" x=\"34\" y=\"197.2\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"40\" y1=\"156.4\" x2=\"628\" y2=\"156.4\"/><text class=\"tick\" x=\"34\" y=\"160.4\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"40\" y1=\"119.6\" x2=\"628\" y2=\"119.6\"/><text class=\"tick\" x=\"34\" y=\"123.6\" text-anchor=\"end\">6</text><line class=\"grid\" x1=\"40\" y1=\"82.8\" x2=\"628\" y2=\"82.8\"/><text class=\"tick\" x=\"34\" y=\"86.8\" text-anchor=\"end\">8</text><line class=\"grid\" x1=\"40\" y1=\"46.0\" x2=\"628\" y2=\"46.0\"/><text class=\"tick\" x=\"34\" y=\"50.0\" text-anchor=\"end\">10</text><text class=\"tick\" x=\"76.8\" y=\"248\" text-anchor=\"middle\">2020</text><text class=\"tick\" x=\"150.2\" y=\"248\" text-anchor=\"middle\">2021</text><text class=\"tick\" x=\"223.8\" y=\"248\" text-anchor=\"middle\">2022</text><text class=\"tick\" x=\"297.2\" y=\"248\" text-anchor=\"middle\">2023</text><path class=\"own-inst\" d=\"M285.2,230.0 V215.6 Q285.2,211.6 289.2,211.6 H305.2 Q309.2,211.6 309.2,215.6 V230.0 Z\"><title>2023: 1 first author from Phenikaa</title></path><text class=\"value\" x=\"297.2\" y=\"205.6\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"370.8\" y=\"248\" text-anchor=\"middle\">2024</text><path class=\"own-inst\" d=\"M358.8,230.0 V215.6 Q358.8,211.6 362.8,211.6 H378.8 Q382.8,211.6 382.8,215.6 V230.0 Z\"><title>2024: 1 first author from Phenikaa</title></path><text class=\"value\" x=\"370.8\" y=\"205.6\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"444.2\" y=\"248\" text-anchor=\"middle\">2025</text><path class=\"other-inst\" d=\"M432.2,230.0 V215.6 Q432.2,211.6 436.2,211.6 H452.2 Q456.2,211.6 456.2,215.6 V230.0 Z\"><title>2025: 1 first author elsewhere</title></path><text class=\"value\" x=\"444.2\" y=\"205.6\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"517.8\" y=\"248\" text-anchor=\"middle\">2026</text><path class=\"own-inst\" d=\"M505.8,230.0 V156.4 Q505.8,156.4 505.8,156.4 H529.8 Q529.8,156.4 529.8,156.4 V230.0 Z\"><title>2026: 4 first author from Phenikaa</title></path><path class=\"other-inst\" d=\"M505.8,154.4 V68.4 Q505.8,64.4 509.8,64.4 H525.8 Q529.8,64.4 529.8,68.4 V154.4 Z\"><title>2026: 5 first author elsewhere</title></path><text class=\"value\" x=\"517.8\" y=\"58.4\" text-anchor=\"middle\">9</text><text class=\"tick\" x=\"591.2\" y=\"248\" text-anchor=\"middle\">2027</text><path class=\"unjudged\" d=\"M579.2,230.0 V215.6 Q579.2,211.6 583.2,211.6 H599.2 Q603.2,211.6 603.2,215.6 V230.0 Z\"><title>2027: 1 affiliations not known yet</title></path><text class=\"value\" x=\"591.2\" y=\"205.6\" text-anchor=\"middle\">1</text></svg>",
+    "svg_vi": "<svg class=\"chart\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"Bài được nhận theo năm: Tác giả đầu cùng Phenikaa\"><rect class=\"own-inst\" x=\"40\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"58\" y=\"18\">Tác giả đầu cùng Phenikaa</text><rect class=\"other-inst\" x=\"230.0\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"248.0\" y=\"18\">Tác giả đầu ở đơn vị khác</text><rect class=\"unjudged\" x=\"420.0\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"438.0\" y=\"18\">Chưa rõ đơn vị</text><line class=\"axis\" x1=\"40\" y1=\"230.0\" x2=\"628\" y2=\"230.0\"/><text class=\"tick\" x=\"34\" y=\"234.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"40\" y1=\"193.2\" x2=\"628\" y2=\"193.2\"/><text class=\"tick\" x=\"34\" y=\"197.2\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"40\" y1=\"156.4\" x2=\"628\" y2=\"156.4\"/><text class=\"tick\" x=\"34\" y=\"160.4\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"40\" y1=\"119.6\" x2=\"628\" y2=\"119.6\"/><text class=\"tick\" x=\"34\" y=\"123.6\" text-anchor=\"end\">6</text><line class=\"grid\" x1=\"40\" y1=\"82.8\" x2=\"628\" y2=\"82.8\"/><text class=\"tick\" x=\"34\" y=\"86.8\" text-anchor=\"end\">8</text><line class=\"grid\" x1=\"40\" y1=\"46.0\" x2=\"628\" y2=\"46.0\"/><text class=\"tick\" x=\"34\" y=\"50.0\" text-anchor=\"end\">10</text><text class=\"tick\" x=\"76.8\" y=\"248\" text-anchor=\"middle\">2020</text><text class=\"tick\" x=\"150.2\" y=\"248\" text-anchor=\"middle\">2021</text><text class=\"tick\" x=\"223.8\" y=\"248\" text-anchor=\"middle\">2022</text><text class=\"tick\" x=\"297.2\" y=\"248\" text-anchor=\"middle\">2023</text><path class=\"own-inst\" d=\"M285.2,230.0 V215.6 Q285.2,211.6 289.2,211.6 H305.2 Q309.2,211.6 309.2,215.6 V230.0 Z\"><title>2023: 1 bài tác giả đầu cùng Phenikaa</title></path><text class=\"value\" x=\"297.2\" y=\"205.6\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"370.8\" y=\"248\" text-anchor=\"middle\">2024</text><path class=\"own-inst\" d=\"M358.8,230.0 V215.6 Q358.8,211.6 362.8,211.6 H378.8 Q382.8,211.6 382.8,215.6 V230.0 Z\"><title>2024: 1 bài tác giả đầu cùng Phenikaa</title></path><text class=\"value\" x=\"370.8\" y=\"205.6\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"444.2\" y=\"248\" text-anchor=\"middle\">2025</text><path class=\"other-inst\" d=\"M432.2,230.0 V215.6 Q432.2,211.6 436.2,211.6 H452.2 Q456.2,211.6 456.2,215.6 V230.0 Z\"><title>2025: 1 bài tác giả đầu ở đơn vị khác</title></path><text class=\"value\" x=\"444.2\" y=\"205.6\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"517.8\" y=\"248\" text-anchor=\"middle\">2026</text><path class=\"own-inst\" d=\"M505.8,230.0 V156.4 Q505.8,156.4 505.8,156.4 H529.8 Q529.8,156.4 529.8,156.4 V230.0 Z\"><title>2026: 4 bài tác giả đầu cùng Phenikaa</title></path><path class=\"other-inst\" d=\"M505.8,154.4 V68.4 Q505.8,64.4 509.8,64.4 H525.8 Q529.8,64.4 529.8,68.4 V154.4 Z\"><title>2026: 5 bài tác giả đầu ở đơn vị khác</title></path><text class=\"value\" x=\"517.8\" y=\"58.4\" text-anchor=\"middle\">9</text><text class=\"tick\" x=\"591.2\" y=\"248\" text-anchor=\"middle\">2027</text><path class=\"unjudged\" d=\"M579.2,230.0 V215.6 Q579.2,211.6 583.2,211.6 H599.2 Q603.2,211.6 603.2,215.6 V230.0 Z\"><title>2027: 1 bài chưa rõ đơn vị</title></path><text class=\"value\" x=\"591.2\" y=\"205.6\" text-anchor=\"middle\">1</text></svg>"
    },
    "majority": {
-    "svg": "<svg class=\"chart\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"Accepted papers per year: Most authors from Phenikaa\"><rect class=\"own-inst\" x=\"40\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"58\" y=\"18\">Most authors from Phenikaa</text><rect class=\"other-inst\" x=\"236.4\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"254.4\" y=\"18\">Most authors elsewhere</text><rect class=\"unjudged\" x=\"407.20000000000005\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"425.20000000000005\" y=\"18\">Affiliations not known yet</text><line class=\"axis\" x1=\"40\" y1=\"230.0\" x2=\"628\" y2=\"230.0\"/><text class=\"tick\" x=\"34\" y=\"234.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"40\" y1=\"184.0\" x2=\"628\" y2=\"184.0\"/><text class=\"tick\" x=\"34\" y=\"188.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"40\" y1=\"138.0\" x2=\"628\" y2=\"138.0\"/><text class=\"tick\" x=\"34\" y=\"142.0\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"40\" y1=\"92.0\" x2=\"628\" y2=\"92.0\"/><text class=\"tick\" x=\"34\" y=\"96.0\" text-anchor=\"end\">6</text><line class=\"grid\" x1=\"40\" y1=\"46.0\" x2=\"628\" y2=\"46.0\"/><text class=\"tick\" x=\"34\" y=\"50.0\" text-anchor=\"end\">8</text><text class=\"tick\" x=\"76.8\" y=\"248\" text-anchor=\"middle\">2020</text><text class=\"tick\" x=\"150.2\" y=\"248\" text-anchor=\"middle\">2021</text><text class=\"tick\" x=\"223.8\" y=\"248\" text-anchor=\"middle\">2022</text><text class=\"tick\" x=\"297.2\" y=\"248\" text-anchor=\"middle\">2023</text><path class=\"other-inst\" d=\"M285.2,230.0 V211.0 Q285.2,207.0 289.2,207.0 H305.2 Q309.2,207.0 309.2,211.0 V230.0 Z\"><title>2023: 1 most authors elsewhere</title></path><text class=\"value\" x=\"297.2\" y=\"201.0\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"370.8\" y=\"248\" text-anchor=\"middle\">2024</text><path class=\"other-inst\" d=\"M358.8,230.0 V211.0 Q358.8,207.0 362.8,207.0 H378.8 Q382.8,207.0 382.8,211.0 V230.0 Z\"><title>2024: 1 most authors elsewhere</title></path><text class=\"value\" x=\"370.8\" y=\"201.0\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"444.2\" y=\"248\" text-anchor=\"middle\">2025</text><path class=\"other-inst\" d=\"M432.2,230.0 V211.0 Q432.2,207.0 436.2,207.0 H452.2 Q456.2,207.0 456.2,211.0 V230.0 Z\"><title>2025: 1 most authors elsewhere</title></path><text class=\"value\" x=\"444.2\" y=\"201.0\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"517.8\" y=\"248\" text-anchor=\"middle\">2026</text><path class=\"own-inst\" d=\"M505.8,230.0 V184.0 Q505.8,184.0 505.8,184.0 H529.8 Q529.8,184.0 529.8,184.0 V230.0 Z\"><title>2026: 2 most authors from Phenikaa</title></path><path class=\"other-inst\" d=\"M505.8,182.0 V50.0 Q505.8,46.0 509.8,46.0 H525.8 Q529.8,46.0 529.8,50.0 V182.0 Z\"><title>2026: 6 most authors elsewhere</title></path><text class=\"value\" x=\"517.8\" y=\"40.0\" text-anchor=\"middle\">8</text><text class=\"tick\" x=\"591.2\" y=\"248\" text-anchor=\"middle\">2027</text></svg>",
-    "svg_vi": "<svg class=\"chart\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"Bài được nhận theo năm: Đa số tác giả cùng Phenikaa\"><rect class=\"own-inst\" x=\"40\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"58\" y=\"18\">Đa số tác giả cùng Phenikaa</text><rect class=\"other-inst\" x=\"242.8\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"260.8\" y=\"18\">Đa số tác giả ở đơn vị khác</text><rect class=\"unjudged\" x=\"445.6\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"463.6\" y=\"18\">Chưa rõ đơn vị</text><line class=\"axis\" x1=\"40\" y1=\"230.0\" x2=\"628\" y2=\"230.0\"/><text class=\"tick\" x=\"34\" y=\"234.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"40\" y1=\"184.0\" x2=\"628\" y2=\"184.0\"/><text class=\"tick\" x=\"34\" y=\"188.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"40\" y1=\"138.0\" x2=\"628\" y2=\"138.0\"/><text class=\"tick\" x=\"34\" y=\"142.0\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"40\" y1=\"92.0\" x2=\"628\" y2=\"92.0\"/><text class=\"tick\" x=\"34\" y=\"96.0\" text-anchor=\"end\">6</text><line class=\"grid\" x1=\"40\" y1=\"46.0\" x2=\"628\" y2=\"46.0\"/><text class=\"tick\" x=\"34\" y=\"50.0\" text-anchor=\"end\">8</text><text class=\"tick\" x=\"76.8\" y=\"248\" text-anchor=\"middle\">2020</text><text class=\"tick\" x=\"150.2\" y=\"248\" text-anchor=\"middle\">2021</text><text class=\"tick\" x=\"223.8\" y=\"248\" text-anchor=\"middle\">2022</text><text class=\"tick\" x=\"297.2\" y=\"248\" text-anchor=\"middle\">2023</text><path class=\"other-inst\" d=\"M285.2,230.0 V211.0 Q285.2,207.0 289.2,207.0 H305.2 Q309.2,207.0 309.2,211.0 V230.0 Z\"><title>2023: 1 bài đa số tác giả ở đơn vị khác</title></path><text class=\"value\" x=\"297.2\" y=\"201.0\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"370.8\" y=\"248\" text-anchor=\"middle\">2024</text><path class=\"other-inst\" d=\"M358.8,230.0 V211.0 Q358.8,207.0 362.8,207.0 H378.8 Q382.8,207.0 382.8,211.0 V230.0 Z\"><title>2024: 1 bài đa số tác giả ở đơn vị khác</title></path><text class=\"value\" x=\"370.8\" y=\"201.0\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"444.2\" y=\"248\" text-anchor=\"middle\">2025</text><path class=\"other-inst\" d=\"M432.2,230.0 V211.0 Q432.2,207.0 436.2,207.0 H452.2 Q456.2,207.0 456.2,211.0 V230.0 Z\"><title>2025: 1 bài đa số tác giả ở đơn vị khác</title></path><text class=\"value\" x=\"444.2\" y=\"201.0\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"517.8\" y=\"248\" text-anchor=\"middle\">2026</text><path class=\"own-inst\" d=\"M505.8,230.0 V184.0 Q505.8,184.0 505.8,184.0 H529.8 Q529.8,184.0 529.8,184.0 V230.0 Z\"><title>2026: 2 bài đa số tác giả cùng Phenikaa</title></path><path class=\"other-inst\" d=\"M505.8,182.0 V50.0 Q505.8,46.0 509.8,46.0 H525.8 Q529.8,46.0 529.8,50.0 V182.0 Z\"><title>2026: 6 bài đa số tác giả ở đơn vị khác</title></path><text class=\"value\" x=\"517.8\" y=\"40.0\" text-anchor=\"middle\">8</text><text class=\"tick\" x=\"591.2\" y=\"248\" text-anchor=\"middle\">2027</text></svg>"
+    "svg": "<svg class=\"chart\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"Accepted papers per year: Most authors from Phenikaa\"><rect class=\"own-inst\" x=\"40\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"58\" y=\"18\">Most authors from Phenikaa</text><rect class=\"other-inst\" x=\"236.4\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"254.4\" y=\"18\">Most authors elsewhere</text><rect class=\"unjudged\" x=\"407.20000000000005\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"425.20000000000005\" y=\"18\">Affiliations not known yet</text><line class=\"axis\" x1=\"40\" y1=\"230.0\" x2=\"628\" y2=\"230.0\"/><text class=\"tick\" x=\"34\" y=\"234.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"40\" y1=\"193.2\" x2=\"628\" y2=\"193.2\"/><text class=\"tick\" x=\"34\" y=\"197.2\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"40\" y1=\"156.4\" x2=\"628\" y2=\"156.4\"/><text class=\"tick\" x=\"34\" y=\"160.4\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"40\" y1=\"119.6\" x2=\"628\" y2=\"119.6\"/><text class=\"tick\" x=\"34\" y=\"123.6\" text-anchor=\"end\">6</text><line class=\"grid\" x1=\"40\" y1=\"82.8\" x2=\"628\" y2=\"82.8\"/><text class=\"tick\" x=\"34\" y=\"86.8\" text-anchor=\"end\">8</text><line class=\"grid\" x1=\"40\" y1=\"46.0\" x2=\"628\" y2=\"46.0\"/><text class=\"tick\" x=\"34\" y=\"50.0\" text-anchor=\"end\">10</text><text class=\"tick\" x=\"76.8\" y=\"248\" text-anchor=\"middle\">2020</text><text class=\"tick\" x=\"150.2\" y=\"248\" text-anchor=\"middle\">2021</text><text class=\"tick\" x=\"223.8\" y=\"248\" text-anchor=\"middle\">2022</text><text class=\"tick\" x=\"297.2\" y=\"248\" text-anchor=\"middle\">2023</text><path class=\"other-inst\" d=\"M285.2,230.0 V215.6 Q285.2,211.6 289.2,211.6 H305.2 Q309.2,211.6 309.2,215.6 V230.0 Z\"><title>2023: 1 most authors elsewhere</title></path><text class=\"value\" x=\"297.2\" y=\"205.6\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"370.8\" y=\"248\" text-anchor=\"middle\">2024</text><path class=\"other-inst\" d=\"M358.8,230.0 V215.6 Q358.8,211.6 362.8,211.6 H378.8 Q382.8,211.6 382.8,215.6 V230.0 Z\"><title>2024: 1 most authors elsewhere</title></path><text class=\"value\" x=\"370.8\" y=\"205.6\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"444.2\" y=\"248\" text-anchor=\"middle\">2025</text><path class=\"other-inst\" d=\"M432.2,230.0 V215.6 Q432.2,211.6 436.2,211.6 H452.2 Q456.2,211.6 456.2,215.6 V230.0 Z\"><title>2025: 1 most authors elsewhere</title></path><text class=\"value\" x=\"444.2\" y=\"205.6\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"517.8\" y=\"248\" text-anchor=\"middle\">2026</text><path class=\"own-inst\" d=\"M505.8,230.0 V193.2 Q505.8,193.2 505.8,193.2 H529.8 Q529.8,193.2 529.8,193.2 V230.0 Z\"><title>2026: 2 most authors from Phenikaa</title></path><path class=\"other-inst\" d=\"M505.8,191.2 V68.4 Q505.8,64.4 509.8,64.4 H525.8 Q529.8,64.4 529.8,68.4 V191.2 Z\"><title>2026: 7 most authors elsewhere</title></path><text class=\"value\" x=\"517.8\" y=\"58.4\" text-anchor=\"middle\">9</text><text class=\"tick\" x=\"591.2\" y=\"248\" text-anchor=\"middle\">2027</text><path class=\"unjudged\" d=\"M579.2,230.0 V215.6 Q579.2,211.6 583.2,211.6 H599.2 Q603.2,211.6 603.2,215.6 V230.0 Z\"><title>2027: 1 affiliations not known yet</title></path><text class=\"value\" x=\"591.2\" y=\"205.6\" text-anchor=\"middle\">1</text></svg>",
+    "svg_vi": "<svg class=\"chart\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"Bài được nhận theo năm: Đa số tác giả cùng Phenikaa\"><rect class=\"own-inst\" x=\"40\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"58\" y=\"18\">Đa số tác giả cùng Phenikaa</text><rect class=\"other-inst\" x=\"242.8\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"260.8\" y=\"18\">Đa số tác giả ở đơn vị khác</text><rect class=\"unjudged\" x=\"445.6\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"463.6\" y=\"18\">Chưa rõ đơn vị</text><line class=\"axis\" x1=\"40\" y1=\"230.0\" x2=\"628\" y2=\"230.0\"/><text class=\"tick\" x=\"34\" y=\"234.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"40\" y1=\"193.2\" x2=\"628\" y2=\"193.2\"/><text class=\"tick\" x=\"34\" y=\"197.2\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"40\" y1=\"156.4\" x2=\"628\" y2=\"156.4\"/><text class=\"tick\" x=\"34\" y=\"160.4\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"40\" y1=\"119.6\" x2=\"628\" y2=\"119.6\"/><text class=\"tick\" x=\"34\" y=\"123.6\" text-anchor=\"end\">6</text><line class=\"grid\" x1=\"40\" y1=\"82.8\" x2=\"628\" y2=\"82.8\"/><text class=\"tick\" x=\"34\" y=\"86.8\" text-anchor=\"end\">8</text><line class=\"grid\" x1=\"40\" y1=\"46.0\" x2=\"628\" y2=\"46.0\"/><text class=\"tick\" x=\"34\" y=\"50.0\" text-anchor=\"end\">10</text><text class=\"tick\" x=\"76.8\" y=\"248\" text-anchor=\"middle\">2020</text><text class=\"tick\" x=\"150.2\" y=\"248\" text-anchor=\"middle\">2021</text><text class=\"tick\" x=\"223.8\" y=\"248\" text-anchor=\"middle\">2022</text><text class=\"tick\" x=\"297.2\" y=\"248\" text-anchor=\"middle\">2023</text><path class=\"other-inst\" d=\"M285.2,230.0 V215.6 Q285.2,211.6 289.2,211.6 H305.2 Q309.2,211.6 309.2,215.6 V230.0 Z\"><title>2023: 1 bài đa số tác giả ở đơn vị khác</title></path><text class=\"value\" x=\"297.2\" y=\"205.6\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"370.8\" y=\"248\" text-anchor=\"middle\">2024</text><path class=\"other-inst\" d=\"M358.8,230.0 V215.6 Q358.8,211.6 362.8,211.6 H378.8 Q382.8,211.6 382.8,215.6 V230.0 Z\"><title>2024: 1 bài đa số tác giả ở đơn vị khác</title></path><text class=\"value\" x=\"370.8\" y=\"205.6\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"444.2\" y=\"248\" text-anchor=\"middle\">2025</text><path class=\"other-inst\" d=\"M432.2,230.0 V215.6 Q432.2,211.6 436.2,211.6 H452.2 Q456.2,211.6 456.2,215.6 V230.0 Z\"><title>2025: 1 bài đa số tác giả ở đơn vị khác</title></path><text class=\"value\" x=\"444.2\" y=\"205.6\" text-anchor=\"middle\">1</text><text class=\"tick\" x=\"517.8\" y=\"248\" text-anchor=\"middle\">2026</text><path class=\"own-inst\" d=\"M505.8,230.0 V193.2 Q505.8,193.2 505.8,193.2 H529.8 Q529.8,193.2 529.8,193.2 V230.0 Z\"><title>2026: 2 bài đa số tác giả cùng Phenikaa</title></path><path class=\"other-inst\" d=\"M505.8,191.2 V68.4 Q505.8,64.4 509.8,64.4 H525.8 Q529.8,64.4 529.8,68.4 V191.2 Z\"><title>2026: 7 bài đa số tác giả ở đơn vị khác</title></path><text class=\"value\" x=\"517.8\" y=\"58.4\" text-anchor=\"middle\">9</text><text class=\"tick\" x=\"591.2\" y=\"248\" text-anchor=\"middle\">2027</text><path class=\"unjudged\" d=\"M579.2,230.0 V215.6 Q579.2,211.6 583.2,211.6 H599.2 Q603.2,211.6 603.2,215.6 V230.0 Z\"><title>2027: 1 bài chưa rõ đơn vị</title></path><text class=\"value\" x=\"591.2\" y=\"205.6\" text-anchor=\"middle\">1</text></svg>"
    }
   },
   "score_areas": {
-   "AI": 1.92,
+   "AI": 2.5,
    "ML": 0.63,
    "CV": 0,
    "NLP": 0.29,
    "RB": 0
   },
-  "score": 1.44,
+  "score": 1.49,
   "recent": {
-   "score": 1.33,
-   "accepted": 8,
-   "own_page": 0,
-   "official": 8,
+   "score": 1.39,
+   "accepted": 10,
+   "own_page": 1,
+   "official": 9,
    "rejected": 4,
-   "rejected_estimated": 26,
+   "rejected_estimated": 32,
    "acceptance_rate": 24
   },
   "name_vi": "Trường Đại học Phenikaa",
