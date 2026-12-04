@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Hợp tác trong nước | Vietnam AIRankings</title>
+	<link rel="icon" href="/vn-at-top-ai-conference/favicon.svg" type="image/svg+xml">
+	<link rel="icon" href="/vn-at-top-ai-conference/favicon-32.png" type="image/png" sizes="32x32">
+	<link rel="apple-touch-icon" href="/vn-at-top-ai-conference/apple-touch-icon.png">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" type="text/css" href="/vn-at-top-ai-conference/style.css?v=80cb87c963">
+	<meta name="description" content="Mạng lưới đồng tác giả giữa các giảng viên tại Việt Nam qua các bài báo được nhận, bị từ chối và workshop.">
+	<link rel="canonical" href="https://thanhlexyz.github.io/vn-at-top-ai-conference/domestic/">
+	<meta property="og:site_name" content="Vietnam AIRankings">
+	<meta property="og:title" content="Hợp tác trong nước">
+	<meta property="og:description" content="Mạng lưới đồng tác giả giữa các giảng viên tại Việt Nam qua các bài báo được nhận, bị từ chối và workshop.">
+	<meta property="og:url" content="https://thanhlexyz.github.io/vn-at-top-ai-conference/domestic/">
+	<meta property="og:type" content="website">
+	<meta property="og:locale" content="vi_VN">
+	<meta name="twitter:card" content="summary">
+	<meta name="google-site-verification" content="ZF2zUtE9LsOWiwg3KrNvNiRSP0EQ4ULBMv6SMDXSTQQ">
+
+	<meta name="robots" content="index, follow">
+	<link rel="alternate" hreflang="vi" href="https://thanhlexyz.github.io/vn-at-top-ai-conference/domestic/">
+	<link rel="alternate" hreflang="en" href="https://thanhlexyz.github.io/vn-at-top-ai-conference/en/domestic/">
+</head>
+<body>
+<nav>
+	<span class="lang" aria-label="Ngôn ngữ">
+	<a href="/vn-at-top-ai-conference/domestic/" hreflang="vi" lang="vi" class="current" aria-current="true">🇻🇳 VI</a>
+	<a href="/vn-at-top-ai-conference/en/domestic/" hreflang="en" lang="en">🇬🇧 EN</a>
+	<button class="theme" type="button" title="Chuyển giữa giao diện sáng và tối" aria-label="Chuyển giữa giao diện sáng và tối">🌙</button>
+	</span>
+	<a class="site" href="/vn-at-top-ai-conference/">Vietnam AIRankings</a>
+	<span class="links">
+	<a href="/vn-at-top-ai-conference/">Giảng viên</a>
+	<a href="/vn-at-top-ai-conference/universities/">Trường</a>
+	<a href="/vn-at-top-ai-conference/conferences/">Hội nghị</a>
+	<a href="/vn-at-top-ai-conference/papers/">Bài báo</a>
+	<a href="/vn-at-top-ai-conference/domestic/" class="current">Hợp tác trong nước</a>
+	<a href="/vn-at-top-ai-conference/international/">Hợp tác quốc tế</a>
+	<a href="/vn-at-top-ai-conference/research/">Hướng nghiên cứu</a>
+	<a href="/vn-at-top-ai-conference/about/">Giới thiệu</a>
+	<a href="/vn-at-top-ai-conference/feedback/">Góp ý</a>
+	</span>
+</nav>
+<main class="wide">
+<header><h1>Hợp tác trong nước</h1></header>
+<article>
+
+<p>Biểu đồ trực quan hóa mạng lưới đồng tác giả giữa các giảng viên trong danh sách theo dõi. Mỗi vòng tròn đại diện cho một giảng viên, đường nối thể hiện mối quan hệ hợp tác công bố chung và con số trên mỗi đường biểu thị số lượng bài báo cùng thực hiện.</p>
+
+<div class="with-toc graph-page">
+<aside class="toc legend-box" aria-label="Trường">
+<p class="toc-title">Trường</p>
+<ul class="graph-legend">
+	<li data-color="c-blue"><span class="dot c-blue"></span><img class="legend-logo" src="/vn-at-top-ai-conference/img/institutions/vinuni.png" alt="" loading="lazy"><a href="/vn-at-top-ai-conference/universities/vinuni/" title="Trường Đại học VinUni">VinUni</a></li>
+	<li data-color="c-red"><span class="dot c-red"></span><img class="legend-logo" src="/vn-at-top-ai-conference/img/institutions/hust.svg" alt="" loading="lazy"><a href="/vn-at-top-ai-conference/universities/hust/" title="Đại học Bách khoa Hà Nội">HUST</a></li>
+	<li data-color="g-ochre"><span class="dot g-ochre"></span><img class="legend-logo" src="/vn-at-top-ai-conference/img/institutions/uit.svg" alt="" loading="lazy"><a href="/vn-at-top-ai-conference/universities/uit/" title="Trường Đại học Công nghệ Thông tin, ĐHQG-HCM">UIT</a></li>
+	<li data-color="g-green"><span class="dot g-green"></span><img class="legend-logo" src="/vn-at-top-ai-conference/img/institutions/phenikaa.png" alt="" loading="lazy"><a href="/vn-at-top-ai-conference/universities/phenikaa/" title="Trường Đại học Phenikaa">Phenikaa</a></li>
+	<li data-color="c-cyan"><span class="dot c-cyan"></span><img class="legend-logo" src="/vn-at-top-ai-conference/img/institutions/hcmus.png" alt="" loading="lazy"><a href="/vn-at-top-ai-conference/universities/hcmus/" title="Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM">HCMUS</a></li>
+	<li data-color="g-purple"><span class="dot g-purple"></span><img class="legend-logo" src="/vn-at-top-ai-conference/img/institutions/ptit.png" alt="" loading="lazy"><a href="/vn-at-top-ai-conference/universities/ptit/" title="Học viện Công nghệ Bưu chính Viễn thông">PTIT</a></li>
+	<li data-color="ring g-ochre"><span class="dot ring g-ochre"></span><img class="legend-logo" src="/vn-at-top-ai-conference/img/institutions/vnu-uet.svg" alt="" loading="lazy"><a href="/vn-at-top-ai-conference/universities/vnu-uet/" title="Trường Đại học Công nghệ, ĐHQGHN">VNU-UET</a></li>
+	<li data-color="ring g-green"><span class="dot ring g-green"></span><img class="legend-logo" src="/vn-at-top-ai-conference/img/institutions/hcmut.svg" alt="" loading="lazy"><a href="/vn-at-top-ai-conference/universities/hcmut/" title="Ho Chi Minh City University of Technology">HCMUT</a></li>
+	<li data-color="ring g-purple"><span class="dot ring g-purple"></span><img class="legend-logo" src="/vn-at-top-ai-conference/img/institutions/rmit.svg" alt="" loading="lazy"><a href="/vn-at-top-ai-conference/universities/rmit/" title="Đại học RMIT Việt Nam">RMIT</a></li>
+	<li data-color="c0"><span class="dot c0"></span>khác</li>
+	<li class="edge-key"><span class="line-key"></span>độ dày và con số trên đường: số bài chung; số trong vòng tròn: số liên kết</li>
+</ul>
+</aside>
+<div class="toc-body">
+<div class="graph-tools">
+<p class="period-tools" hidden><button type="button" class="graph-period" aria-pressed="false" data-alt="Năm qua" data-alt-title="Bấm để xem tổng từ 2020" title="Bấm để chỉ xem năm qua (các bài có kết quả từ 12/2025)">Tổng</button></p>
+<p class="graph-search" hidden><label for="graph-search-input">Tìm theo tên</label> <input id="graph-search-input" type="search" list="graph-names" placeholder="Tên" autocomplete="off" data-none="Không có ai trên đồ thị khớp với “{q}”."> <span class="search-status note" aria-live="polite"></span></p>
+<datalist id="graph-names"><option value="An Mai"></option><option value="Bùi Trọng Đức"></option><option value="Chu Thị Mai Hồng"></option><option value="Cong-Tinh Dao"></option><option value="Duy M. H. Nguyen"></option><option value="Dương Nguyên Vũ"></option><option value="Đàm Quang Tuấn"></option><option value="Đặng Hoàng Long"></option><option value="Đinh Ngọc Thạnh"></option><option value="Đinh Viết Sang"></option><option value="Đoàn Đăng Khoa"></option><option value="Đỗ Ngọc Minh"></option><option value="Đỗ Ngọc Tuấn"></option><option value="Hà Xuân Sơn"></option><option value="Hien D. Nguyen"></option><option value="Hoàng Đình Cường"></option><option value="Hoàng Thanh Tùng"></option><option value="Huỳnh Thành Trung"></option><option value="Huỳnh Thị Thanh Bình"></option><option value="Lê Duy Dũng"></option><option value="Lê Đình Duy"></option><option value="Lê Đức Trọng"></option><option value="Lê Hải Nam"></option><option value="Lê Minh Huy"></option><option value="Lê Phước Danh"></option><option value="Lê Thái An"></option><option value="Lê Trung Nghĩa"></option><option value="Lê Xuân Bách"></option><option value="Lương Ngọc Hoàng"></option><option value="Ngô Đức Thành"></option><option value="Ngô Văn Linh"></option><option value="Nguyễn Đức Minh"></option><option value="Nguyễn Phi Lê"></option><option value="Nguyễn Thái Khánh"></option><option value="Nguyễn Thanh Bình"></option><option value="Nguyễn Thanh Hải"></option><option value="Nguyễn Thị Hạnh"></option><option value="Nguyễn Thị Ngọc Diệp"></option><option value="Nguyễn Thị Ngọc Huyền"></option><option value="Nguyễn Thị Thủy"></option><option value="Nguyễn Thị Thùy Uyên"></option><option value="Nguyễn Tú Uyên"></option><option value="Nguyễn Tuấn Bình"></option><option value="Nguyễn Văn Đức"></option><option value="Nguyễn Văn Sơn"></option><option value="Nguyễn Văn Vũ"></option><option value="Nguyễn Viết Hưng"></option><option value="Phạm Chí Thanh"></option><option value="Phạm Huy Hiệu"></option><option value="Phạm Thị Quỳnh Trang"></option><option value="Phạm Văn Cảnh"></option><option value="Phạm Văn Cường"></option><option value="Phan Minh Quân"></option><option value="Phan Nguyễn Minh Thảo"></option><option value="Tạ Duy Hoàng"></option><option value="Thân Quang Khoát"></option><option value="Trần Đình Tân"></option><option value="Trần Minh Triết"></option><option value="Trần Nhật Quang"></option><option value="Trần Thị Hương"></option><option value="Trần Tiến Công"></option><option value="Trần Trương Tuấn Phát"></option><option value="Trần Văn Quý"></option><option value="Trịnh Văn Chiến"></option><option value="Võ Ngọc Bích Uyên"></option><option value="Vũ Nhật Minh"></option></datalist>
+<p class="zoom-tools" hidden><button type="button" data-zoom="in" title="Phóng to" aria-label="Phóng to">+</button><button type="button" data-zoom="out" title="Thu nhỏ" aria-label="Thu nhỏ">&minus;</button><button type="button" data-zoom="reset" title="Xem toàn bộ đồ thị">Đặt lại</button><span class="note">Ctrl/⌘ &#43; cuộn chuột hoặc chụm hai ngón để phóng to, kéo để di chuyển</span></p>
+</div>
+
+<figure class="graph">
+<svg class="net" viewBox="0 0 1500 1218" style="--w: 1500" role="img" aria-label="Hợp tác trong nước">
+	<line class="edge" data-a="ngo-van-linh" data-b="nguyen-thi-ngoc-diep" x1="395.9" y1="692.4" x2="331" y2="693.6" stroke-width="5.5" data-rw="4.2"><title>Ngô Văn Linh – Nguyễn Thị Ngọc Diệp: 9 bài</title></line>
+	<line class="edge" data-a="dinh-viet-sang" data-b="ngo-van-linh" x1="297.8" y1="614.4" x2="395.9" y2="692.4" stroke-width="4.9" data-rw="2.6"><title>Đinh Viết Sang – Ngô Văn Linh: 7 bài</title></line>
+	<line class="edge" data-a="nam-le-hai" data-b="ngo-van-linh" x1="284" y1="774.3" x2="395.9" y2="692.4" stroke-width="4.9" data-rw="3.8"><title>Lê Hải Nam – Ngô Văn Linh: 7 bài</title></line>
+	<line class="edge" data-a="duy-m-h-nguyen" data-b="khoa-d-doan" x1="608.8" y1="770.4" x2="332" y2="495.3" stroke-width="4.6" data-rw="4.6"><title>Duy M. H. Nguyen – Đoàn Đăng Khoa: 6 bài</title></line>
+	<line class="edge" data-a="phat-t-tran-truong" data-b="son-ha-xuan" x1="702.4" y1="245.9" x2="710" y2="368.3" stroke-width="4.6" data-rw="4.6"><title>Trần Trương Tuấn Phát – Hà Xuân Sơn: 6 bài</title></line>
+	<line class="edge" data-a="phat-t-tran-truong" data-b="xuan-bach-le" x1="702.4" y1="245.9" x2="749.7" y2="303.6" stroke-width="4.6" data-rw="4.6"><title>Trần Trương Tuấn Phát – Lê Xuân Bách: 6 bài</title></line>
+	<line class="edge" data-a="son-ha-xuan" data-b="xuan-bach-le" x1="710" y1="368.3" x2="749.7" y2="303.6" stroke-width="4.6" data-rw="4.6"><title>Hà Xuân Sơn – Lê Xuân Bách: 6 bài</title></line>
+	<line class="edge" data-a="minh-triet-tran" data-b="trung-nghia-le" x1="273.6" y1="1071.9" x2="248.8" y2="1174.6" stroke-width="4.2" data-rw="2.6"><title>Trần Minh Triết – Lê Trung Nghĩa: 5 bài</title></line>
+	<line class="edge" data-a="an-thai-le" data-b="duy-m-h-nguyen" x1="542.8" y1="660.9" x2="608.8" y2="770.4" stroke-width="3.8" data-rw="3.8"><title>Lê Thái An – Duy M. H. Nguyen: 4 bài</title></line>
+	<line class="edge" data-a="an-thai-le" data-b="khoa-d-doan" x1="542.8" y1="660.9" x2="332" y2="495.3" stroke-width="3.8" data-rw="3.8"><title>Lê Thái An – Đoàn Đăng Khoa: 4 bài</title></line>
+	<line class="edge" data-a="an-thai-le" data-b="vu-n-duong" x1="542.8" y1="660.9" x2="475.8" y2="680.6" stroke-width="3.8" data-rw="3.8"><title>Lê Thái An – Dương Nguyên Vũ: 4 bài</title></line>
+	<line class="edge" data-a="binh-t-nguyen" data-b="khoa-d-doan" x1="654" y1="497" x2="332" y2="495.3" stroke-width="3.8" data-rw="3.8"><title>Nguyễn Tuấn Bình – Đoàn Đăng Khoa: 4 bài</title></line>
+	<line class="edge" data-a="canh-v-pham" data-b="tan-d-tran" x1="1018.7" y1="346.5" x2="1036.7" y2="392.5" stroke-width="3.8" data-rw="2.6"><title>Phạm Văn Cảnh – Trần Đình Tân: 4 bài</title></line>
+	<line class="edge" data-a="khoa-d-doan" data-b="thanh-binh-nguyen" x1="332" y1="495.3" x2="428.3" y2="435.3" stroke-width="3.8" data-rw="1"><title>Đoàn Đăng Khoa – Nguyễn Thanh Bình: 4 bài</title></line>
+	<line class="edge" data-a="phi-le-nguyen" data-b="thanh-trung-huynh" x1="200" y1="442.9" x2="191.8" y2="541.2" stroke-width="3.8" data-rw="3.3"><title>Nguyễn Phi Lê – Huỳnh Thành Trung: 4 bài</title></line>
+	<line class="edge" data-a="bui-trong-duc" data-b="huynh-thi-thanh-binh" x1="501.8" y1="156.5" x2="394.5" y2="200.7" stroke-width="3.3" data-rw="3.3"><title>Bùi Trọng Đức – Huỳnh Thị Thanh Bình: 3 bài</title></line>
+	<line class="edge r0" data-a="cong-tran" data-b="cuong-pham" x1="1238" y1="1088.5" x2="1150.6" y2="1038.7" stroke-width="3.3" data-rw="0"><title>Trần Tiến Công – Phạm Văn Cường: 3 bài</title></line>
+	<line class="edge" data-a="duy-dinh-le" data-b="thanh-duc-ngo" x1="543.9" y1="1089.2" x2="431.5" y2="1094.7" stroke-width="3.3" data-rw="3.3"><title>Lê Đình Duy – Ngô Đức Thành: 3 bài</title></line>
+	<line class="edge" data-a="duy-m-h-nguyen" data-b="tuan-dam" x1="608.8" y1="770.4" x2="606.2" y2="527" stroke-width="3.3" data-rw="3.3"><title>Duy M. H. Nguyen – Đàm Quang Tuấn: 3 bài</title></line>
+	<line class="edge" data-a="duy-m-h-nguyen" data-b="vu-n-duong" x1="608.8" y1="770.4" x2="475.8" y2="680.6" stroke-width="3.3" data-rw="3.3"><title>Duy M. H. Nguyen – Dương Nguyên Vũ: 3 bài</title></line>
+	<line class="edge r0" data-a="hieu-pham" data-b="phi-le-nguyen" x1="83.3" y1="518.5" x2="200" y2="442.9" stroke-width="3.3" data-rw="0"><title>Phạm Huy Hiệu – Nguyễn Phi Lê: 3 bài</title></line>
+	<line class="edge" data-a="hoang-ta" data-b="tuan-dam" x1="683.2" y1="596.6" x2="606.2" y2="527" stroke-width="3.3" data-rw="3.3"><title>Tạ Duy Hoàng – Đàm Quang Tuấn: 3 bài</title></line>
+	<line class="edge" data-a="khoa-d-doan" data-b="vu-n-duong" x1="332" y1="495.3" x2="475.8" y2="680.6" stroke-width="3.3" data-rw="3.3"><title>Đoàn Đăng Khoa – Dương Nguyên Vũ: 3 bài</title></line>
+	<line class="edge" data-a="nam-le-hai" data-b="nguyen-thi-ngoc-diep" x1="284" y1="774.3" x2="331" y2="693.6" stroke-width="3.3" data-rw="1"><title>Lê Hải Nam – Nguyễn Thị Ngọc Diệp: 3 bài</title></line>
+	<line class="edge" data-a="ngo-van-linh" data-b="ngoc-thanh-dinh" x1="395.9" y1="692.4" x2="388.2" y2="810.7" stroke-width="3.3" data-rw="3.3"><title>Ngô Văn Linh – Đinh Ngọc Thạnh: 3 bài</title></line>
+	<line class="edge" data-a="an-thai-le" data-b="dung-d-le" x1="542.8" y1="660.9" x2="465.3" y2="731.8" stroke-width="2.6" data-rw="2.6"><title>Lê Thái An – Lê Duy Dũng: 2 bài</title></line>
+	<line class="edge" data-a="an-thai-le" data-b="minh-nhat-vu" x1="542.8" y1="660.9" x2="539.9" y2="549.8" stroke-width="2.6" data-rw="2.6"><title>Lê Thái An – Vũ Nhật Minh: 2 bài</title></line>
+	<line class="edge" data-a="an-thai-le" data-b="tuan-dam" x1="542.8" y1="660.9" x2="606.2" y2="527" stroke-width="2.6" data-rw="2.6"><title>Lê Thái An – Đàm Quang Tuấn: 2 bài</title></line>
+	<line class="edge" data-a="danh-le-phuoc" data-b="khoa-d-doan" x1="542.5" y1="462" x2="332" y2="495.3" stroke-width="2.6" data-rw="1"><title>Lê Phước Danh – Đoàn Đăng Khoa: 2 bài</title></line>
+	<line class="edge" data-a="dinh-cuong-hoang" data-b="minhhuy-le" x1="1017.4" y1="447.2" x2="1035.4" y2="493.2" stroke-width="2.6" data-rw="2.6"><title>Hoàng Đình Cường – Lê Minh Huy: 2 bài</title></line>
+	<line class="edge" data-a="dinh-viet-sang" data-b="nguyen-thi-ngoc-diep" x1="297.8" y1="614.4" x2="331" y2="693.6" stroke-width="2.6" data-rw="1"><title>Đinh Viết Sang – Nguyễn Thị Ngọc Diệp: 2 bài</title></line>
+	<line class="edge" data-a="duc-trong-le" data-b="quynh-trang-pham-thi" x1="1233.3" y1="346.5" x2="1251.3" y2="392.5" stroke-width="2.6" data-rw="2.6"><title>Lê Đức Trọng – Phạm Thị Quỳnh Trang: 2 bài</title></line>
+	<line class="edge" data-a="dung-d-le" data-b="duy-m-h-nguyen" x1="465.3" y1="731.8" x2="608.8" y2="770.4" stroke-width="2.6" data-rw="2.6"><title>Lê Duy Dũng – Duy M. H. Nguyen: 2 bài</title></line>
+	<line class="edge" data-a="dung-d-le" data-b="vu-n-duong" x1="465.3" y1="731.8" x2="475.8" y2="680.6" stroke-width="2.6" data-rw="2.6"><title>Lê Duy Dũng – Dương Nguyên Vũ: 2 bài</title></line>
+	<line class="edge" data-a="duy-m-h-nguyen" data-b="minh-nhat-vu" x1="608.8" y1="770.4" x2="539.9" y2="549.8" stroke-width="2.6" data-rw="2.6"><title>Duy M. H. Nguyen – Vũ Nhật Minh: 2 bài</title></line>
+	<line class="edge" data-a="hieu-pham" data-b="thanh-trung-huynh" x1="83.3" y1="518.5" x2="191.8" y2="541.2" stroke-width="2.6" data-rw="2.6"><title>Phạm Huy Hiệu – Huỳnh Thành Trung: 2 bài</title></line>
+	<line class="edge r0" data-a="hoang-thanh-tung" data-b="khoa-d-doan" x1="374.6" y1="366.9" x2="332" y2="495.3" stroke-width="2.6" data-rw="0"><title>Hoàng Thanh Tùng – Đoàn Đăng Khoa: 2 bài</title></line>
+	<line class="edge" data-a="huynh-thi-thanh-binh" data-b="nguyen-thi-hanh" x1="394.5" y1="200.7" x2="277.8" y2="278.3" stroke-width="2.6" data-rw="2.6"><title>Huỳnh Thị Thanh Bình – Nguyễn Thị Hạnh: 2 bài</title></line>
+	<line class="edge" data-a="huynh-thi-thanh-binh" data-b="son-van-nguyen" x1="394.5" y1="200.7" x2="279.1" y2="133.9" stroke-width="2.6" data-rw="2.6"><title>Huỳnh Thị Thanh Bình – Nguyễn Văn Sơn: 2 bài</title></line>
+	<line class="edge" data-a="khoa-d-doan" data-b="minh-nhat-vu" x1="332" y1="495.3" x2="539.9" y2="549.8" stroke-width="2.6" data-rw="2.6"><title>Đoàn Đăng Khoa – Vũ Nhật Minh: 2 bài</title></line>
+	<line class="edge" data-a="khoa-d-doan" data-b="tuan-dam" x1="332" y1="495.3" x2="606.2" y2="527" stroke-width="2.6" data-rw="2.6"><title>Đoàn Đăng Khoa – Đàm Quang Tuấn: 2 bài</title></line>
+	<line class="edge" data-a="minh-triet-tran" data-b="quy-van-tran" x1="273.6" y1="1071.9" x2="143.9" y2="1069.5" stroke-width="2.6" data-rw="2.6"><title>Trần Minh Triết – Trần Văn Quý: 2 bài</title></line>
+	<line class="edge" data-a="minh-triet-tran" data-b="vu-nguyen" x1="273.6" y1="1071.9" x2="207.8" y2="965.6" stroke-width="2.6" data-rw="2.6"><title>Trần Minh Triết – Nguyễn Văn Vũ: 2 bài</title></line>
+	<line class="edge r0" data-a="ngoc-hoang-luong" data-b="quan-minh-phan" x1="1236.8" y1="447.2" x2="1254.8" y2="493.2" stroke-width="2.6" data-rw="0"><title>Lương Ngọc Hoàng – Phan Minh Quân: 2 bài</title></line>
+	<line class="edge" data-a="nguyen-thi-hanh" data-b="son-van-nguyen" x1="277.8" y1="278.3" x2="279.1" y2="133.9" stroke-width="2.6" data-rw="2.6"><title>Nguyễn Thị Hạnh – Nguyễn Văn Sơn: 2 bài</title></line>
+	<line class="edge" data-a="quy-van-tran" data-b="vu-nguyen" x1="143.9" y1="1069.5" x2="207.8" y2="965.6" stroke-width="2.6" data-rw="2.6"><title>Trần Văn Quý – Nguyễn Văn Vũ: 2 bài</title></line>
+	<line class="edge r0" data-a="an-mai" data-b="khoa-d-doan" x1="456.4" y1="320.9" x2="332" y2="495.3" stroke-width="1" data-rw="0"><title>An Mai – Đoàn Đăng Khoa: 1 bài</title></line>
+	<line class="edge r0" data-a="an-mai" data-b="thanh-binh-nguyen" x1="456.4" y1="320.9" x2="428.3" y2="435.3" stroke-width="1" data-rw="0"><title>An Mai – Nguyễn Thanh Bình: 1 bài</title></line>
+	<line class="edge" data-a="binh-t-nguyen" data-b="danh-le-phuoc" x1="654" y1="497" x2="542.5" y2="462" stroke-width="1" data-rw="1"><title>Nguyễn Tuấn Bình – Lê Phước Danh: 1 bài</title></line>
+	<line class="edge" data-a="binh-t-nguyen" data-b="duy-m-h-nguyen" x1="654" y1="497" x2="608.8" y2="770.4" stroke-width="1" data-rw="1"><title>Nguyễn Tuấn Bình – Duy M. H. Nguyen: 1 bài</title></line>
+	<line class="edge" data-a="binh-t-nguyen" data-b="hong-t-m-chu" x1="654" y1="497" x2="731.9" y2="404.5" stroke-width="1" data-rw="1"><title>Nguyễn Tuấn Bình – Chu Thị Mai Hồng: 1 bài</title></line>
+	<line class="edge" data-a="cong-tinh-dao" data-b="hai-thanh-nguyen" x1="1126.7" y1="269.1" x2="1236.7" y2="246.1" stroke-width="1" data-rw="1"><title>Cong-Tinh Dao – Nguyễn Thanh Hải: 1 bài</title></line>
+	<line class="edge" data-a="cong-tinh-dao" data-b="thao-nguyen-minh-phan" x1="1126.7" y1="269.1" x2="1236.7" y2="292.1" stroke-width="1" data-rw="1"><title>Cong-Tinh Dao – Phan Nguyễn Minh Thảo: 1 bài</title></line>
+	<line class="edge r0" data-a="cong-tran" data-b="huyen-nguyen" x1="1238" y1="1088.5" x2="1265.1" y2="965.1" stroke-width="1" data-rw="0"><title>Trần Tiến Công – Nguyễn Thị Ngọc Huyền: 1 bài</title></line>
+	<line class="edge r0" data-a="cuong-pham" data-b="huyen-nguyen" x1="1150.6" y1="1038.7" x2="1265.1" y2="965.1" stroke-width="1" data-rw="0"><title>Phạm Văn Cường – Nguyễn Thị Ngọc Huyền: 1 bài</title></line>
+	<line class="edge" data-a="cuong-pham" data-b="uyen-n-b-vo" x1="1150.6" y1="1038.7" x2="1006.7" y2="1028.8" stroke-width="1" data-rw="1"><title>Phạm Văn Cường – Võ Ngọc Bích Uyên: 1 bài</title></line>
+	<line class="edge" data-a="danh-le-phuoc" data-b="son-ha-xuan" x1="542.5" y1="462" x2="710" y2="368.3" stroke-width="1" data-rw="1"><title>Lê Phước Danh – Hà Xuân Sơn: 1 bài</title></line>
+	<line class="edge r0" data-a="danh-le-phuoc" data-b="thanh-binh-nguyen" x1="542.5" y1="462" x2="428.3" y2="435.3" stroke-width="1" data-rw="0"><title>Lê Phước Danh – Nguyễn Thanh Bình: 1 bài</title></line>
+	<line class="edge r0" data-a="dinh-viet-sang" data-b="nam-le-hai" x1="297.8" y1="614.4" x2="284" y2="774.3" stroke-width="1" data-rw="0"><title>Đinh Viết Sang – Lê Hải Nam: 1 bài</title></line>
+	<line class="edge" data-a="dung-d-le" data-b="khoa-d-doan" x1="465.3" y1="731.8" x2="332" y2="495.3" stroke-width="1" data-rw="1"><title>Lê Duy Dũng – Đoàn Đăng Khoa: 1 bài</title></line>
+	<line class="edge r0" data-a="dung-d-le" data-b="than-quang-khoat" x1="465.3" y1="731.8" x2="451.5" y2="877.3" stroke-width="1" data-rw="0"><title>Lê Duy Dũng – Thân Quang Khoát: 1 bài</title></line>
+	<line class="edge" data-a="duy-m-h-nguyen" data-b="thi-thuy-uyen-nguyen" x1="608.8" y1="770.4" x2="656.1" y2="811.9" stroke-width="1" data-rw="1"><title>Duy M. H. Nguyen – Nguyễn Thị Thùy Uyên: 1 bài</title></line>
+	<line class="edge" data-a="hai-thanh-nguyen" data-b="thao-nguyen-minh-phan" x1="1236.7" y1="246.1" x2="1236.7" y2="292.1" stroke-width="1" data-rw="1"><title>Nguyễn Thanh Hải – Phan Nguyễn Minh Thảo: 1 bài</title></line>
+	<line class="edge" data-a="hien-d-nguyen" data-b="hung-nguyen" x1="1016.1" y1="545.7" x2="1034.1" y2="591.7" stroke-width="1" data-rw="1"><title>Hien D. Nguyen – Nguyễn Viết Hưng: 1 bài</title></line>
+	<line class="edge r0" data-a="hoang-thanh-tung" data-b="huynh-thi-thanh-binh" x1="374.6" y1="366.9" x2="394.5" y2="200.7" stroke-width="1" data-rw="0"><title>Hoàng Thanh Tùng – Huỳnh Thị Thanh Bình: 1 bài</title></line>
+	<line class="edge" data-a="huynh-thi-thanh-binh" data-b="nguyen-duc-minh" x1="394.5" y1="200.7" x2="391" y2="41" stroke-width="1" data-rw="1"><title>Huỳnh Thị Thanh Bình – Nguyễn Đức Minh: 1 bài</title></line>
+	<line class="edge" data-a="huynh-thi-thanh-binh" data-b="tran-thi-huong" x1="394.5" y1="200.7" x2="284.1" y2="79.5" stroke-width="1" data-rw="1"><title>Huỳnh Thị Thanh Bình – Trần Thị Hương: 1 bài</title></line>
+	<line class="edge r0" data-a="khoa-d-doan" data-b="minh-do" x1="332" y1="495.3" x2="325.1" y2="571.6" stroke-width="1" data-rw="0"><title>Đoàn Đăng Khoa – Đỗ Ngọc Minh: 1 bài</title></line>
+	<line class="edge" data-a="khoa-d-doan" data-b="ngo-van-linh" x1="332" y1="495.3" x2="395.9" y2="692.4" stroke-width="1" data-rw="1"><title>Đoàn Đăng Khoa – Ngô Văn Linh: 1 bài</title></line>
+	<line class="edge" data-a="long-hoang-dang" data-b="tuan-do" x1="1017.4" y1="102.1" x2="1035.4" y2="148.1" stroke-width="1" data-rw="1"><title>Đặng Hoàng Long – Đỗ Ngọc Tuấn: 1 bài</title></line>
+	<line class="edge" data-a="minh-do" data-b="phi-le-nguyen" x1="325.1" y1="571.6" x2="200" y2="442.9" stroke-width="1" data-rw="1"><title>Đỗ Ngọc Minh – Nguyễn Phi Lê: 1 bài</title></line>
+	<line class="edge" data-a="minh-do" data-b="thanh-trung-huynh" x1="325.1" y1="571.6" x2="191.8" y2="541.2" stroke-width="1" data-rw="1"><title>Đỗ Ngọc Minh – Huỳnh Thành Trung: 1 bài</title></line>
+	<line class="edge" data-a="minh-nhat-vu" data-b="tuan-dam" x1="539.9" y1="549.8" x2="606.2" y2="527" stroke-width="1" data-rw="1"><title>Vũ Nhật Minh – Đàm Quang Tuấn: 1 bài</title></line>
+	<line class="edge" data-a="minh-nhat-vu" data-b="vu-n-duong" x1="539.9" y1="549.8" x2="475.8" y2="680.6" stroke-width="1" data-rw="1"><title>Vũ Nhật Minh – Dương Nguyên Vũ: 1 bài</title></line>
+	<line class="edge r0" data-a="minh-triet-tran" data-b="thanh-duc-ngo" x1="273.6" y1="1071.9" x2="431.5" y2="1094.7" stroke-width="1" data-rw="0"><title>Trần Minh Triết – Ngô Đức Thành: 1 bài</title></line>
+	<line class="edge" data-a="ngo-van-linh" data-b="than-quang-khoat" x1="395.9" y1="692.4" x2="451.5" y2="877.3" stroke-width="1" data-rw="1"><title>Ngô Văn Linh – Thân Quang Khoát: 1 bài</title></line>
+	<line class="edge" data-a="nguyen-tu-uyen" data-b="tuan-do" x1="1017.4" y1="194.1" x2="1035.4" y2="148.1" stroke-width="1" data-rw="1"><title>Nguyễn Tú Uyên – Đỗ Ngọc Tuấn: 1 bài</title></line>
+	<line class="edge" data-a="nhat-quang-tran" data-b="thuy-t-nguyen" x1="1250.9" y1="545.7" x2="1268.9" y2="591.7" stroke-width="1" data-rw="1"><title>Trần Nhật Quang – Nguyễn Thị Thủy: 1 bài</title></line>
+	<line class="edge" data-a="phat-t-tran-truong" data-b="thanh-pham-chi" x1="702.4" y1="245.9" x2="887.9" y2="312.5" stroke-width="1" data-rw="1"><title>Trần Trương Tuấn Phát – Phạm Chí Thanh: 1 bài</title></line>
+	<line class="edge" data-a="son-ha-xuan" data-b="thanh-pham-chi" x1="710" y1="368.3" x2="887.9" y2="312.5" stroke-width="1" data-rw="1"><title>Hà Xuân Sơn – Phạm Chí Thanh: 1 bài</title></line>
+	<line class="edge" data-a="thai-khanh-nguyen" data-b="uyen-n-b-vo" x1="865.1" y1="1024.4" x2="1006.7" y2="1028.8" stroke-width="1" data-rw="1"><title>Nguyễn Thái Khánh – Võ Ngọc Bích Uyên: 1 bài</title></line>
+	<line class="edge" data-a="thanh-pham-chi" data-b="xuan-bach-le" x1="887.9" y1="312.5" x2="749.7" y2="303.6" stroke-width="1" data-rw="1"><title>Phạm Chí Thanh – Lê Xuân Bách: 1 bài</title></line>
+	<line class="edge r0" data-a="trinh-van-chien" data-b="van-duc-nguyen" x1="1016.1" y1="644.8" x2="1034.1" y2="690.8" stroke-width="1" data-rw="0"><title>Trịnh Văn Chiến – Nguyễn Văn Đức: 1 bài</title></line>
+	<line class="edge" data-a="tuan-dam" data-b="vu-n-duong" x1="606.2" y1="527" x2="475.8" y2="680.6" stroke-width="1" data-rw="1"><title>Đàm Quang Tuấn – Dương Nguyên Vũ: 1 bài</title></line>
+	<text class="ew" data-a="ngo-van-linh" data-b="nguyen-thi-ngoc-diep" x="363.5" y="697" text-anchor="middle" data-r="5">9</text>
+	<text class="ew" data-a="dinh-viet-sang" data-b="ngo-van-linh" x="325.3" y="640.2" text-anchor="middle" data-r="2">7</text>
+	<text class="ew" data-a="nam-le-hai" data-b="ngo-van-linh" x="340" y="737.3" text-anchor="middle" data-r="4">7</text>
+	<text class="ew" data-a="duy-m-h-nguyen" data-b="khoa-d-doan" x="470.4" y="636.8" text-anchor="middle" data-r="6">6</text>
+	<text class="ew" data-a="phat-t-tran-truong" data-b="son-ha-xuan" x="706.2" y="311.1" text-anchor="middle" data-r="6">6</text>
+	<text class="ew" data-a="phat-t-tran-truong" data-b="xuan-bach-le" x="726.1" y="278.8" text-anchor="middle" data-r="6">6</text>
+	<text class="ew" data-a="son-ha-xuan" data-b="xuan-bach-le" x="729.8" y="340" text-anchor="middle" data-r="6">6</text>
+	<text class="ew" data-a="minh-triet-tran" data-b="trung-nghia-le" x="261.2" y="1127.2" text-anchor="middle" data-r="2">5</text>
+	<text class="ew" data-a="an-thai-le" data-b="duy-m-h-nguyen" x="570.5" y="710.9" text-anchor="middle" data-r="4">4</text>
+	<text class="ew" data-a="an-thai-le" data-b="khoa-d-doan" x="454.3" y="595.3" text-anchor="middle" data-r="4">4</text>
+	<text class="ew" data-a="an-thai-le" data-b="vu-n-duong" x="509.3" y="674.8" text-anchor="middle" data-r="4">4</text>
+	<text class="ew" data-a="binh-t-nguyen" data-b="khoa-d-doan" x="493" y="500.1" text-anchor="middle" data-r="4">4</text>
+	<text class="ew" data-a="canh-v-pham" data-b="tan-d-tran" x="1027.7" y="373.5" text-anchor="middle" data-r="2">4</text>
+	<text class="ew r0" data-a="khoa-d-doan" data-b="thanh-binh-nguyen" x="380.1" y="469.3" text-anchor="middle" data-r="1">4</text>
+	<text class="ew" data-a="phi-le-nguyen" data-b="thanh-trung-huynh" x="195.9" y="496" text-anchor="middle" data-r="3">4</text>
+	<text class="ew" data-a="bui-trong-duc" data-b="huynh-thi-thanh-binh" x="448.2" y="182.6" text-anchor="middle" data-r="3">3</text>
+	<text class="ew r0" data-a="cong-tran" data-b="cuong-pham" x="1194.2" y="1067.6" text-anchor="middle" data-r="0">3</text>
+	<text class="ew" data-a="duy-dinh-le" data-b="thanh-duc-ngo" x="487.7" y="1095.9" text-anchor="middle" data-r="3">3</text>
+	<text class="ew" data-a="duy-m-h-nguyen" data-b="tuan-dam" x="607.5" y="652.7" text-anchor="middle" data-r="3">3</text>
+	<text class="ew" data-a="duy-m-h-nguyen" data-b="vu-n-duong" x="522.4" y="716" text-anchor="middle" data-r="3">3</text>
+	<text class="ew r0" data-a="hieu-pham" data-b="phi-le-nguyen" x="141.7" y="484.7" text-anchor="middle" data-r="0">3</text>
+	<text class="ew" data-a="hoang-ta" data-b="tuan-dam" x="644.7" y="565.8" text-anchor="middle" data-r="3">3</text>
+	<text class="ew" data-a="khoa-d-doan" data-b="vu-n-duong" x="425.5" y="619.7" text-anchor="middle" data-r="3">3</text>
+	<text class="ew r0" data-a="nam-le-hai" data-b="nguyen-thi-ngoc-diep" x="307.5" y="738" text-anchor="middle" data-r="1">3</text>
+	<text class="ew" data-a="ngo-van-linh" data-b="ngoc-thanh-dinh" x="392.1" y="755.5" text-anchor="middle" data-r="3">3</text>
+	<text class="ew" data-a="an-thai-le" data-b="dung-d-le" x="487" y="715.9" text-anchor="middle" data-r="2">2</text>
+	<text class="ew" data-a="an-thai-le" data-b="minh-nhat-vu" x="541.6" y="618.2" text-anchor="middle" data-r="2">2</text>
+	<text class="ew" data-a="an-thai-le" data-b="tuan-dam" x="574.5" y="598" text-anchor="middle" data-r="2">2</text>
+	<text class="ew r0" data-a="danh-le-phuoc" data-b="khoa-d-doan" x="437.2" y="482.6" text-anchor="middle" data-r="1">2</text>
+	<text class="ew" data-a="dinh-cuong-hoang" data-b="minhhuy-le" x="1026.4" y="474.2" text-anchor="middle" data-r="2">2</text>
+	<text class="ew r0" data-a="dinh-viet-sang" data-b="nguyen-thi-ngoc-diep" x="317.1" y="664.3" text-anchor="middle" data-r="1">2</text>
+	<text class="ew" data-a="duc-trong-le" data-b="quynh-trang-pham-thi" x="1242.3" y="373.5" text-anchor="middle" data-r="2">2</text>
+	<text class="ew" data-a="dung-d-le" data-b="duy-m-h-nguyen" x="537.1" y="755.1" text-anchor="middle" data-r="2">2</text>
+	<text class="ew" data-a="dung-d-le" data-b="vu-n-duong" x="471.4" y="706.1" text-anchor="middle" data-r="2">2</text>
+	<text class="ew" data-a="duy-m-h-nguyen" data-b="minh-nhat-vu" x="574.4" y="664.1" text-anchor="middle" data-r="2">2</text>
+	<text class="ew" data-a="hieu-pham" data-b="thanh-trung-huynh" x="153.8" y="537.3" text-anchor="middle" data-r="2">2</text>
+	<text class="ew r0" data-a="hoang-thanh-tung" data-b="khoa-d-doan" x="353.3" y="435.1" text-anchor="middle" data-r="0">2</text>
+	<text class="ew" data-a="huynh-thi-thanh-binh" data-b="nguyen-thi-hanh" x="336.1" y="243.5" text-anchor="middle" data-r="2">2</text>
+	<text class="ew" data-a="huynh-thi-thanh-binh" data-b="son-van-nguyen" x="336.8" y="171.3" text-anchor="middle" data-r="2">2</text>
+	<text class="ew" data-a="khoa-d-doan" data-b="minh-nhat-vu" x="435.9" y="526.5" text-anchor="middle" data-r="2">2</text>
+	<text class="ew" data-a="khoa-d-doan" data-b="tuan-dam" x="529.4" y="522.1" text-anchor="middle" data-r="2">2</text>
+	<text class="ew" data-a="minh-triet-tran" data-b="quy-van-tran" x="208.8" y="1074.7" text-anchor="middle" data-r="2">2</text>
+	<text class="ew" data-a="minh-triet-tran" data-b="vu-nguyen" x="240.7" y="1022.7" text-anchor="middle" data-r="2">2</text>
+	<text class="ew r0" data-a="ngoc-hoang-luong" data-b="quan-minh-phan" x="1245.8" y="474.2" text-anchor="middle" data-r="0">2</text>
+	<text class="ew" data-a="nguyen-thi-hanh" data-b="son-van-nguyen" x="278.5" y="210.1" text-anchor="middle" data-r="2">2</text>
+	<text class="ew" data-a="quy-van-tran" data-b="vu-nguyen" x="175.9" y="1021.5" text-anchor="middle" data-r="2">2</text>
+	<a href="/vn-at-top-ai-conference/professors/ngo-van-linh/" class="node c-red" data-id="ngo-van-linh" data-color="c-red" data-name="Ngô Văn Linh" data-alt="Ngo Van Linh">
+		<circle cx="395.9" cy="692.4" r="22.3"/>
+		<text class="deg" x="395.9" y="696.4" text-anchor="middle" data-r="6">6</text>
+		<text x="395.9" y="663.1" text-anchor="middle">Ngô Văn Linh</text>
+		<title>Ngô Văn Linh: 55 bài, 6 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/khoa-d-doan/" class="node c-blue" data-id="khoa-d-doan" data-color="c-blue" data-name="Đoàn Đăng Khoa" data-alt="Khoa D. Doan">
+		<circle cx="332" cy="495.3" r="22"/>
+		<text class="deg" x="332" y="499.3" text-anchor="middle" data-r="10">13</text>
+		<text x="314.6" y="526.7" text-anchor="end">Đoàn Đăng Khoa</text>
+		<title>Đoàn Đăng Khoa: 52 bài, 13 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/phi-le-nguyen/" class="node c-red" data-id="phi-le-nguyen" data-color="c-red" data-name="Nguyễn Phi Lê" data-alt="Phi Le Nguyen">
+		<circle cx="200" cy="442.9" r="19.6"/>
+		<text class="deg" x="200" y="446.9" text-anchor="middle" data-r="2">3</text>
+		<text x="223.6" y="447.9" text-anchor="start">Nguyễn Phi Lê</text>
+		<title>Nguyễn Phi Lê: 35 bài, 3 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/dung-d-le/" class="node c-blue" data-id="dung-d-le" data-color="c-blue" data-name="Lê Duy Dũng" data-alt="Dung D. Le">
+		<circle cx="465.3" cy="731.8" r="18.9"/>
+		<text class="deg" x="465.3" y="735.8" text-anchor="middle" data-r="4">5</text>
+		<text x="465.3" y="767.7" text-anchor="middle">Lê Duy Dũng</text>
+		<title>Lê Duy Dũng: 30 bài, 5 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/tuan-dam/" class="node c-red" data-id="tuan-dam" data-color="c-red" data-name="Đàm Quang Tuấn" data-alt="Tuan Dam">
+		<circle cx="606.2" cy="527" r="17.8"/>
+		<text class="deg" x="606.2" y="531" text-anchor="middle" data-r="6">6</text>
+		<text x="628" y="532" text-anchor="start">Đàm Quang Tuấn</text>
+		<title>Đàm Quang Tuấn: 24 bài, 6 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/than-quang-khoat/" class="node c-red" data-id="than-quang-khoat" data-color="c-red" data-name="Thân Quang Khoát" data-alt="Than Quang Khoat">
+		<circle cx="451.5" cy="877.3" r="16.8"/>
+		<text class="deg" x="451.5" y="881.3" text-anchor="middle" data-r="1">2</text>
+		<text x="472.3" y="882.3" text-anchor="start">Thân Quang Khoát</text>
+		<title>Thân Quang Khoát: 19 bài, 2 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/cuong-pham/" class="node g-purple" data-id="cuong-pham" data-color="g-purple" data-name="Phạm Văn Cường" data-alt="Cuong Pham">
+		<circle cx="1150.6" cy="1038.7" r="16.2"/>
+		<text class="deg" x="1150.6" y="1042.7" text-anchor="middle" data-r="1">3</text>
+		<text x="1170.8" y="1043.7" text-anchor="start">Phạm Văn Cường</text>
+		<title>Phạm Văn Cường: 16 bài, 3 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/huynh-thi-thanh-binh/" class="node c-red" data-id="huynh-thi-thanh-binh" data-color="c-red" data-name="Huỳnh Thị Thanh Bình" data-alt="Huynh Thi Thanh Binh">
+		<circle cx="394.5" cy="200.7" r="16.2"/>
+		<text class="deg" x="394.5" y="204.7" text-anchor="middle" data-r="5">6</text>
+		<text x="407.8" y="228" text-anchor="start">Huỳnh Thị Thanh Bình</text>
+		<title>Huỳnh Thị Thanh Bình: 16 bài, 6 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/thanh-binh-nguyen/" class="node c-cyan" data-id="thanh-binh-nguyen" data-color="c-cyan" data-name="Nguyễn Thanh Bình" data-alt="Thanh-Binh Nguyen">
+		<circle cx="428.3" cy="435.3" r="15.7"/>
+		<text class="deg" x="428.3" y="439.3" text-anchor="middle" data-r="1">3</text>
+		<text x="441.3" y="418.3" text-anchor="start">Nguyễn Thanh Bình</text>
+		<title>Nguyễn Thanh Bình: 14 bài, 3 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/minh-triet-tran/" class="node c-cyan" data-id="minh-triet-tran" data-color="c-cyan" data-name="Trần Minh Triết" data-alt="Minh-Triet Tran">
+		<circle cx="273.6" cy="1071.9" r="15.5"/>
+		<text class="deg" x="273.6" y="1075.9" text-anchor="middle" data-r="3">4</text>
+		<text x="286.5" y="1055" text-anchor="start">Trần Minh Triết</text>
+		<title>Trần Minh Triết: 13 bài, 4 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/duy-m-h-nguyen/" class="node c-blue" data-id="duy-m-h-nguyen" data-color="c-blue" data-name="Duy M. H. Nguyen" data-alt="Duy M. H. Nguyen">
+		<circle cx="608.8" cy="770.4" r="15.2"/>
+		<text class="deg" x="608.8" y="774.4" text-anchor="middle" data-r="8">8</text>
+		<text x="628" y="775.4" text-anchor="start">Duy M. H. Nguyen</text>
+		<title>Duy M. H. Nguyen: 12 bài, 8 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/binh-t-nguyen/" class="node c-blue" data-id="binh-t-nguyen" data-color="c-blue" data-name="Nguyễn Tuấn Bình" data-alt="Binh T. Nguyen">
+		<circle cx="654" cy="497" r="15"/>
+		<text class="deg" x="654" y="501" text-anchor="middle" data-r="4">4</text>
+		<text x="673" y="502" text-anchor="start">Nguyễn Tuấn Bình</text>
+		<title>Nguyễn Tuấn Bình: 11 bài, 4 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/an-thai-le/" class="node c-blue" data-id="an-thai-le" data-color="c-blue" data-name="Lê Thái An" data-alt="An Thai Le">
+		<circle cx="542.8" cy="660.9" r="14.4"/>
+		<text class="deg" x="542.8" y="664.9" text-anchor="middle" data-r="6">6</text>
+		<text x="554.9" y="687" text-anchor="start">Lê Thái An</text>
+		<title>Lê Thái An: 9 bài, 6 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/hieu-pham/" class="node c-blue" data-id="hieu-pham" data-color="c-blue" data-name="Phạm Huy Hiệu" data-alt="Hieu Pham">
+		<circle cx="83.3" cy="518.5" r="14.4"/>
+		<text class="deg" x="83.3" y="522.5" text-anchor="middle" data-r="1">2</text>
+		<text x="83.3" y="549.9" text-anchor="middle">Phạm Huy Hiệu</text>
+		<title>Phạm Huy Hiệu: 9 bài, 2 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/nam-le-hai/" class="node c-red" data-id="nam-le-hai" data-color="c-red" data-name="Lê Hải Nam" data-alt="Nam Le Hai">
+		<circle cx="284" cy="774.3" r="14.4"/>
+		<text class="deg" x="284" y="778.3" text-anchor="middle" data-r="2">3</text>
+		<text x="302.4" y="779.3" text-anchor="start">Lê Hải Nam</text>
+		<title>Lê Hải Nam: 9 bài, 3 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/nguyen-thi-ngoc-diep/" class="node ring g-ochre" data-id="nguyen-thi-ngoc-diep" data-color="ring g-ochre" data-name="Nguyễn Thị Ngọc Diệp" data-alt="Nguyen Thi Ngoc Diep">
+		<circle cx="331" cy="693.6" r="14.4" style="stroke-width: 4px"/>
+		<text class="deg" x="331" y="697.6" text-anchor="middle" data-r="3">3</text>
+		<text x="312.6" y="698.6" text-anchor="end">Nguyễn Thị Ngọc Diệp</text>
+		<title>Nguyễn Thị Ngọc Diệp: 9 bài, 3 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/son-ha-xuan/" class="node ring g-purple" data-id="son-ha-xuan" data-color="ring g-purple" data-name="Hà Xuân Sơn" data-alt="Son Ha Xuan">
+		<circle cx="710" cy="368.3" r="14.4" style="stroke-width: 4px"/>
+		<text class="deg" x="710" y="372.3" text-anchor="middle" data-r="4">4</text>
+		<text x="691.6" y="373.3" text-anchor="end">Hà Xuân Sơn</text>
+		<title>Hà Xuân Sơn: 9 bài, 4 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/dinh-viet-sang/" class="node c-red" data-id="dinh-viet-sang" data-color="c-red" data-name="Đinh Viết Sang" data-alt="Dinh Viet Sang">
+		<circle cx="297.8" cy="614.4" r="14.1"/>
+		<text class="deg" x="297.8" y="618.4" text-anchor="middle" data-r="2">3</text>
+		<text x="279.7" y="619.4" text-anchor="end">Đinh Viết Sang</text>
+		<title>Đinh Viết Sang: 8 bài, 3 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/thanh-duc-ngo/" class="node g-ochre" data-id="thanh-duc-ngo" data-color="g-ochre" data-name="Ngô Đức Thành" data-alt="Thanh Duc Ngo">
+		<circle cx="431.5" cy="1094.7" r="14.1"/>
+		<text class="deg" x="431.5" y="1098.7" text-anchor="middle" data-r="1">2</text>
+		<text x="431.5" y="1073.6" text-anchor="middle">Ngô Đức Thành</text>
+		<title>Ngô Đức Thành: 8 bài, 2 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/xuan-bach-le/" class="node ring g-green" data-id="xuan-bach-le" data-color="ring g-green" data-name="Lê Xuân Bách" data-alt="Xuan-Bach Le">
+		<circle cx="749.7" cy="303.6" r="14.1" style="stroke-width: 4px"/>
+		<text class="deg" x="749.7" y="307.6" text-anchor="middle" data-r="3">3</text>
+		<text x="761.6" y="329.5" text-anchor="start">Lê Xuân Bách</text>
+		<title>Lê Xuân Bách: 8 bài, 3 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/hoang-thanh-tung/" class="node ring g-ochre r0" data-id="hoang-thanh-tung" data-color="ring g-ochre" data-name="Hoàng Thanh Tùng" data-alt="Hoang Thanh-Tung">
+		<circle cx="374.6" cy="366.9" r="13.8" style="stroke-width: 4px"/>
+		<text class="deg" x="374.6" y="370.9" text-anchor="middle" data-r="0">2</text>
+		<text x="356.8" y="371.9" text-anchor="end">Hoàng Thanh Tùng</text>
+		<title>Hoàng Thanh Tùng: 7 bài, 2 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/phat-t-tran-truong/" class="node ring g-green" data-id="phat-t-tran-truong" data-color="ring g-green" data-name="Trần Trương Tuấn Phát" data-alt="Phat T. Tran-Truong">
+		<circle cx="702.4" cy="245.9" r="13.8" style="stroke-width: 4px"/>
+		<text class="deg" x="702.4" y="249.9" text-anchor="middle" data-r="3">3</text>
+		<text x="684.6" y="250.9" text-anchor="end">Trần Trương Tuấn Phát</text>
+		<title>Trần Trương Tuấn Phát: 7 bài, 3 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/canh-v-pham/" class="node g-green" data-id="canh-v-pham" data-color="g-green" data-name="Phạm Văn Cảnh" data-alt="Canh V. Pham">
+		<circle cx="1018.7" cy="346.5" r="13.4"/>
+		<text class="deg" x="1018.7" y="350.5" text-anchor="middle" data-r="1">1</text>
+		<text x="1036.1" y="351.5" text-anchor="start">Phạm Văn Cảnh</text>
+		<title>Phạm Văn Cảnh: 6 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/duc-trong-le/" class="node ring g-ochre" data-id="duc-trong-le" data-color="ring g-ochre" data-name="Lê Đức Trọng" data-alt="Duc-Trong Le">
+		<circle cx="1233.3" cy="346.5" r="13.4" style="stroke-width: 4px"/>
+		<text class="deg" x="1233.3" y="350.5" text-anchor="middle" data-r="1">1</text>
+		<text x="1250.7" y="351.5" text-anchor="start">Lê Đức Trọng</text>
+		<title>Lê Đức Trọng: 6 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/thanh-trung-huynh/" class="node c-blue" data-id="thanh-trung-huynh" data-color="c-blue" data-name="Huỳnh Thành Trung" data-alt="Thanh Trung Huynh">
+		<circle cx="191.8" cy="541.2" r="13.4"/>
+		<text class="deg" x="191.8" y="545.2" text-anchor="middle" data-r="3">3</text>
+		<text x="191.8" y="571.6" text-anchor="middle">Huỳnh Thành Trung</text>
+		<title>Huỳnh Thành Trung: 6 bài, 3 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/trung-nghia-le/" class="node c-cyan" data-id="trung-nghia-le" data-color="c-cyan" data-name="Lê Trung Nghĩa" data-alt="Trung-Nghia Le">
+		<circle cx="248.8" cy="1174.6" r="13.4"/>
+		<text class="deg" x="248.8" y="1178.6" text-anchor="middle" data-r="1">1</text>
+		<text x="266.2" y="1179.6" text-anchor="start">Lê Trung Nghĩa</text>
+		<title>Lê Trung Nghĩa: 6 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/tuan-do/" class="node g-green" data-id="tuan-do" data-color="g-green" data-name="Đỗ Ngọc Tuấn" data-alt="Tuan Do">
+		<circle cx="1035.4" cy="148.1" r="13.4"/>
+		<text class="deg" x="1035.4" y="152.1" text-anchor="middle" data-r="2">2</text>
+		<text x="1052.8" y="153.1" text-anchor="start">Đỗ Ngọc Tuấn</text>
+		<title>Đỗ Ngọc Tuấn: 6 bài, 2 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/minh-do/" class="node c-blue" data-id="minh-do" data-color="c-blue" data-name="Đỗ Ngọc Minh" data-alt="Minh Do">
+		<circle cx="325.1" cy="571.6" r="13"/>
+		<text class="deg" x="325.1" y="575.6" text-anchor="middle" data-r="2">3</text>
+		<text x="314" y="596.7" text-anchor="end">Đỗ Ngọc Minh</text>
+		<title>Đỗ Ngọc Minh: 5 bài, 3 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/minh-nhat-vu/" class="node c-blue" data-id="minh-nhat-vu" data-color="c-blue" data-name="Vũ Nhật Minh" data-alt="Minh Nhat Vu">
+		<circle cx="539.9" cy="549.8" r="12.6"/>
+		<text class="deg" x="539.9" y="553.8" text-anchor="middle" data-r="5">5</text>
+		<text x="523.3" y="554.8" text-anchor="end">Vũ Nhật Minh</text>
+		<title>Vũ Nhật Minh: 4 bài, 5 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/ngoc-thanh-dinh/" class="node c-blue" data-id="ngoc-thanh-dinh" data-color="c-blue" data-name="Đinh Ngọc Thạnh" data-alt="Ngoc-Thanh Dinh">
+		<circle cx="388.2" cy="810.7" r="12.6"/>
+		<text class="deg" x="388.2" y="814.7" text-anchor="middle" data-r="1">1</text>
+		<text x="371.6" y="815.7" text-anchor="end">Đinh Ngọc Thạnh</text>
+		<title>Đinh Ngọc Thạnh: 4 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/tan-d-tran/" class="node g-green" data-id="tan-d-tran" data-color="g-green" data-name="Trần Đình Tân" data-alt="Tan D. Tran">
+		<circle cx="1036.7" cy="392.5" r="12.6"/>
+		<text class="deg" x="1036.7" y="396.5" text-anchor="middle" data-r="1">1</text>
+		<text x="1053.3" y="397.5" text-anchor="start">Trần Đình Tân</text>
+		<title>Trần Đình Tân: 4 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/vu-n-duong/" class="node c-blue" data-id="vu-n-duong" data-color="c-blue" data-name="Dương Nguyên Vũ" data-alt="Vu N. Duong">
+		<circle cx="475.8" cy="680.6" r="12.6"/>
+		<text class="deg" x="475.8" y="684.6" text-anchor="middle" data-r="6">6</text>
+		<text x="459.2" y="685.6" text-anchor="end">Dương Nguyên Vũ</text>
+		<title>Dương Nguyên Vũ: 4 bài, 6 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/bui-trong-duc/" class="node c-red" data-id="bui-trong-duc" data-color="c-red" data-name="Bùi Trọng Đức" data-alt="Bui Trong Duc">
+		<circle cx="501.8" cy="156.5" r="12.1"/>
+		<text class="deg" x="501.8" y="160.5" text-anchor="middle" data-r="1">1</text>
+		<text x="517.9" y="161.5" text-anchor="start">Bùi Trọng Đức</text>
+		<title>Bùi Trọng Đức: 3 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/cong-tran/" class="node g-purple r0" data-id="cong-tran" data-color="g-purple" data-name="Trần Tiến Công" data-alt="Cong Tran">
+		<circle cx="1238" cy="1088.5" r="12.1"/>
+		<text class="deg" x="1238" y="1092.5" text-anchor="middle" data-r="0">2</text>
+		<text x="1254.1" y="1093.5" text-anchor="start">Trần Tiến Công</text>
+		<title>Trần Tiến Công: 3 bài, 2 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/danh-le-phuoc/" class="node c-blue" data-id="danh-le-phuoc" data-color="c-blue" data-name="Lê Phước Danh" data-alt="Danh Le-Phuoc">
+		<circle cx="542.5" cy="462" r="12.1"/>
+		<text class="deg" x="542.5" y="466" text-anchor="middle" data-r="3">4</text>
+		<text x="542.5" y="442.9" text-anchor="middle">Lê Phước Danh</text>
+		<title>Lê Phước Danh: 3 bài, 4 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/dinh-cuong-hoang/" class="node c0" data-id="dinh-cuong-hoang" data-color="c0" data-name="Hoàng Đình Cường" data-alt="Dinh-Cuong Hoang">
+		<circle cx="1017.4" cy="447.2" r="12.1"/>
+		<text class="deg" x="1017.4" y="451.2" text-anchor="middle" data-r="1">1</text>
+		<text x="1033.5" y="452.2" text-anchor="start">Hoàng Đình Cường</text>
+		<title>Hoàng Đình Cường: 3 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/duy-dinh-le/" class="node g-ochre" data-id="duy-dinh-le" data-color="g-ochre" data-name="Lê Đình Duy" data-alt="Duy-Dinh Le">
+		<circle cx="543.9" cy="1089.2" r="12.1"/>
+		<text class="deg" x="543.9" y="1093.2" text-anchor="middle" data-r="1">1</text>
+		<text x="560" y="1094.2" text-anchor="start">Lê Đình Duy</text>
+		<title>Lê Đình Duy: 3 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/hoang-ta/" class="node c-red" data-id="hoang-ta" data-color="c-red" data-name="Tạ Duy Hoàng" data-alt="Hoang Ta">
+		<circle cx="683.2" cy="596.6" r="12.1"/>
+		<text class="deg" x="683.2" y="600.6" text-anchor="middle" data-r="1">1</text>
+		<text x="699.3" y="601.6" text-anchor="start">Tạ Duy Hoàng</text>
+		<title>Tạ Duy Hoàng: 3 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/long-hoang-dang/" class="node g-purple" data-id="long-hoang-dang" data-color="g-purple" data-name="Đặng Hoàng Long" data-alt="Long Hoang Dang">
+		<circle cx="1017.4" cy="102.1" r="12.1"/>
+		<text class="deg" x="1017.4" y="106.1" text-anchor="middle" data-r="1">1</text>
+		<text x="1033.5" y="107.1" text-anchor="start">Đặng Hoàng Long</text>
+		<title>Đặng Hoàng Long: 3 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/ngoc-hoang-luong/" class="node g-ochre r0" data-id="ngoc-hoang-luong" data-color="g-ochre" data-name="Lương Ngọc Hoàng" data-alt="Ngoc Hoang Luong">
+		<circle cx="1236.8" cy="447.2" r="12.1"/>
+		<text class="deg" x="1236.8" y="451.2" text-anchor="middle" data-r="0">1</text>
+		<text x="1252.9" y="452.2" text-anchor="start">Lương Ngọc Hoàng</text>
+		<title>Lương Ngọc Hoàng: 3 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/nguyen-thi-hanh/" class="node g-green" data-id="nguyen-thi-hanh" data-color="g-green" data-name="Nguyễn Thị Hạnh" data-alt="Nguyen Thi Hanh">
+		<circle cx="277.8" cy="278.3" r="12.1"/>
+		<text class="deg" x="277.8" y="282.3" text-anchor="middle" data-r="2">2</text>
+		<text x="261.7" y="283.3" text-anchor="end">Nguyễn Thị Hạnh</text>
+		<title>Nguyễn Thị Hạnh: 3 bài, 2 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/thuy-t-nguyen/" class="node ring g-purple" data-id="thuy-t-nguyen" data-color="ring g-purple" data-name="Nguyễn Thị Thủy" data-alt="Thuy T. Nguyen">
+		<circle cx="1268.9" cy="591.7" r="12.1" style="stroke-width: 4px"/>
+		<text class="deg" x="1268.9" y="595.7" text-anchor="middle" data-r="1">1</text>
+		<text x="1285" y="596.7" text-anchor="start">Nguyễn Thị Thủy</text>
+		<title>Nguyễn Thị Thủy: 3 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/minhhuy-le/" class="node g-green" data-id="minhhuy-le" data-color="g-green" data-name="Lê Minh Huy" data-alt="Minhhuy Le">
+		<circle cx="1035.4" cy="493.2" r="11.5"/>
+		<text class="deg" x="1035.4" y="497.2" text-anchor="middle" data-r="1">1</text>
+		<text x="1050.9" y="498.2" text-anchor="start">Lê Minh Huy</text>
+		<title>Lê Minh Huy: 2 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/quan-minh-phan/" class="node g-ochre r0" data-id="quan-minh-phan" data-color="g-ochre" data-name="Phan Minh Quân" data-alt="Quan Minh Phan">
+		<circle cx="1254.8" cy="493.2" r="11.5"/>
+		<text class="deg" x="1254.8" y="497.2" text-anchor="middle" data-r="0">1</text>
+		<text x="1270.3" y="498.2" text-anchor="start">Phan Minh Quân</text>
+		<title>Phan Minh Quân: 2 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/quy-van-tran/" class="node c-cyan" data-id="quy-van-tran" data-color="c-cyan" data-name="Trần Văn Quý" data-alt="Quy Van Tran">
+		<circle cx="143.9" cy="1069.5" r="11.5"/>
+		<text class="deg" x="143.9" y="1073.5" text-anchor="middle" data-r="2">2</text>
+		<text x="128.4" y="1074.5" text-anchor="end">Trần Văn Quý</text>
+		<title>Trần Văn Quý: 2 bài, 2 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/quynh-trang-pham-thi/" class="node ring g-ochre" data-id="quynh-trang-pham-thi" data-color="ring g-ochre" data-name="Phạm Thị Quỳnh Trang" data-alt="Quynh-Trang Pham Thi">
+		<circle cx="1251.3" cy="392.5" r="11.5" style="stroke-width: 3px"/>
+		<text class="deg" x="1251.3" y="396.5" text-anchor="middle" data-r="1">1</text>
+		<text x="1266.8" y="397.5" text-anchor="start">Phạm Thị Quỳnh Trang</text>
+		<title>Phạm Thị Quỳnh Trang: 2 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/son-van-nguyen/" class="node g-green" data-id="son-van-nguyen" data-color="g-green" data-name="Nguyễn Văn Sơn" data-alt="Son Van Nguyen">
+		<circle cx="279.1" cy="133.9" r="11.5"/>
+		<text class="deg" x="279.1" y="137.9" text-anchor="middle" data-r="2">2</text>
+		<text x="263.6" y="138.9" text-anchor="end">Nguyễn Văn Sơn</text>
+		<title>Nguyễn Văn Sơn: 2 bài, 2 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/thai-khanh-nguyen/" class="node g-purple" data-id="thai-khanh-nguyen" data-color="g-purple" data-name="Nguyễn Thái Khánh" data-alt="Thai Khanh Nguyen">
+		<circle cx="865.1" cy="1024.4" r="11.5"/>
+		<text class="deg" x="865.1" y="1028.4" text-anchor="middle" data-r="1">1</text>
+		<text x="849.6" y="1029.4" text-anchor="end">Nguyễn Thái Khánh</text>
+		<title>Nguyễn Thái Khánh: 2 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/uyen-n-b-vo/" class="node g-purple" data-id="uyen-n-b-vo" data-color="g-purple" data-name="Võ Ngọc Bích Uyên" data-alt="Uyen N.B. Vo">
+		<circle cx="1006.7" cy="1028.8" r="11.5"/>
+		<text class="deg" x="1006.7" y="1032.8" text-anchor="middle" data-r="2">2</text>
+		<text x="1006.7" y="1010.3" text-anchor="middle">Võ Ngọc Bích Uyên</text>
+		<title>Võ Ngọc Bích Uyên: 2 bài, 2 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/vu-nguyen/" class="node c-cyan" data-id="vu-nguyen" data-color="c-cyan" data-name="Nguyễn Văn Vũ" data-alt="Vu Nguyen">
+		<circle cx="207.8" cy="965.6" r="11.5"/>
+		<text class="deg" x="207.8" y="969.6" text-anchor="middle" data-r="2">2</text>
+		<text x="223.3" y="970.6" text-anchor="start">Nguyễn Văn Vũ</text>
+		<title>Nguyễn Văn Vũ: 2 bài, 2 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/an-mai/" class="node c0 r0" data-id="an-mai" data-color="c0" data-name="An Mai" data-alt="An Mai">
+		<circle cx="456.4" cy="320.9" r="10.8"/>
+		<text class="deg" x="456.4" y="324.9" text-anchor="middle" data-r="0">2</text>
+		<text x="471.2" y="325.9" text-anchor="start">An Mai</text>
+		<title>An Mai: 1 bài, 2 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/cong-tinh-dao/" class="node c0" data-id="cong-tinh-dao" data-color="c0" data-name="Cong-Tinh Dao" data-alt="Cong-Tinh Dao">
+		<circle cx="1126.7" cy="269.1" r="10.8"/>
+		<text class="deg" x="1126.7" y="273.1" text-anchor="middle" data-r="2">2</text>
+		<text x="1111.9" y="274.1" text-anchor="end">Cong-Tinh Dao</text>
+		<title>Cong-Tinh Dao: 1 bài, 2 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/hai-thanh-nguyen/" class="node c0" data-id="hai-thanh-nguyen" data-color="c0" data-name="Nguyễn Thanh Hải" data-alt="Hai Thanh Nguyen">
+		<circle cx="1236.7" cy="246.1" r="10.8"/>
+		<text class="deg" x="1236.7" y="250.1" text-anchor="middle" data-r="2">2</text>
+		<text x="1251.5" y="251.1" text-anchor="start">Nguyễn Thanh Hải</text>
+		<title>Nguyễn Thanh Hải: 1 bài, 2 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/hien-d-nguyen/" class="node g-ochre" data-id="hien-d-nguyen" data-color="g-ochre" data-name="Hien D. Nguyen" data-alt="Hien D. Nguyen">
+		<circle cx="1016.1" cy="545.7" r="10.8"/>
+		<text class="deg" x="1016.1" y="549.7" text-anchor="middle" data-r="1">1</text>
+		<text x="1030.9" y="550.7" text-anchor="start">Hien D. Nguyen</text>
+		<title>Hien D. Nguyen: 1 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/hong-t-m-chu/" class="node c-blue" data-id="hong-t-m-chu" data-color="c-blue" data-name="Chu Thị Mai Hồng" data-alt="Hong T.M. Chu">
+		<circle cx="731.9" cy="404.5" r="10.8"/>
+		<text class="deg" x="731.9" y="408.5" text-anchor="middle" data-r="1">1</text>
+		<text x="746.7" y="409.5" text-anchor="start">Chu Thị Mai Hồng</text>
+		<title>Chu Thị Mai Hồng: 1 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/hung-nguyen/" class="node c0" data-id="hung-nguyen" data-color="c0" data-name="Nguyễn Viết Hưng" data-alt="Hung Nguyen">
+		<circle cx="1034.1" cy="591.7" r="10.8"/>
+		<text class="deg" x="1034.1" y="595.7" text-anchor="middle" data-r="1">1</text>
+		<text x="1048.9" y="596.7" text-anchor="start">Nguyễn Viết Hưng</text>
+		<title>Nguyễn Viết Hưng: 1 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/huyen-nguyen/" class="node g-purple r0" data-id="huyen-nguyen" data-color="g-purple" data-name="Nguyễn Thị Ngọc Huyền" data-alt="Huyen Nguyen">
+		<circle cx="1265.1" cy="965.1" r="10.8"/>
+		<text class="deg" x="1265.1" y="969.1" text-anchor="middle" data-r="0">2</text>
+		<text x="1279.9" y="970.1" text-anchor="start">Nguyễn Thị Ngọc Huyền</text>
+		<title>Nguyễn Thị Ngọc Huyền: 1 bài, 2 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/nguyen-duc-minh/" class="node c0" data-id="nguyen-duc-minh" data-color="c0" data-name="Nguyễn Đức Minh" data-alt="Nguyen Duc Minh">
+		<circle cx="391" cy="41" r="10.8"/>
+		<text class="deg" x="391" y="45" text-anchor="middle" data-r="1">1</text>
+		<text x="405.8" y="46" text-anchor="start">Nguyễn Đức Minh</text>
+		<title>Nguyễn Đức Minh: 1 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/nguyen-tu-uyen/" class="node c0" data-id="nguyen-tu-uyen" data-color="c0" data-name="Nguyễn Tú Uyên" data-alt="Nguyen Tu Uyen">
+		<circle cx="1017.4" cy="194.1" r="10.8"/>
+		<text class="deg" x="1017.4" y="198.1" text-anchor="middle" data-r="1">1</text>
+		<text x="1032.2" y="199.1" text-anchor="start">Nguyễn Tú Uyên</text>
+		<title>Nguyễn Tú Uyên: 1 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/nhat-quang-tran/" class="node ring g-purple" data-id="nhat-quang-tran" data-color="ring g-purple" data-name="Trần Nhật Quang" data-alt="Nhat-Quang Tran">
+		<circle cx="1250.9" cy="545.7" r="10.8" style="stroke-width: 3px"/>
+		<text class="deg" x="1250.9" y="549.7" text-anchor="middle" data-r="1">1</text>
+		<text x="1265.7" y="550.7" text-anchor="start">Trần Nhật Quang</text>
+		<title>Trần Nhật Quang: 1 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/thanh-pham-chi/" class="node ring g-purple" data-id="thanh-pham-chi" data-color="ring g-purple" data-name="Phạm Chí Thanh" data-alt="Thanh Pham Chi">
+		<circle cx="887.9" cy="312.5" r="10.8" style="stroke-width: 3px"/>
+		<text class="deg" x="887.9" y="316.5" text-anchor="middle" data-r="3">3</text>
+		<text x="887.9" y="294.7" text-anchor="middle">Phạm Chí Thanh</text>
+		<title>Phạm Chí Thanh: 1 bài, 3 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/thao-nguyen-minh-phan/" class="node c0" data-id="thao-nguyen-minh-phan" data-color="c0" data-name="Phan Nguyễn Minh Thảo" data-alt="Thao Nguyen Minh Phan">
+		<circle cx="1236.7" cy="292.1" r="10.8"/>
+		<text class="deg" x="1236.7" y="296.1" text-anchor="middle" data-r="2">2</text>
+		<text x="1251.5" y="297.1" text-anchor="start">Phan Nguyễn Minh Thảo</text>
+		<title>Phan Nguyễn Minh Thảo: 1 bài, 2 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/thi-thuy-uyen-nguyen/" class="node c0" data-id="thi-thuy-uyen-nguyen" data-color="c0" data-name="Nguyễn Thị Thùy Uyên" data-alt="Thi Thuy Uyen Nguyen">
+		<circle cx="656.1" cy="811.9" r="10.8"/>
+		<text class="deg" x="656.1" y="815.9" text-anchor="middle" data-r="1">1</text>
+		<text x="670.9" y="816.9" text-anchor="start">Nguyễn Thị Thùy Uyên</text>
+		<title>Nguyễn Thị Thùy Uyên: 1 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/tran-thi-huong/" class="node c0" data-id="tran-thi-huong" data-color="c0" data-name="Trần Thị Hương" data-alt="Tran Thi Huong">
+		<circle cx="284.1" cy="79.5" r="10.8"/>
+		<text class="deg" x="284.1" y="83.5" text-anchor="middle" data-r="1">1</text>
+		<text x="269.3" y="84.5" text-anchor="end">Trần Thị Hương</text>
+		<title>Trần Thị Hương: 1 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/trinh-van-chien/" class="node c-red r0" data-id="trinh-van-chien" data-color="c-red" data-name="Trịnh Văn Chiến" data-alt="Trinh Van Chien">
+		<circle cx="1016.1" cy="644.8" r="10.8"/>
+		<text class="deg" x="1016.1" y="648.8" text-anchor="middle" data-r="0">1</text>
+		<text x="1030.9" y="649.8" text-anchor="start">Trịnh Văn Chiến</text>
+		<title>Trịnh Văn Chiến: 1 bài, 1 liên kết</title>
+	</a>
+	<a href="/vn-at-top-ai-conference/professors/van-duc-nguyen/" class="node c-red r0" data-id="van-duc-nguyen" data-color="c-red" data-name="Nguyễn Văn Đức" data-alt="Van Duc Nguyen">
+		<circle cx="1034.1" cy="690.8" r="10.8"/>
+		<text class="deg" x="1034.1" y="694.8" text-anchor="middle" data-r="0">1</text>
+		<text x="1048.9" y="695.8" text-anchor="start">Nguyễn Văn Đức</text>
+		<title>Nguyễn Văn Đức: 1 bài, 1 liên kết</title>
+	</a>
+</svg>
+</figure>
+
+</div>
+</div>
+</article>
+</main>
+<footer>
+	Số liệu cập nhật đến ngày 2026-12-04, giai đoạn 2020&ndash;2027.
+	<a href="/vn-at-top-ai-conference/about/">Nguồn và giới hạn</a>
+</footer>
+<script src="/vn-at-top-ai-conference/site.js?v=ba14af00d9" defer></script>
+<script data-goatcounter="https://thanhlexyz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
