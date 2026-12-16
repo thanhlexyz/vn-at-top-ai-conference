@@ -1,0 +1,42 @@
+{{- $rows := .rows }}{{ $id := .id }}{{ $size := .size | default 10 }}
+{{- if $rows }}
+<h2>{{ T "award_head" }}</h2>
+<p class="note">{{ T .note }}</p>
+<div class="table-box">
+<div class="scroll pinned top">
+<table class="podium" id="{{ $id }}" data-page-size="{{ $size }}">
+	<thead>
+	<tr>
+		<th class="pin0 rank" data-nosort>#</th>
+		<th class="l pin1">{{ T "th_professor" }}</th>
+		<th class="l">{{ T "th_institution" }}</th>
+		<th class="good" data-podium title="{{ T "award_tip_total" }}">{{ T "th_total" }}</th>
+		<th class="aw-o" title="{{ T "award_tip_oral" }}">Oral</th>
+		<th class="aw-s" title="{{ T "award_tip_spotlight" }}">Spotlight</th>
+		<th class="aw-h" title="{{ T "award_tip_highlight" }}">Highlight</th>
+	</tr>
+	</thead>
+	<tbody>
+	{{- range $n, $r := $rows }}{{ $a := .awards }}
+	<tr{{ if ge $n $size }} class="off-page"{{ end }}>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">{{ add $n 1 }}</span></td>
+		{{- if .guest }}
+		<td class="l pin1"><a href="#{{ .slug }}">{{ .name }}</a> <span class="tag other">{{ T "award_guest" }}</span></td>
+		<td class="l"><span class="na">&ndash;</span></td>
+		{{- else }}
+		<td class="l pin1"><a href="{{ printf "professors/%s/" .slug | relLangURL }}">{{ .name }}</a></td>
+		<td class="l">{{ .institution_short }}</td>
+		{{- end }}
+		<td class="total good">{{ $a.total }}</td>
+		<td class="aw-o">{{ with $a.oral }}{{ . }}{{ else }}<span class="na">&ndash;</span>{{ end }}</td>
+		<td class="aw-s">{{ with $a.spotlight }}{{ . }}{{ else }}<span class="na">&ndash;</span>{{ end }}</td>
+		<td class="aw-h">{{ with $a.highlight }}{{ . }}{{ else }}<span class="na">&ndash;</span>{{ end }}</td>
+	</tr>
+	{{- end }}
+	</tbody>
+</table>
+</div>
+<nav class="pager" aria-controls="{{ $id }}" aria-label="{{ T "pager_label" }}" data-prev="{{ T "pager_prev" }}" data-next="{{ T "pager_next" }}" hidden></nav>
+<noscript><style>#{{ $id }} tr.off-page { display: table-row ; }</style></noscript>
+</div>
+{{- end }}

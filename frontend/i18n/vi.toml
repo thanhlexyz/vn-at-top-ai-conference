@@ -652,3 +652,20 @@ other = "Bài được nhận theo năm, theo trường của tác giả đầu.
 other = "Bài được nhận theo năm, theo nơi công tác của đa số tác giả."
 [topics_none]
 other = "Chưa có chủ đề."
+
+[award_head]
+other = "Bài báo oral, spotlight và highlight"
+[award_note_home]
+other = "Mọi năm. Các bài báo được nhận ở hội nghị chính của các giảng viên được theo dõi mà hội nghị chọn trình bày oral, spotlight hoặc highlight, theo lịch hội nghị và danh sách bài được nhận. Các bài được nhận không chính thức hoặc có khả năng được nhận chưa có hình thức trình bày."
+[award_note_guests]
+other = "Mọi năm. Các bài báo được nhận ở hội nghị chính của khách mà hội nghị chọn trình bày oral, spotlight hoặc highlight, theo lịch hội nghị và danh sách bài được nhận. Hạng: vị trí của khách nếu chỉ riêng người đó được thêm vào {{ .N }} giảng viên, xếp theo tổng rồi oral, spotlight, highlight; bằng điểm với giảng viên thì nhận vị trí của giảng viên. Khách không có bài nào như vậy không được liệt kê."
+[award_tip_total]
+other = "Bài báo oral, spotlight và highlight, mọi năm"
+[award_tip_oral]
+other = "Bài oral: khoảng 1–5% số bài của một hội nghị"
+[award_tip_spotlight]
+other = "Bài spotlight: khoảng 4–16% số bài của một hội nghị"
+[award_tip_highlight]
+other = "Bài highlight (CVPR, ICCV): khoảng 10–12% số bài của một hội nghị"
+[award_guest]
+other = "khách"

@@ -33,6 +33,36 @@
 	</tbody>
 </table>
 </div>
+{{- with $d.awards }}
+<h2>{{ T "award_head" }}</h2>
+<p class="note">{{ T "award_note_guests" (dict "N" $d.professors) }}</p>
+<div class="scroll">
+<table id="award-table">
+	<thead>
+	<tr>
+		<th class="l">Name</th>
+		<th class="good" title="{{ T "award_tip_total" }}">{{ T "th_total" }}</th>
+		<th class="aw-o" title="{{ T "award_tip_oral" }}">Oral</th>
+		<th class="aw-s" title="{{ T "award_tip_spotlight" }}">Spotlight</th>
+		<th class="aw-h" title="{{ T "award_tip_highlight" }}">Highlight</th>
+		<th>Rank among professors</th>
+	</tr>
+	</thead>
+	<tbody>
+	{{- range . }}{{ $a := .awards }}
+	<tr>
+		<td class="l"><a href="#{{ .slug }}">{{ .name }}</a></td>
+		<td class="good">{{ $a.total }}</td>
+		<td class="aw-o">{{ with $a.oral }}{{ . }}{{ else }}<span class="na">&ndash;</span>{{ end }}</td>
+		<td class="aw-s">{{ with $a.spotlight }}{{ . }}{{ else }}<span class="na">&ndash;</span>{{ end }}</td>
+		<td class="aw-h">{{ with $a.highlight }}{{ . }}{{ else }}<span class="na">&ndash;</span>{{ end }}</td>
+		<td>{{ .rank }} / {{ $d.professors }}</td>
+	</tr>
+	{{- end }}
+	</tbody>
+</table>
+</div>
+{{- end }}
 {{- range $d.guests }}
 <h2 id="{{ .slug }}">{{ .name }}</h2>
 <p class="note">{{ .note }}{{ with .fetched }} · OpenReview fetched {{ . }}{{ end }}{{ with .openreview_ids }} · {{ delimit . ", " }}{{ end }}</p>

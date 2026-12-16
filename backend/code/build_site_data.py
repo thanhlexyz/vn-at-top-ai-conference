@@ -13,7 +13,7 @@ import sys
 import re
 import urllib.parse
 
-from common import (nice_title, with_pdf_affiliations, ACCEPTED, DECISION_DATES, RECENT_FROM, is_recent, BACKEND, CSV_DIR, JSON_DIR, CANDIDATES, FRONTEND, LAST_YEAR, NOT_ACCEPTED, OPENREVIEW_RAW, REVIEW,
+from common import (award_counts, award_order, nice_title, with_pdf_affiliations, ACCEPTED, DECISION_DATES, RECENT_FROM, is_recent, BACKEND, CSV_DIR, JSON_DIR, CANDIDATES, FRONTEND, LAST_YEAR, NOT_ACCEPTED, OPENREVIEW_RAW, REVIEW,
                     STATUS_LABEL, VENUE_GROUPS, VENUE_KEYS, VENUE_NAME, VENUES, WORK, YEARS, classify_status, held, in_vietnam,
                     load_roster, name_key, norm_name, norm_title, openreview_venue, PARENT, post_class, presentation, read_csv,
                     read_jsonl_gz, same_institution, slugify, token_key, vn_institutions, write_json)
@@ -1315,6 +1315,9 @@ def main():
     for k, p in enumerate(now_recent):
         p["rank_before_recent"] = was_recent.get(p["slug"])
         p["rank_change_recent"] = (was_recent[p["slug"]] - (k + 1)) if p["slug"] in was_recent else None
+    for p in professors:
+        p["awards"] = award_counts(p["accepted_papers"])
+    award_order(professors)
     for k, p in enumerate(professors):
         p.pop("_base")
         p["rank_before"] = was.get(p["slug"])

@@ -4,7 +4,7 @@ import csv
 import json
 import sys
 
-from common import (load_roster, DECISION_DATES, RECENT_FROM, ACCEPTED, FRONTEND, LAST_YEAR, NOT_ACCEPTED, OPENREVIEW_RAW, STATUS_LABEL, VENUE_KEYS, VENUE_NAME, WORK, YEARS,
+from common import (award_counts, award_key, load_roster, DECISION_DATES, RECENT_FROM, ACCEPTED, FRONTEND, LAST_YEAR, NOT_ACCEPTED, OPENREVIEW_RAW, STATUS_LABEL, VENUE_KEYS, VENUE_NAME, WORK, YEARS,
                     nice_title, norm_name, norm_title, read_jsonl_gz, token_key, with_pdf_affiliations, write_json)
 
 GUESTS = WORK / "guests.csv"
@@ -175,6 +175,18 @@ def rank_among(score, scores):
     return 1 + sum(1 for x in scores if x > score)
 
 
+def award_rows(professors, rows):
+    keys = [award_key(p["awards"]) for p in professors]
+    out = []
+    for r in rows:
+        a = award_counts(r["accepted_papers"])
+        if r["identified"] and a["total"]:
+            out.append({"slug": r["slug"], "name": r["name"], "awards": a,
+                        "rank": 1 + sum(1 for k in keys if k > award_key(a))})
+    out.sort(key=lambda x: (x["rank"], x["name"]))
+    return out
+
+
 def build(acc=None):
     guests = load_guests()
     if not guests:
@@ -227,7 +239,8 @@ def build(acc=None):
     for key in cutoffs:
         sc = sorted(prof_scores[key], reverse=True)
         stats[key] = {"top": sc[0] if sc else 0, "median": sc[len(sc) // 2] if sc else 0, "order": order[key]}
-    write_json(OUT, {"professors": len(professors), "from": {k: v for k, v in cutoffs.items()}, "periods": stats, "guests": rows})
+    write_json(OUT, {"professors": len(professors), "from": {k: v for k, v in cutoffs.items()}, "periods": stats, "guests": rows,
+                    "awards": award_rows(professors, rows)})
     print(f"{len(rows)} guests -> {OUT} (git-ignored)")
 
 

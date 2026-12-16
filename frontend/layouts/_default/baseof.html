@@ -52,6 +52,9 @@
 	{{- range site.Menus.main }}
 	{{- $current := cond (eq .Identifier "professors") (or $.IsHome (eq $.Section "professors")) (hasPrefix $.RelPermalink .URL) }}
 	<a href="{{ .URL }}"{{ if $current }} class="current"{{ end }}>{{ .Name }}</a>
+	{{- range where (where site.Pages "Params.local_tab" true) "Params.tab_after" .Identifier }}
+	<a href="{{ .RelPermalink }}"{{ if eq $.RelPermalink .RelPermalink }} class="current"{{ end }}>{{ .LinkTitle }}</a>
+	{{- end }}
 	{{- end }}
 	{{- with site.GetPage "/candidates" }}
 	<a href="{{ .RelPermalink }}"{{ if eq $.RelPermalink .RelPermalink }} class="current"{{ end }}>{{ T "nav_candidates" }}</a>
@@ -59,7 +62,7 @@
 	{{- with site.GetPage "/not-tracked" }}
 	<a href="{{ .RelPermalink }}"{{ if eq $.RelPermalink .RelPermalink }} class="current"{{ end }}>{{ T "nav_not_tracked" }}</a>
 	{{- end }}
-	{{- range where site.Pages "Params.local_tab" true }}
+	{{- range where (where site.Pages "Params.local_tab" true) "Params.tab_after" "eq" nil }}
 	<a href="{{ .RelPermalink }}"{{ if eq $.RelPermalink .RelPermalink }} class="current"{{ end }}>{{ .LinkTitle }}</a>
 	{{- end }}
 	{{- with site.GetPage "/feedback" }}

@@ -285,6 +285,14 @@ The page shows each guest's preferred OpenReview name (the maintainer's rule). I
 listed unranked. A `not_theirs` column in `guests.csv` (titles, `;`-separated) drops a paper matched to the wrong person.
 Papers are listed newest decision first.
 
+Below the guests table, an all-years table of oral, spotlight and highlight papers (the `pres` of accepted papers) lists
+guests only, each with the place they would take alone among the professors (`common.award_key`: total, oral, spotlight,
+highlight). The Guests page never lists professors. The public home page has the same kind of table for the tracked
+professors (`partials/award-table.html`, `awards` in professors.json), as in awesome-nnv; colours `--oral`, `--spot`, `--hl`.
+
+The Guests tab sits right after Professors (front matter `tab_after: "professors"`; `baseof.html` puts a `local_tab`
+page after the menu item it names, the others at the end).
+
 ## Score
 
 The front-page and institution tables are ordered by CSRankings' adjusted count: each accepted paper (official and
