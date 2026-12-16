@@ -125,6 +125,28 @@ def parse_cvf(year, page, venue="cvpr"):
     return out
 
 
+CVPR_LISTS = {"accepted": "/Conferences/{y}/AcceptedPapers", "highlights": "/virtual/{y}/events/Highlights{y}",
+              "orals": "/virtual/{y}/events/Oral"}
+
+
+def cvpr_pres(year, refresh=False):
+    if year < 2023:
+        return {}
+    text = lambda s: html.unescape(re.sub(r"<[^>]+>|\s+", " ", s)).strip()
+    page = lambda k: (fetch(VIRTUAL_SITE["cvpr"] + CVPR_LISTS[k].format(y=year), f"cvpr/{k}-{year}.html", refresh) or b"").decode("utf-8", "replace")
+    out = {}
+    for r in page("accepted").split("<tr>"):
+        m = re.search(r"<strong>(.*?)</strong>", r, re.S)
+        if m and 'title="Highlight"' in r:
+            out[norm_title(text(m.group(1)))] = "highlight"
+    for k, x in (("highlights", "highlight"), ("orals", "oral")):
+        for m in re.finditer(rf'href="/virtual/{year}/(?:poster|oral)/\d+">([^<]+)<', page(k)):
+            t = norm_title(text(m.group(1)))
+            if PRES_ORDER[x] > PRES_ORDER[out.get(t, "")]:
+                out[t] = x
+    return out
+
+
 def merge_cvpr(virtual, cvf):
     vmain = [p for p in virtual if p["track"] == "main"]
     other = [p for p in virtual if p["track"] != "main"]
@@ -445,6 +467,11 @@ def collect(years, refresh=False):
             page = fetch(f"https://openaccess.thecvf.com/CVPR{year}?day={day}", f"cvf/cvpr-{year}-{day}.html", refresh)
             cvf += parse_cvf(year, page.decode("utf-8", "replace")) if page else []
         rows = merge_cvpr(virtual, cvf)
+        pres = cvpr_pres(year, refresh and year >= LAST_YEAR)
+        for p in rows:
+            x = pres.get(norm_title(p["title"]), "")
+            if p["track"] == "main" and PRES_ORDER[x] > PRES_ORDER[p["pres"]]:
+                p["pres"] = x
         add("cvpr", year, rows, sorted({p["source"] for p in rows}))
 
         rows = []

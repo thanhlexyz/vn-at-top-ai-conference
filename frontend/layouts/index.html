@@ -18,7 +18,7 @@
 {{- range $meta.provisional }}
 <p class="note">{{ T "home_note_provisional" (dict "Name" .name "Year" .year) | safeHTML }}</p>
 {{- end }}
-{{ partial "award-table.html" (dict "rows" (sort (where hugo.Data.professors "awards.total" "gt" 0) "awards.order") "id" "award-table" "note" "award_note_home") }}
+{{ partial "award-table.html" (dict "rows" (sort (where hugo.Data.professors "awards.total" "gt" 0) "awards.order") "id" "award-table") }}
 
 {{- with hugo.Data.overview }}
 <div class="fig-row">

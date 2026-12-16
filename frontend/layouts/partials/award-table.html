@@ -1,7 +1,9 @@
 {{- $rows := .rows }}{{ $id := .id }}{{ $size := .size | default 10 }}
 {{- if $rows }}
 <h2>{{ T "award_head" }}</h2>
-<p class="note">{{ T .note }}</p>
+{{- with .note }}
+<p class="note">{{ T . }}</p>
+{{- end }}
 <div class="table-box">
 <div class="scroll pinned top">
 <table class="podium" id="{{ $id }}" data-page-size="{{ $size }}">

@@ -285,6 +285,10 @@ The page shows each guest's preferred OpenReview name (the maintainer's rule). I
 listed unranked. A `not_theirs` column in `guests.csv` (titles, `;`-separated) drops a paper matched to the wrong person.
 Papers are listed newest decision first.
 
+CVPR highlights and orals come from CVPR's own lists (`fetch_accepted.cvpr_pres`, as in awesome-nnv): the
+AcceptedPapers page (`title="Highlight"`, 2023 to 2025) and the virtual Highlights and Oral pages, saved in `raw/cvpr/`;
+CVPR's schedule JSON does not carry them. The 2023 Oral page lists no papers, so CVPR 2023 orals are not shown.
+
 Below the guests table, an all-years table of oral, spotlight and highlight papers (the `pres` of accepted papers) lists
 guests only, each with the place they would take alone among the professors (`common.award_key`: total, oral, spotlight,
 highlight). The Guests page never lists professors. The public home page has the same kind of table for the tracked

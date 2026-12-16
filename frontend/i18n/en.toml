@@ -661,8 +661,6 @@ other = "No topics yet."
 
 [award_head]
 other = "Oral, spotlight and highlight papers"
-[award_note_home]
-other = "All years. Accepted main-track papers of the tracked professors that the conference chose for an oral, a spotlight or a highlight, from the conference schedules and accepted-paper lists. Unofficial and potential acceptances have no presentation yet."
 [award_note_guests]
 other = "All years. Guests' accepted main-track papers that the conference chose for an oral, a spotlight or a highlight, from the conference schedules and accepted-paper lists. Rank: the place the guest would take if they alone were added to the {{ .N }} professors, ordered by total, then oral, spotlight and highlight; a tie with a professor takes the professor's place. Guests with none are not listed."
 [award_tip_total]
