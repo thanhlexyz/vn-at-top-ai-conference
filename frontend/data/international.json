@@ -174,8 +174,8 @@
    "url": "professors/minh-triet-tran/",
    "x": 380,
    "y": 730,
-   "papers": 1,
-   "recent": 0,
+   "papers": 2,
+   "recent": 1,
    "id": "minh-triet-tran"
   },
   {
@@ -196,8 +196,8 @@
    "url": "professors/trung-nghia-le/",
    "x": 380,
    "y": 822,
-   "papers": 1,
-   "recent": 0,
+   "papers": 2,
+   "recent": 1,
    "id": "trung-nghia-le"
   },
   {
@@ -312,11 +312,11 @@
   {
    "name": "Thanh-Toan Do",
    "affiliation": "Monash University",
-   "papers": 6,
+   "papers": 7,
    "url": "https://vietprofs.roars.dev/people/vp-0559.html",
    "country": "Australia",
    "flag": "au",
-   "recent": 4,
+   "recent": 5,
    "id": "f4",
    "x": 620,
    "y": 714.7,
@@ -692,17 +692,19 @@
   {
    "a": "minh-triet-tran",
    "b": "f4",
-   "weight": 1,
+   "weight": 2,
    "x1": 380,
    "y1": 730,
    "x2": 620,
    "y2": 714.7,
-   "width": 2.2,
-   "recent": 0,
-   "recent_width": 1.0,
+   "width": 3.4,
+   "recent": 1,
+   "recent_width": 2.2,
    "a_name": "Minh-Triet Tran",
    "a_name_vi": "Trần Minh Triết",
-   "b_name": "Thanh-Toan Do"
+   "b_name": "Thanh-Toan Do",
+   "lx": 452.0,
+   "ly": 729.4
   },
   {
    "a": "ngo-van-linh",
@@ -739,17 +741,19 @@
   {
    "a": "trung-nghia-le",
    "b": "f4",
-   "weight": 1,
+   "weight": 2,
    "x1": 380,
    "y1": 822,
    "x2": 620,
    "y2": 714.7,
-   "width": 2.2,
-   "recent": 0,
-   "recent_width": 1.0,
+   "width": 3.4,
+   "recent": 1,
+   "recent_width": 2.2,
    "a_name": "Trung-Nghia Le",
    "a_name_vi": "Lê Trung Nghĩa",
-   "b_name": "Thanh-Toan Do"
+   "b_name": "Thanh-Toan Do",
+   "lx": 452.0,
+   "ly": 793.8
   },
   {
    "a": "canh-v-pham",
@@ -895,5 +899,5 @@
  ],
  "authors": 7,
  "professors": 23,
- "papers": 114
+ "papers": 116
 }
