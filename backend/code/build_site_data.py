@@ -28,7 +28,7 @@ TRACK_REASON = {"datasets_benchmarks": "Datasets & Benchmarks track", "position"
                 "findings": "Findings track", "journal": "journal track", "blog": "blog-post track",
                 "tiny_papers": "Tiny Papers track"}
 MAX_CANDIDATES_ON_SITE = 250
-RANK_BASELINE = ["potential", ("aaai", 2027)]
+RANK_BASELINE = ["potential", ("aaai", 2027), ("iros", 2026)]
 FOREIGN_MIN_PAPERS = 4
 AREA_ALIAS = {"Miscellaneous Aspects of Machine Learning": "General Machine Learning"}
 
