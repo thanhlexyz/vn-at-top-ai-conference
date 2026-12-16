@@ -36,7 +36,7 @@ publish:
 	rm -rf frontend/public
 	cd frontend && hugo --config hugo.toml,publish.toml
 	touch frontend/public/.nojekyll
-	cd frontend/public && git init -q -b gh-pages && git add -A \
+	cd frontend/public && git init -q -b gh-pages --object-format=sha1 && git add -A \
 		&& TZ=UTC git -c user.name="$(GIT_NAME)" -c user.email="$(GIT_EMAIL)" commit -q -m "site of $$(date -u +%F)" \
 		&& git push -f $(PAGES_REMOTE) gh-pages
 	rm -rf frontend/public/.git
