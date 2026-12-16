@@ -267,6 +267,24 @@ repository never holds it. What shows, as the maintainer decided on 2026-11-25:
   and links redacted in the data files); a mean above 3.3 is tagged potential spotlight.
 The maintainer accepted that a title can be searched to find the preprint's authors.
 
+## Guests (local only)
+
+People the maintainer names to compare with the professors. Everything about them stays off the public repository and
+site: the list is `backend/work/guests.csv` (`slug,display_name,name_variants,openreview_ids,notes`), their records
+`backend/raw/openreview/guests/`, the data `frontend/data/guests.json` (git-ignored), the page `/guests/` a draft with
+`local_tab: true`. Never put a guest's name in a commit, `AGENT.md` or a test. `guests.py --fetch [slug ...]` fetches
+their OpenReview records and profile publication lists; `build_site_data.py` ends with `guests.build`, which never
+touches the professors' data. Scoring is the professors' (main track, thirteen venues, since 2020, 1 / authors) over
+their whole record, with no institution or `vn_since` rule; the rank is the place the guest would take if they alone
+were added to the professors (other guests are not counted; a tie takes the professor's place). A paper counts when it is in their OpenReview record, when a publication title on their profile is in an
+official list, when the official list names them at an institution from their OpenReview history, or (unofficial, as
+for the professors) when one of their name forms, including the names on their OpenReview profile, is among the authors of a
+`self_reported.csv` row or of a potential accept in `work/under_review.json`; other name matches are shown as leads only.
+The page shows each guest's preferred OpenReview name (the maintainer's rule). Its table has the professors' Total / Last year switch
+(`period-toggle`): each guest's score and rank are computed for both periods, against the professors' scores over the same period. A guest without an identified profile is
+listed unranked. A `not_theirs` column in `guests.csv` (titles, `;`-separated) drops a paper matched to the wrong person.
+Papers are listed newest decision first.
+
 ## Score
 
 The front-page and institution tables are ordered by CSRankings' adjusted count: each accepted paper (official and
@@ -450,8 +468,8 @@ and needs the OpenReview variables; extend its `PMLR_VOLUME` (ICML) and `DOMAINS
 - OpenReview is read while logged in as the maintainer, who can see what the public cannot: their own rejected,
   desk-rejected, withdrawn and under-review submissions, with the co-authors' names. Nothing from such a note may reach
   a tracked file or a page, local pages included. `fetch_openreview.is_public` decides: the note's readers include
-  `everyone`, and its `authors` / `authorids` fields carry no narrower readers. `fetch_person` and `find_iclr_only.py`
-  apply it; any new code that reads notes by author must apply it too (rule of 2026-12-16).
+  `everyone`, and its `authors` / `authorids` fields carry no narrower readers. `fetch_person`, `find_iclr_only.py` and
+  `guests.py` apply it; any new code that reads notes by author must apply it too (rule of 2026-12-16).
 
 ## Entity Page Writing Guidelines & Templates (Professors, Universities, Venues)
 

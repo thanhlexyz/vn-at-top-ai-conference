@@ -1720,6 +1720,8 @@ def main():
         print(f"{len(skipped)} same-name papers from foreign institutions skipped, listed in work/build_report.txt")
     for w in warnings:
         print("warning:", w)
+    import guests
+    guests.build(acc)
 
 
 if __name__ == "__main__":
