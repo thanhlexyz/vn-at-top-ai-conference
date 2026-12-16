@@ -9,7 +9,7 @@ import time
 
 from common import (ACCEPTED, CSV_DIR, LAST_YEAR, OPENREVIEW_RAW, YEARS, classify_status, load_roster, name_key,
                     read_jsonl_gz, same_institution, vn_institution, vn_institutions, write_csv)
-from fetch_openreview import profile_summary, split_authors, val, vietnam_post
+from fetch_openreview import is_public, profile_summary, split_authors, val, vietnam_post
 
 OUT = CSV_DIR / "iclr_only.csv"
 FIELDS = ["name", "openreview_id", "profile", "position", "institution", "since", "faculty", "not_accepted",
@@ -53,7 +53,7 @@ def cached(path, refresh, download):
 
 def record(n, status):
     c = n.content
-    authors, ids = split_authors(c)
+    authors, ids = split_authors(c) if is_public(n) else ([], [])
     return {"forum": n.forum, "title": str(val(c.get("title")) or ""), "status": status,
             "authorids": [a for a in ids if isinstance(a, str)], "authors": authors}
 

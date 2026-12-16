@@ -76,6 +76,13 @@ def split_authors(content):
     return authors, ids
 
 
+def is_public(n):
+    if "everyone" not in (getattr(n, "readers", None) or []):
+        return False
+    fields = [n.content.get(k) for k in ("authors", "authorids")]
+    return not any(isinstance(f, dict) and f.get("readers") and "everyone" not in f["readers"] for f in fields)
+
+
 def note_record(n):
     c = n.content
     invitations = getattr(n, "invitations", None) or [getattr(n, "invitation", "") or ""]
@@ -114,7 +121,7 @@ def fetch_person(v2, v1, person):
             batches.append(v1.get_all_notes(content={"authorids": username}))
         for batch in batches:
             for n in batch:
-                if n.id != n.forum or n.id in seen:
+                if n.id != n.forum or n.id in seen or not is_public(n):
                     continue
                 rec = note_record(n)
                 if openreview_venue(rec["invitations"], rec["venueid"]) is None:

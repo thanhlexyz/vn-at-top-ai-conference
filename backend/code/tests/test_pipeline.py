@@ -191,8 +191,8 @@ class FacultyPages(unittest.TestCase):
 
 
 class FakeNote:
-    def __init__(self, id, content, forum=None, invitations=None, invitation=None):
-        self.id, self.forum, self.content = id, forum or id, content
+    def __init__(self, id, content, forum=None, invitations=None, invitation=None, readers=("everyone",)):
+        self.id, self.forum, self.content, self.readers = id, forum or id, content, list(readers)
         if invitations is not None:
             self.invitations = invitations
         if invitation is not None:
@@ -220,6 +220,11 @@ class OpenReviewFetch(unittest.TestCase):
                             "authors": {"value": ["A B", "C D"]}, "authorids": {"value": ["~A_B1", "~C_D1"]}},
                      invitations=["ICLR.cc/2026/Conference/-/Submission"]),
             FakeNote("r1", {"title": {"value": "a review"}}, forum="f1", invitations=["ICLR.cc/2026/Conference/-/Review"]),
+            FakeNote("p1", {"title": {"value": "Seen by its authors only"}, "venue": {"value": "Submitted to ICML 2026"},
+                            "venueid": {"value": "ICML.cc/2026/Conference/Rejected_Submission"},
+                            "authors": {"value": ["A B"]}, "authorids": {"value": ["~A_B1"]}},
+                     invitations=["ICML.cc/2026/Conference/-/Submission"],
+                     readers=["ICML.cc/2026/Conference", "ICML.cc/2026/Conference/Submission1/Authors"]),
             FakeNote("t1", {"title": {"value": "Journal paper"}, "venue": {"value": "TMLR"}, "venueid": {"value": "TMLR"}},
                      invitations=["TMLR/-/Submission"]),
         ]
@@ -551,6 +556,20 @@ class Graph(unittest.TestCase):
         first = graph.layout(set(ids), dict(edges), labels)
         self.assertEqual(first, graph.layout(set(ids), dict(edges), labels))
         self.assertEqual(set(first[0]), set(ids))
+
+
+class PublicNotes(unittest.TestCase):
+    def note(self, readers, **fields):
+        return types.SimpleNamespace(readers=readers, content={"title": {"value": "T"}, **fields})
+
+    def test_only_notes_everyone_can_read_with_their_authors(self):
+        everyone, venue = ["everyone"], ["Venue/2027/Conference", "Venue/2027/Conference/Submission1/Authors"]
+        self.assertTrue(fetch_openreview.is_public(self.note(everyone, authorids={"value": ["~A_B1"]})))
+        self.assertTrue(fetch_openreview.is_public(self.note(everyone, authorids=["~A_B1"])))
+        self.assertFalse(fetch_openreview.is_public(self.note(venue, authorids={"value": ["~A_B1"]})))
+        self.assertFalse(fetch_openreview.is_public(self.note(everyone, authors={"value": ["A B"], "readers": venue})))
+        self.assertFalse(fetch_openreview.is_public(self.note(everyone, authorids={"value": ["~A_B1"], "readers": venue})))
+        self.assertFalse(fetch_openreview.is_public(self.note(None, authorids={"value": ["~A_B1"]})))
 
 
 if __name__ == "__main__":

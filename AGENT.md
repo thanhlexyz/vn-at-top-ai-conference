@@ -447,6 +447,11 @@ and needs the OpenReview variables; extend its `PMLR_VOLUME` (ICML) and `DOMAINS
   over to later requests.
 - Never rewrite pushed history without the maintainer's go-ahead.
 - The repository is public: no private screenshots, local paths, e-mails or credentials in commits.
+- OpenReview is read while logged in as the maintainer, who can see what the public cannot: their own rejected,
+  desk-rejected, withdrawn and under-review submissions, with the co-authors' names. Nothing from such a note may reach
+  a tracked file or a page, local pages included. `fetch_openreview.is_public` decides: the note's readers include
+  `everyone`, and its `authors` / `authorids` fields carry no narrower readers. `fetch_person` and `find_iclr_only.py`
+  apply it; any new code that reads notes by author must apply it too (rule of 2026-12-16).
 
 ## Entity Page Writing Guidelines & Templates (Professors, Universities, Venues)
 
