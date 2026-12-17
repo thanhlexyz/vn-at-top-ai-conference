@@ -934,9 +934,13 @@ def potential_records(person):
     if _UNDER_REVIEW is None:
         path = WORK / "under_review.json"
         _UNDER_REVIEW = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"papers": []}
+    path = WORK / "iclr27_decisions_check.json"
+    known = {d["forum"]: d["decision"] for d in json.loads(path.read_text(encoding="utf-8"))} if path.exists() else {}
     out = []
     for p in _UNDER_REVIEW.get("papers", []):
-        if p.get("likely") != "accept" or person["slug"] not in {o["slug"] for o in p["professors"]}:
+        decision = known.get(p["forum"])
+        accepted = decision.startswith("Accept") if decision else p.get("likely") == "accept"
+        if not accepted or person["slug"] not in {o["slug"] for o in p["professors"]}:
             continue
         n = len(p.get("authors") or []) or 1
         tag = hashlib.sha1(p["forum"].encode()).hexdigest()[:6]
@@ -944,7 +948,8 @@ def potential_records(person):
                     "status": "accepted", "note": "", "pres": "", "url": "", "authors": ["redacted"] * n,
                     "people": [{"name": "redacted", "aff": ""}] * n, "self": None, "topic": "",
                     "unofficial": True, "potential": True,
-                    "match": f"potential: mean review score {p['mean']} (above {ACCEPT_SCORE}) on a submission under "
+                    "match": f"ICLR decision: {decision}, matched through a public preprint" if decision else
+                             f"potential: mean review score {p['mean']} (above {ACCEPT_SCORE}) on a submission under "
                              f"review, matched through a public preprint"})
     return out
 
