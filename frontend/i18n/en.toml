@@ -187,6 +187,10 @@ other = "potential reject"
 other = "Mean review score {{ .Mean }}; above 2.6 counts as a potential accept"
 [redacted]
 other = "redacted"
+[decided_papers]
+other = "ICLR {{ .Year }} decisions ({{ .N }})"
+[decided_note]
+other = "Submissions found through a public preprint with the same title, with their public ICLR decision; details stay withheld until OpenReview shows the authors."
 [under_review_papers]
 other = "Under review ({{ . }})"
 [under_review_note]

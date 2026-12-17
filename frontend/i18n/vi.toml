@@ -187,6 +187,10 @@ other = "có thể bị từ chối"
 other = "Điểm phản biện trung bình {{ .Mean }}; trên 2,6 được coi là có thể được nhận"
 [redacted]
 other = "đã ẩn"
+[decided_papers]
+other = "Kết quả ICLR {{ .Year }} ({{ .N }})"
+[decided_note]
+other = "Các bài được xác định qua bản preprint công khai cùng tên bài, kèm kết quả ICLR công khai; thông tin chi tiết được ẩn cho đến khi OpenReview công bố tác giả."
 [under_review_papers]
 other = "Đang phản biện ({{ . }})"
 [under_review_note]

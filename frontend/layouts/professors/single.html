@@ -151,20 +151,21 @@
 {{- with hugo.Data.under_review }}{{ range .papers }}{{ $r := . }}{{ range .professors }}{{ if eq .slug $p.slug }}{{ $under = $under | append $r }}{{ end }}{{ end }}{{ end }}{{ end }}
 {{- $forms := (slice $p.name $p.name_vi) | append $p.aliases }}
 {{- with $under }}
-<h2>{{ T "under_review_papers" (len .) }}</h2>
+{{- $decided := index (index . 0) "decision" }}
+<h2>{{ if $decided }}{{ T "decided_papers" (dict "N" (len .) "Year" hugo.Data.under_review.year) }}{{ else }}{{ T "under_review_papers" (len .) }}{{ end }}</h2>
 <ul class="under-list">
 	{{- range . }}
-	<li><span class="tag">ICLR {{ hugo.Data.under_review.year }}</span> <span class="tag under">{{ T "status_under_review" }}</span>
+	<li><span class="tag">ICLR {{ hugo.Data.under_review.year }}</span> {{ with .decision }}<span class="tag {{ . }}">{{ T (printf "status_%s" .) }}</span>{{ else }}<span class="tag under">{{ T "status_under_review" }}</span>{{ end }}
 	{{- if site.Params.local }}
-		{{- with .likely }} <span class="tag likely-{{ . }}">{{ T (printf "likely_%s" .) }}</span>{{ end }}
-		{{- if and .mean (gt .mean 3.3) }} <span class="tag likely-spotlight">{{ T "likely_spotlight" }}</span> 🎉{{ end }}
+		{{- if not .decision }}{{ with .likely }} <span class="tag likely-{{ . }}">{{ T (printf "likely_%s" .) }}</span>{{ end }}{{ end }}
+		{{- if and (not .decision) .mean (gt .mean 3.3) }} <span class="tag likely-spotlight">{{ T "likely_spotlight" }}</span> 🎉{{ end }}
 		{{- $u := . }}
 		<a href="https://openreview.net/forum?id={{ .forum }}">{{ .title }}</a> <span class="note">({{ range $n, $r := .reviews }}{{ if $n }}, {{ end }}{{ index $r 0 }}{{ end }}{{ with .ai }}; AI {{ . }}%{{ end }}{{ with .chance_text }}; <a href="https://www.goodpapers.org/iclr?id={{ $u.forum }}">{{ T "chance_inline" . }}</a>{{ end }}; <a href="{{ .preprint }}">{{ T "preprint" }}</a>)</span>
 		{{- with .authors }}<br><span class="authors">{{ range $n, $a := . }}{{ if $n }}, {{ end }}{{ if in $forms $a }}<strong>{{ $a }}</strong>{{ else }}{{ $a }}{{ end }}{{ end }}</span>{{ end }}
 	{{- else }} <span class="redacted">{{ T "redacted" }}</span>{{ end }}</li>
 	{{- end }}
 </ul>
-<p class="note">{{ T "under_review_note" }}</p>
+<p class="note">{{ if $decided }}{{ T "decided_note" }}{{ else }}{{ T "under_review_note" }}{{ end }}</p>
 {{- end }}
 
 {{- if $p.not_accepted_papers }}
