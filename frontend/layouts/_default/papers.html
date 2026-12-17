@@ -23,7 +23,7 @@
 	</thead>
 	<tbody>
 	{{- with hugo.Data.under_review }}{{ $year := .year }}
-	{{- range .papers }}{{ $row := . }}
+	{{- range where .papers "decision" "eq" nil }}{{ $row := . }}
 	<tr class="under-review">
 		<td class="l venue-year"><a href="{{ "conferences/iclr/" | relLangURL }}">ICLR</a>&rsquo;{{ printf "%02d" (mod $year 100) }}</td>
 		<td class="l"><a class="tag-link" href="https://openreview.net/forum?id={{ .forum }}" title="{{ T "tip_under_review" }}">{{ with .decision }}<span class="tag {{ . }}">{{ T (printf "status_%s" .) }}</span>{{ else }}<span class="tag under">{{ T "status_under_review" }}</span>{{ end }}</a>
@@ -51,13 +51,14 @@
 			{{- if strings.Contains .url "openreview.net" }}<a class="tag-link" href="{{ .url }}" title="{{ T "tip_openreview_decision" }}">{{ $tag | safeHTML }}</a>{{ else }}{{ $tag | safeHTML }}{{ end }}{{ with .pres }} {{ . }}{{ if in (slice "oral" "spotlight" "highlight") (lower .) }} 🎉{{ end }}{{ end }}{{ if .unofficial }} <span class="tag own" title="{{ .match }}">{{ T "unofficial" }}</span>{{ end }}</td>
 		{{- if .sub_id }}<td class="xcol"><a href="{{ .url }}">{{ .sub_id }}</a></td>{{ else }}<td class="xcol na" data-last>&ndash;</td>{{ end }}
 		{{- with .reviews }}<td class="l xcol scores">{{ . }}</td>{{ else }}<td class="l xcol na">&ndash;</td>{{ end }}
-		<td class="xcol na" data-last>&ndash;</td>
+		{{- $row := . }}{{ if ne .chance nil }}<td class="xcol"><a href="https://www.goodpapers.org/iclr?id={{ .forum }}" title="{{ T "tip_chance_link" }}">{{ .chance_text }}%</a></td>{{ else }}<td class="xcol na" data-last>&ndash;</td>{{ end }}
 		{{- if $otd }}
-		{{- with index $otd .ai_key }}
+		{{- if .ai }}<td class="xcol"><a href="https://opentextdetector.com/?collection=iclr/{{ .year }}&q={{ .forum }}">{{ .ai }}%</a></td>
+		{{- else }}{{ with index $otd .ai_key }}
 		<td class="xcol" title="{{ T "otd_hint" (dict "Flagged" .flagged "Sentences" .sentences) }}"><a href="{{ .source }}">{{ printf "%.0f" .pct }}%</a></td>
 		{{- else }}
 		<td class="xcol na" data-last>&ndash;</td>
-		{{- end }}
+		{{- end }}{{ end }}
 		{{- end }}
 		<td class="l">
 			{{- range $n, $o := .professors }}{{ if $n }}, {{ end }}<a href="{{ printf "professors/%s/" $o.slug | relLangURL }}">{{ partial "pname.html" $o }}</a>{{ end -}}

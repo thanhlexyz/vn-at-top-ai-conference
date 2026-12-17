@@ -148,7 +148,7 @@
 {{- end }}
 
 {{- $under := slice }}
-{{- with hugo.Data.under_review }}{{ range .papers }}{{ $r := . }}{{ range .professors }}{{ if eq .slug $p.slug }}{{ $under = $under | append $r }}{{ end }}{{ end }}{{ end }}{{ end }}
+{{- with hugo.Data.under_review }}{{ range .papers }}{{ $r := . }}{{ range .professors }}{{ if and (eq .slug $p.slug) (eq $r.decision nil) }}{{ $under = $under | append $r }}{{ end }}{{ end }}{{ end }}{{ end }}
 {{- $forms := (slice $p.name $p.name_vi) | append $p.aliases }}
 {{- with $under }}
 {{- $decided := index (index . 0) "decision" }}

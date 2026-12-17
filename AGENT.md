@@ -308,7 +308,7 @@ outside it, i.e. new to the list) against the same ranking
 without the papers of `RANK_BASELINE` in `build_site_data.py`, a list of "potential" (the ICLR 2027 submissions matched
 through preprints, `potential_records`) and venue-years: today `["potential"]`, ICLR 2027 only (the maintainer's request,
 2026-12-17). Since the decisions (2026-12-17) a matched submission counts by its public decision, read into the git-ignored
-`work/iclr27_decisions_check.json`; `mark_decisions` tags the Papers page rows accepted or rejected. When official
+`work/iclr27_decisions_check.json`: decided submissions are ordinary official records (accepted or rejected, title, OpenReview link, authors from the preprint until OpenReview shows them), with submission number, scores, goodpapers.org chance and AI share taken from `work/under_review.json`; ICLR 2027 rows on the Papers page sort by that chance (the maintainer's rule), then mean score; the ICLR chart counts the real decisions (`known_decisions`). When official
 records with authors replace them, replace the entry with the next venue-year with results. Shown only for professors with accepted papers.
 It is explained in About and in two callouts: the professor score on the front page, the institution score on the Institutions page; keep them in step.
 

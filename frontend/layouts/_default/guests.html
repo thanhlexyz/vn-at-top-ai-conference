@@ -73,7 +73,7 @@
 	<tbody>
 	{{- range .accepted_papers }}
 	<tr>
-		<td class="l">{{ .venue_name }} {{ .year }}{{ with .pres }} ({{ . }}){{ end }}{{ if .potential }}<br><span class="note">potential</span>{{ else if .unofficial }}<br><span class="note">unofficial</span>{{ end }}</td>
+		<td class="l">{{ .venue_name }} {{ .year }}{{ with .pres }} ({{ . }}){{ end }}{{ if and .potential (not .decided) }}<br><span class="note">potential</span>{{ else if .unofficial }}<br><span class="note">unofficial</span>{{ end }}</td>
 		<td class="l">{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}<br><span class="note">{{ .authors }}</span></td>
 		<td>{{ printf "%.2f" .share }}</td>
 		<td class="l"><span class="note">{{ .match }}</span></td>

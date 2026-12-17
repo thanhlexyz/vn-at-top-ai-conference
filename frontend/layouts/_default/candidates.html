@@ -56,7 +56,7 @@
 
 {{- with hugo.Data.under_review }}{{ $people := dict }}
 {{- $done := slice }}{{ with hugo.Data.under_review_reviewed }}{{ $done = .reviewed }}{{ end }}
-{{- range (.papers | append .outside) }}{{ $r := . }}{{ range .others }}{{ if not (in $done .name) }}{{ $people = merge $people (dict .name (dict "name" .name "institution" .institution "title" $r.title "forum" $r.forum "mean" $r.mean "likely" $r.likely "or" .openreview)) }}{{ end }}{{ end }}{{ end }}
+{{- range (.papers | append .outside) }}{{ $r := . }}{{ range .others }}{{ if not (in $done .name) }}{{ $people = merge $people (dict .name (dict "name" .name "institution" .institution "title" $r.title "forum" $r.forum "mean" $r.mean "likely" (cond (ne $r.decision nil) (cond (eq $r.decision "accepted") "accept" "reject") $r.likely) "decision" $r.decision "or" .openreview)) }}{{ end }}{{ end }}{{ end }}
 {{- with $people }}{{ $order := dict "candidate" 0 "researcher" 1 "other" 2 "student" 3 "abroad" 4 "no profile" 5 }}
 {{- $rows := slice }}{{ range . }}{{ $v := (.or | default dict).verdict | default "no profile" }}{{ $rows = $rows | append (merge . (dict "verdict" $v "rank" (add (mul (index $order $v) 10) (cond (eq .likely "accept") 0 1)))) }}{{ end }}
 {{- $acc := where $rows "likely" "accept" }}
@@ -74,7 +74,7 @@
 		<td class="l">{{ .institution }}</td>
 		<td class="l"><a href="https://openreview.net/forum?id={{ .forum }}">{{ .title }}</a></td>
 		<td>{{ .mean }}</td>
-		<td class="l">{{ with .likely }}<span class="tag likely-{{ . }}">{{ T (printf "likely_%s" .) }}</span>{{ end }}{{ if and .mean (gt .mean 3.3) }} <span class="tag likely-spotlight">{{ T "likely_spotlight" }}</span> 🎉{{ end }}</td>
+		<td class="l">{{ with .decision }}<span class="tag {{ . }}">{{ T (printf "status_%s" .) }}</span>{{ else }}{{ with .likely }}<span class="tag likely-{{ . }}">{{ T (printf "likely_%s" .) }}</span>{{ end }}{{ end }}{{ if and (not .decision) .mean (gt .mean 3.3) }} <span class="tag likely-spotlight">{{ T "likely_spotlight" }}</span> 🎉{{ end }}</td>
 	</tr>
 	{{- end }}
 	</tbody>

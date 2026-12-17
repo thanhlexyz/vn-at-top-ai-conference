@@ -30,7 +30,7 @@
 		<td class="l"><a href="{{ printf "conferences/%s/" .key | relLangURL }}">{{ .name }}</a></td>
 		<td class="l">{{ if eq .rejections "full" }}{{ T "venue_public_full" }}{{ else if eq .rejections "partial" }}{{ T "venue_public_partial" }}{{ else if in (slice "acl" "emnlp" "cvpr") .key }}{{ T "venue_public_findings" }}{{ else }}{{ T "venue_public_none" }}{{ end }}</td>
 		{{ partial "venue-cells.html" (dict "v" .) }}
-		{{- $ur := 0 }}{{ with hugo.Data.under_review }}{{ if eq $v.key "iclr" }}{{ $ur = len .papers }}{{ end }}{{ end }}
+		{{- $ur := 0 }}{{ with hugo.Data.under_review }}{{ if eq $v.key "iclr" }}{{ $ur = len (where .papers "decision" "eq" nil) }}{{ end }}{{ end }}
 		{{ partial "numc.html" (dict "v" $ur "cls" "under") }}
 	</tr>
 	{{- end }}

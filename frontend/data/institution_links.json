@@ -124,6 +124,11 @@
  "edges": [
   {
    "a": "hust",
+   "b": "vinuni",
+   "weight": 15
+  },
+  {
+   "a": "hust",
    "b": "x-fpt",
    "weight": 15
   },
@@ -131,11 +136,6 @@
    "a": "hust",
    "b": "x-vinai",
    "weight": 14
-  },
-  {
-   "a": "hust",
-   "b": "vinuni",
-   "weight": 13
   },
   {
    "a": "hust",

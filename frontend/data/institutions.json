@@ -426,18 +426,18 @@
   ],
   "iclr_complete": true,
   "accepted": 90,
-  "own_page": 8,
-  "official": 82,
+  "own_page": 6,
+  "official": 84,
   "venues": {
    "iclr": {
     "accepted": 8,
-    "rejected": 10,
+    "rejected": 13,
     "withdrawn": 21,
     "desk_rejected": 1,
-    "not_accepted": 32,
-    "submitted": 40,
-    "own_page": 2,
-    "official": 6
+    "not_accepted": 35,
+    "submitted": 43,
+    "own_page": 0,
+    "official": 8
    },
    "neurips": {
     "accepted": 20,
@@ -1813,13 +1813,13 @@
     "venues": {
      "iclr": {
       "accepted": 2,
-      "rejected": 0,
+      "rejected": 3,
       "withdrawn": 8,
       "desk_rejected": 0,
-      "not_accepted": 8,
-      "submitted": 10,
-      "own_page": 2,
-      "official": 0,
+      "not_accepted": 11,
+      "submitted": 13,
+      "own_page": 0,
+      "official": 2,
       "available": false,
       "held": true,
       "provisional": false
@@ -1982,13 +1982,13 @@
      }
     },
     "accepted": 8,
-    "own_page": 8,
-    "official": 0
+    "own_page": 6,
+    "official": 2
    }
   ],
   "workshop": 33,
-  "rejected_estimated": 324,
-  "acceptance_rate": 22,
+  "rejected_estimated": 354,
+  "acceptance_rate": 20,
   "rate_trivial": false,
   "author_charts": {
    "first": {
@@ -2011,11 +2011,11 @@
   "recent": {
    "score": 2.67,
    "accepted": 48,
-   "own_page": 8,
-   "official": 40,
-   "rejected": 35,
-   "rejected_estimated": 177,
-   "acceptance_rate": 21
+   "own_page": 6,
+   "official": 42,
+   "rejected": 38,
+   "rejected_estimated": 195,
+   "acceptance_rate": 20
   },
   "name_vi": "Đại học Bách khoa Hà Nội",
   "image": "img/institutions/hust.svg",
@@ -2450,18 +2450,18 @@
   ],
   "iclr_complete": true,
   "accepted": 59,
-  "own_page": 7,
-  "official": 52,
+  "own_page": 3,
+  "official": 56,
   "venues": {
    "iclr": {
     "accepted": 10,
-    "rejected": 16,
+    "rejected": 24,
     "withdrawn": 20,
     "desk_rejected": 0,
-    "not_accepted": 36,
-    "submitted": 46,
-    "own_page": 4,
-    "official": 6
+    "not_accepted": 44,
+    "submitted": 54,
+    "own_page": 0,
+    "official": 10
    },
    "neurips": {
     "accepted": 20,
@@ -3837,13 +3837,13 @@
     "venues": {
      "iclr": {
       "accepted": 4,
-      "rejected": 0,
+      "rejected": 8,
       "withdrawn": 11,
       "desk_rejected": 0,
-      "not_accepted": 11,
-      "submitted": 15,
-      "own_page": 4,
-      "official": 0,
+      "not_accepted": 19,
+      "submitted": 23,
+      "own_page": 0,
+      "official": 4,
       "available": false,
       "held": true,
       "provisional": false
@@ -4006,13 +4006,13 @@
      }
     },
     "accepted": 7,
-    "own_page": 7,
-    "official": 0
+    "own_page": 3,
+    "official": 4
    }
   ],
   "workshop": 36,
-  "rejected_estimated": 196,
-  "acceptance_rate": 23,
+  "rejected_estimated": 240,
+  "acceptance_rate": 20,
   "rate_trivial": false,
   "author_charts": {
    "first": {
@@ -4035,11 +4035,11 @@
   "recent": {
    "score": 2.0,
    "accepted": 33,
-   "own_page": 7,
-   "official": 26,
-   "rejected": 23,
-   "rejected_estimated": 105,
-   "acceptance_rate": 24
+   "own_page": 3,
+   "official": 30,
+   "rejected": 31,
+   "rejected_estimated": 132,
+   "acceptance_rate": 20
   },
   "name_vi": "Trường Đại học VinUni",
   "image": "img/institutions/vinuni.png",
@@ -4468,11 +4468,11 @@
   "venues": {
    "iclr": {
     "accepted": 1,
-    "rejected": 3,
+    "rejected": 4,
     "withdrawn": 1,
     "desk_rejected": 1,
-    "not_accepted": 5,
-    "submitted": 6,
+    "not_accepted": 6,
+    "submitted": 7,
     "own_page": 0,
     "official": 1
    },
@@ -5850,11 +5850,11 @@
     "venues": {
      "iclr": {
       "accepted": 0,
-      "rejected": 0,
+      "rejected": 1,
       "withdrawn": 0,
       "desk_rejected": 0,
-      "not_accepted": 0,
-      "submitted": 0,
+      "not_accepted": 1,
+      "submitted": 1,
       "own_page": 0,
       "official": 0,
       "available": false,
@@ -6024,8 +6024,8 @@
    }
   ],
   "workshop": 6,
-  "rejected_estimated": 42,
-  "acceptance_rate": 28,
+  "rejected_estimated": 51,
+  "acceptance_rate": 24,
   "rate_trivial": false,
   "author_charts": {
    "first": {
@@ -6050,9 +6050,9 @@
    "accepted": 6,
    "own_page": 1,
    "official": 5,
-   "rejected": 4,
-   "rejected_estimated": 18,
-   "acceptance_rate": 25
+   "rejected": 5,
+   "rejected_estimated": 22,
+   "acceptance_rate": 21
   },
   "name_vi": "Trường Đại học Công nghệ, ĐHQGHN",
   "image": "img/institutions/vnu-uet.svg",
@@ -6472,23 +6472,23 @@
    "trung-nghia-le",
    "man-ngo",
    "tran-thai-son",
-   "quy-van-tran",
-   "vu-nguyen"
+   "vu-nguyen",
+   "quy-van-tran"
   ],
   "iclr_complete": true,
   "accepted": 19,
-  "own_page": 2,
-  "official": 17,
+  "own_page": 0,
+  "official": 19,
   "venues": {
    "iclr": {
     "accepted": 4,
-    "rejected": 4,
+    "rejected": 5,
     "withdrawn": 6,
     "desk_rejected": 0,
-    "not_accepted": 10,
-    "submitted": 14,
-    "own_page": 2,
-    "official": 2
+    "not_accepted": 11,
+    "submitted": 15,
+    "own_page": 0,
+    "official": 4
    },
    "neurips": {
     "accepted": 7,
@@ -7864,13 +7864,13 @@
     "venues": {
      "iclr": {
       "accepted": 2,
-      "rejected": 0,
+      "rejected": 1,
       "withdrawn": 4,
       "desk_rejected": 0,
-      "not_accepted": 4,
-      "submitted": 6,
-      "own_page": 2,
-      "official": 0,
+      "not_accepted": 5,
+      "submitted": 7,
+      "own_page": 0,
+      "official": 2,
       "available": false,
       "held": true,
       "provisional": false
@@ -8033,13 +8033,13 @@
      }
     },
     "accepted": 2,
-    "own_page": 2,
-    "official": 0
+    "own_page": 0,
+    "official": 2
    }
   ],
   "workshop": 6,
-  "rejected_estimated": 40,
-  "acceptance_rate": 32,
+  "rejected_estimated": 44,
+  "acceptance_rate": 30,
   "rate_trivial": false,
   "author_charts": {
    "first": {
@@ -8062,11 +8062,11 @@
   "recent": {
    "score": 1.25,
    "accepted": 5,
-   "own_page": 2,
-   "official": 3,
-   "rejected": 5,
-   "rejected_estimated": 11,
-   "acceptance_rate": 31
+   "own_page": 0,
+   "official": 5,
+   "rejected": 6,
+   "rejected_estimated": 13,
+   "acceptance_rate": 28
   },
   "name_vi": "Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM",
   "image": "img/institutions/hcmus.png",
@@ -8495,11 +8495,11 @@
   "venues": {
    "iclr": {
     "accepted": 0,
-    "rejected": 1,
+    "rejected": 2,
     "withdrawn": 1,
     "desk_rejected": 1,
-    "not_accepted": 3,
-    "submitted": 3,
+    "not_accepted": 4,
+    "submitted": 4,
     "own_page": 0,
     "official": 0
    },
@@ -9877,11 +9877,11 @@
     "venues": {
      "iclr": {
       "accepted": 0,
-      "rejected": 0,
+      "rejected": 1,
       "withdrawn": 1,
       "desk_rejected": 0,
-      "not_accepted": 1,
-      "submitted": 1,
+      "not_accepted": 2,
+      "submitted": 2,
       "own_page": 0,
       "official": 0,
       "available": false,
@@ -10051,8 +10051,8 @@
    }
   ],
   "workshop": 3,
-  "rejected_estimated": 51,
-  "acceptance_rate": 24,
+  "rejected_estimated": 68,
+  "acceptance_rate": 19,
   "rate_trivial": false,
   "author_charts": {
    "first": {
@@ -10077,9 +10077,9 @@
    "accepted": 5,
    "own_page": 0,
    "official": 5,
-   "rejected": 2,
-   "rejected_estimated": 16,
-   "acceptance_rate": 24
+   "rejected": 3,
+   "rejected_estimated": 22,
+   "acceptance_rate": 19
   },
   "name_vi": "Học viện Công nghệ Bưu chính Viễn thông",
   "image": "img/institutions/ptit.png",
@@ -14532,8 +14532,8 @@
   ],
   "iclr_complete": true,
   "accepted": 7,
-  "own_page": 1,
-  "official": 6,
+  "own_page": 0,
+  "official": 7,
   "venues": {
    "iclr": {
     "accepted": 2,
@@ -14542,8 +14542,8 @@
     "desk_rejected": 0,
     "not_accepted": 11,
     "submitted": 13,
-    "own_page": 1,
-    "official": 1
+    "own_page": 0,
+    "official": 2
    },
    "neurips": {
     "accepted": 0,
@@ -15924,8 +15924,8 @@
       "desk_rejected": 0,
       "not_accepted": 3,
       "submitted": 4,
-      "own_page": 1,
-      "official": 0,
+      "own_page": 0,
+      "official": 1,
       "available": false,
       "held": true,
       "provisional": false
@@ -16088,8 +16088,8 @@
      }
     },
     "accepted": 1,
-    "own_page": 1,
-    "official": 0
+    "own_page": 0,
+    "official": 1
    }
   ],
   "workshop": 4,
@@ -16117,8 +16117,8 @@
   "recent": {
    "score": 1.08,
    "accepted": 3,
-   "own_page": 1,
-   "official": 2,
+   "own_page": 0,
+   "official": 3,
    "rejected": 5,
    "rejected_estimated": 12,
    "acceptance_rate": 20

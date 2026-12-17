@@ -740,12 +740,31 @@ def page_entry(r, people=None):
          "url": r["url"], "status": r["status"], "status_label": STATUS_LABEL[r["status"]], "pres": r["pres"],
          "authors": ", ".join(r["authors"]), "match": r["match"], "note": r.get("note", ""),
          "reason": r.get("reason", ""), "later": r.get("later", ""), "unofficial": bool(r.get("unofficial")),
-         "workshop": r.get("workshop", ""), "_authors": list(r["authors"]), "potential": bool(r.get("potential"))}
+         "workshop": r.get("workshop", ""), "_authors": list(r["authors"]), "potential": bool(r.get("potential")), "decided": bool(r.get("decided"))}
     if people is not None:
         e["professors"] = people
         e["reviews"] = review_scores(r["url"])
         e["sub_id"] = submission_id(r["url"])
+        u = under_review_entry(r["url"])
+        if u:
+            e["reviews"] = e["reviews"] or ", ".join(f"{a}({b})" for a, b in u.get("reviews") or [])
+            e["sub_id"] = e["sub_id"] or u.get("number") or ""
+            e["chance"], e["chance_text"], e["ai"] = u.get("chance"), u.get("chance_text"), u.get("ai")
+            e["forum"] = u["forum"]
     return e
+
+
+_UR_BY_FORUM = None
+
+
+def under_review_entry(url):
+    global _UR_BY_FORUM
+    if _UR_BY_FORUM is None:
+        path = WORK / "under_review.json"
+        data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        _UR_BY_FORUM = {p["forum"]: p for p in data.get("papers", []) + data.get("outside", [])}
+    m = re.search(r"openreview\.net/forum\?id=([\w-]+)", url or "")
+    return _UR_BY_FORUM.get(m.group(1)) if m else None
 
 
 def paper_order(r):
@@ -756,16 +775,31 @@ def review_means(url):
     review_scores(url)
     m = re.search(r"openreview\.net/forum\?id=([\w-]+)", url or "")
     pairs = review_scores.table.get(m.group(1), []) if m else []
+    pairs = pairs or [tuple(x) for x in (under_review_entry(url) or {}).get("reviews") or []]
     if not pairs:
         return None
     confs = [c for _, c in pairs if c is not None]
     return sum(s for s, _ in pairs) / len(pairs), sum(confs) / len(confs) if confs else 0
 
 
+_CHANCES = None
+
+
+def iclr_chances():
+    global _CHANCES
+    if _CHANCES is None:
+        path = WORK / "under_review.json"
+        data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        _CHANCES = {p["forum"]: float(p["chance"]) for p in data.get("papers", []) + data.get("outside", [])
+                    if p.get("chance") is not None}
+    return _CHANCES
+
+
 def decision_order(r):
     date = DECISION_DATES.get(r["venue"], {}).get(r["year"], "9999")
     means = review_means(r.get("url"))
-    return ([-ord(c) for c in date], VENUE_KEYS.index(r["venue"]), means is None,
+    chance = iclr_chances().get((r.get("url") or "").rsplit("id=", 1)[-1])
+    return ([-ord(c) for c in date], VENUE_KEYS.index(r["venue"]), chance is None, -(chance or 0), means is None,
             -(means or (0, 0))[0], -(means or (0, 0))[1], r["title"].lower())
 
 
@@ -904,6 +938,20 @@ VENUE_CHART_TEXT = {
 ACCEPT_SCORE = 2.6
 
 
+def known_decisions():
+    path = WORK / "iclr27_decisions_check.json"
+    return {d["forum"]: d["decision"] for d in json.loads(path.read_text(encoding="utf-8"))} if path.exists() else {}
+
+
+def judged(p):
+    decision = known_decisions().get(p["forum"])
+    if decision:
+        return decision.startswith("Accept")
+    if not p.get("reviews"):
+        return None
+    return sum(r[0] for r in p["reviews"]) / len(p["reviews"]) > ACCEPT_SCORE
+
+
 def likely_rejected(year):
     path = WORK / "under_review.json"
     if not path.exists():
@@ -911,8 +959,7 @@ def likely_rejected(year):
     data = json.loads(path.read_text(encoding="utf-8"))
     if data.get("year") != year:
         return None
-    means = [sum(r[0] for r in p["reviews"]) / len(p["reviews"]) for p in data["papers"] if p.get("reviews")]
-    return sum(1 for m in means if m <= ACCEPT_SCORE)
+    return sum(1 for p in data["papers"] if judged(p) is False)
 
 
 def likely_accepted(year):
@@ -922,8 +969,7 @@ def likely_accepted(year):
     data = json.loads(path.read_text(encoding="utf-8"))
     if data.get("year") != year:
         return None
-    means = [sum(r[0] for r in p["reviews"]) / len(p["reviews"]) for p in data["papers"] if p.get("reviews")]
-    return sum(1 for m in means if m > ACCEPT_SCORE)
+    return sum(1 for p in data["papers"] if judged(p))
 
 
 _UNDER_REVIEW = None
@@ -935,7 +981,7 @@ def mark_decisions():
         return
     known = {d["forum"]: d["decision"] for d in json.loads(path.read_text(encoding="utf-8"))}
     data = json.loads(page.read_text(encoding="utf-8"))
-    for p in data.get("papers", []):
+    for p in data.get("papers", []) + data.get("outside", []):
         d = known.get(p["forum"])
         if d:
             p["decision"] = "accepted" if d.startswith("Accept") else "rejected"
@@ -947,13 +993,21 @@ def potential_records(person):
     if _UNDER_REVIEW is None:
         path = WORK / "under_review.json"
         _UNDER_REVIEW = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"papers": []}
-    path = WORK / "iclr27_decisions_check.json"
-    known = {d["forum"]: d["decision"] for d in json.loads(path.read_text(encoding="utf-8"))} if path.exists() else {}
+    known = known_decisions()
     out = []
     for p in _UNDER_REVIEW.get("papers", []):
         decision = known.get(p["forum"])
         accepted = decision.startswith("Accept") if decision else p.get("likely") == "accept"
-        if not accepted or person["slug"] not in {o["slug"] for o in p["professors"]}:
+        if person["slug"] not in {o["slug"] for o in p["professors"]} or not (accepted or decision):
+            continue
+        if decision:
+            authors = list(p.get("authors") or [])
+            out.append({"venue": "iclr", "year": _UNDER_REVIEW["year"], "track": "main", "title": p["title"],
+                        "status": "accepted" if accepted else "rejected", "note": "", "pres": "", "url": f"https://openreview.net/forum?id={p['forum']}",
+                        "authors": authors, "people": [{"name": a, "aff": ""} for a in authors], "self": None, "topic": "",
+                        "unofficial": False, "potential": True, "decided": True,
+                        "match": f"ICLR decision: {decision} (public on OpenReview); authors from the public preprint "
+                                 f"{p['preprint']}, OpenReview has not shown them yet"})
             continue
         n = len(p.get("authors") or []) or 1
         tag = hashlib.sha1(p["forum"].encode()).hexdigest()[:6]
@@ -961,8 +1015,7 @@ def potential_records(person):
                     "status": "accepted", "note": "", "pres": "", "url": "", "authors": ["redacted"] * n,
                     "people": [{"name": "redacted", "aff": ""}] * n, "self": None, "topic": "",
                     "unofficial": True, "potential": True,
-                    "match": f"ICLR decision: {decision}, matched through a public preprint" if decision else
-                             f"potential: mean review score {p['mean']} (above {ACCEPT_SCORE}) on a submission under "
+                    "match": f"potential: mean review score {p['mean']} (above {ACCEPT_SCORE}) on a submission under "
                              f"review, matched through a public preprint"})
     return out
 
@@ -1314,7 +1367,7 @@ def main():
             "workshop_papers": [page_entry(r) for r in sorted(workshop, key=paper_order)],
         })
         all_counted += [{**r, "_who": person} for r in counted]
-        graph_recs += [(r, person["slug"]) for r in counted if not r.get("potential")]
+        graph_recs += [(r, person["slug"]) for r in counted if not r.get("potential") or r.get("decided")]
         graph_recs += [(r, person["slug"]) for r in workshop if in_vietnam(person, r["year"])]
     professors.sort(key=lambda p: (-p["score"], -p["accepted"], -p["official"],
                                    -p["venues"]["iclr"]["submitted"] if p["accepted"]
@@ -1454,7 +1507,7 @@ def main():
     for v in VENUES:
         recs = [r for r in papers if r["venue"] == v["key"]]
         venues.append({**v, **summary(recs, acc),
-                       "papers": [with_owners(r) for r in sorted(recs, key=paper_order) if not r.get("potential")]})
+                       "papers": [with_owners(r) for r in sorted(recs, key=paper_order) if not r.get("potential") or r.get("decided")]})
 
     known = {(r["professor"], r["venue"], r["year"], norm_title(r["title"])) for r in review_rows}
     new = [q for q in queue if (q["professor"], q["venue"], q["year"], norm_title(q["title"])) not in known]
@@ -1575,7 +1628,7 @@ def main():
             if y["counts"]:
                 y["rejected_estimated"] = venue_estimate(v["key"], y["year"])[0]
             if (v["key"] == "iclr" and y["year"] == LAST_YEAR and c.get("held", True) and not c.get("available", True)
-                    and c["not_accepted"]):
+                    and c["not_accepted"] and not known_decisions()):
                 pa, pr = iclr_projection(projection_entries, y["year"])
                 extra = max(pr - c["not_accepted"], 0)
                 counted_rejects = likely_rejected(y["year"])
@@ -1588,7 +1641,8 @@ def main():
                              "estimated": 0, "projected_accepted": pa, "projected_rejected": extra,
                              "total": c["not_accepted"] + extra + pa})
                 continue
-            if not (c.get("held", True) and c.get("available", True)):
+            decided_now = v["key"] == "iclr" and y["year"] == LAST_YEAR and bool(known_decisions())
+            if not (c.get("held", True) and (c.get("available", True) or decided_now)):
                 rows.append({"year": y["year"], "counts": False})
                 continue
             recorded = c["not_accepted"]
@@ -1608,7 +1662,7 @@ def main():
         if year not in DECISION_DATES.get(venue, {}):
             print(f"warning: no decision date for {VENUE_NAME[venue]} {year} in common.DECISION_DATES; "
                   "its papers sort first on the Papers page")
-    page_papers = [with_owners(r) for r in sorted((r for r in papers if not r.get("potential")), key=decision_order)]
+    page_papers = [with_owners(r) for r in sorted((r for r in papers if not r.get("potential") or r.get("decided")), key=decision_order)]
     write_json(DATA / "papers.json", page_papers)
     write_otd_scores(page_papers)
     excluded = [{"name": p["name"], "institution": p["institution_short"], "reason": p["notes"],

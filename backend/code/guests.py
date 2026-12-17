@@ -67,7 +67,7 @@ def entry(r, share):
     return {"venue": r["venue"], "venue_name": VENUE_NAME[r["venue"]], "year": r["year"], "title": nice_title(r["title"]),
             "url": r.get("url", ""), "authors": ", ".join(r["authors"]), "status": r["status"],
             "status_label": STATUS_LABEL[r["status"]], "pres": r.get("pres", ""), "match": r.get("match", ""),
-            "share": round(share, 3), "unofficial": bool(r.get("unofficial")), "potential": bool(r.get("potential"))}
+            "share": round(share, 3), "unofficial": bool(r.get("unofficial")), "potential": bool(r.get("potential")), "decided": bool(r.get("decided"))}
 
 
 def records_of(g, acc):
@@ -125,12 +125,12 @@ def records_of(g, acc):
     review = json.loads(UNDER_REVIEW.read_text(encoding="utf-8")) if UNDER_REVIEW.exists() else {}
     for p in review.get("papers", []) + review.get("outside", []):
         key = ("iclr", review["year"], norm_title(p["title"]))
-        if p.get("likely") != "accept" or key in have or not any(norm_name(a) in names for a in p.get("authors") or []):
+        if not bsd.judged(p) or key in have or not any(norm_name(a) in names for a in p.get("authors") or []):
             continue
         have.add(key)
         recs.append({"venue": "iclr", "year": review["year"], "track": "main", "title": p["title"], "status": "accepted",
                      "pres": "", "url": f"https://openreview.net/forum?id={p['forum']}", "authors": p["authors"],
-                     "unofficial": True, "potential": True,
+                     "unofficial": True, "potential": True, "decided": p["forum"] in bsd.known_decisions(),
                      "match": f"potential: mean review score {p['mean']} on a submission under review, named on its preprint"})
     counted, other = [], []
     for r in bsd.one_per_forum(recs):
