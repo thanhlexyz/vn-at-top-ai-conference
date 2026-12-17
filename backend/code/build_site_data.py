@@ -28,7 +28,7 @@ TRACK_REASON = {"datasets_benchmarks": "Datasets & Benchmarks track", "position"
                 "findings": "Findings track", "journal": "journal track", "blog": "blog-post track",
                 "tiny_papers": "Tiny Papers track"}
 MAX_CANDIDATES_ON_SITE = 250
-RANK_BASELINE = ["potential", ("aaai", 2027), ("iros", 2026)]
+RANK_BASELINE = ["potential"]
 FOREIGN_MIN_PAPERS = 4
 AREA_ALIAS = {"Miscellaneous Aspects of Machine Learning": "General Machine Learning"}
 
@@ -929,6 +929,19 @@ def likely_accepted(year):
 _UNDER_REVIEW = None
 
 
+def mark_decisions():
+    page, path = DATA / "under_review.json", WORK / "iclr27_decisions_check.json"
+    if not page.exists() or not path.exists():
+        return
+    known = {d["forum"]: d["decision"] for d in json.loads(path.read_text(encoding="utf-8"))}
+    data = json.loads(page.read_text(encoding="utf-8"))
+    for p in data.get("papers", []):
+        d = known.get(p["forum"])
+        if d:
+            p["decision"] = "accepted" if d.startswith("Accept") else "rejected"
+    write_json(page, data)
+
+
 def potential_records(person):
     global _UNDER_REVIEW
     if _UNDER_REVIEW is None:
@@ -1730,6 +1743,7 @@ def main():
         print("warning:", w)
     import guests
     guests.build(acc)
+    mark_decisions()
 
 
 if __name__ == "__main__":
