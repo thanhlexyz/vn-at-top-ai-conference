@@ -854,6 +854,9 @@ def iclr_view(professors, acc):
         row["rejected_estimated"], row["acceptance_rate"] = row["recent"]["rejected_estimated"], row["recent"]["acceptance_rate"]
         row["projection"] = {"basis": "own"}
         row["awards"] = award_counts(entries)
+        means = [m[0] for m in (review_means(r["url"]) for r in recs) if m]
+        row["avg_review"] = round(sum(means) / len(means), 2) if means else None
+        row["avg_alpha"] = charts.violet(row["avg_review"]) if means else 0
         new = p["rank_before"] is None
         row["rank_before"] = row["rank_before_recent"] = None if new else 1
         row["rank_change"] = row["rank_change_recent"] = 0
@@ -929,6 +932,31 @@ def overview(professors, acc):
     return out
 
 
+def iclr_overview(professors, rows):
+    seen, per = set(), {y: {"accepted": 0, "recorded": 0} for y in YEARS}
+    for p in professors:
+        for e in p["accepted_papers"] + p["not_accepted_papers"]:
+            k = (e["url"] or e["title"]).lower()
+            if e["venue"] != "iclr" or e["year"] not in per or k in seen:
+                continue
+            seen.add(k)
+            per[e["year"]]["accepted" if e["status"] == "accepted" else "recorded"] += 1
+    now = per[LAST_YEAR]
+    out = {"total": now}
+    for lang, suffix in (("en", ""), ("vi", "_vi")):
+        w = CHART_TEXT[lang]
+        named = [("acc", w["s_acc"]), ("not", w["s_not"])]
+        out["pie" + suffix] = charts.pies(w["pie_label_iclr"], [("", [(c, n, now[k]) for (c, n), k in zip(named, ("accepted", "recorded"))])], fit=True)
+        out["stack" + suffix] = charts.stacked_area(
+            w["stack_label_iclr"], YEARS, [(c, n, [per[y][k] for y in YEARS]) for (c, n), k in zip(named, ("accepted", "recorded"))],
+            short={w["s_not"]: w["short_not"]}, words={"total": w["total"], "incomplete": w["incomplete"]})
+        out["cdf" + suffix] = charts.cdf(w["cdf_label_iclr"], [r["score"] for r in rows if r["accepted"]],
+                                         {"x": w["cdf_x"], "tip": w["cdf_tip"]})
+        out["hist" + suffix] = charts.histogram(w["hist_label"], [r["avg_review"] for r in rows if r["avg_review"] is not None],
+                                                {"x": w["hist_x"], "tip": w["hist_tip"], "median": w["hist_median"]})
+    return out
+
+
 CHART_TEXT = {
     "en": {"aria": "Papers submitted and accepted per year by {name}; the numbers are in the table below",
            "acc": "Accepted", "not": "Rejected, recorded", "est": "Rejected elsewhere, estimated",
@@ -939,7 +967,12 @@ CHART_TEXT = {
            "short_not": "recorded", "short_est": "estimated", "total": "total", "incomplete": "list still being completed",
            "cdf_label": "Cumulative distribution of the CSRankings scores of professors with an accepted paper",
            "cdf_x": "CSRankings score", "cdf_tip": "{count} professors ({share}) score {score} or less",
-           "areas_label": "Accepted papers per year in each area (AI, ML, CV, NLP, RB), all listed professors"},
+           "areas_label": "Accepted papers per year in each area (AI, ML, CV, NLP, RB), all listed professors",
+           "pie_label_iclr": "Accepted and rejected ICLR papers of this year, all listed professors",
+           "stack_label_iclr": "Accepted and rejected ICLR papers per year, all listed professors",
+           "cdf_label_iclr": "Cumulative distribution of this year's ICLR scores of professors with an accepted paper",
+           "hist_label": "Professors by their average ICLR review score this year", "hist_x": "Average review score",
+           "hist_tip": "{count} professor(s) with an average from {lo} to {hi}", "hist_median": "Median {score}"},
     "vi": {"aria": "Số bài nộp và được nhận theo năm của {name}; số liệu ở bảng bên dưới",
            "acc": "Được nhận", "not": "Bị từ chối, đếm được", "est": "Bị từ chối ở nơi khác, ước tính",
            "tip_acc": "{n} bài được nhận", "tip_not": "{n} bài bị từ chối, đếm được", "tip_est": "khoảng {n} bài bị từ chối ở nơi khác (ước tính)",
@@ -949,7 +982,12 @@ CHART_TEXT = {
            "short_not": "đếm được", "short_est": "ước tính", "total": "tổng", "incomplete": "danh sách còn đang bổ sung",
            "cdf_label": "Phân bố tích luỹ điểm CSRankings của các giảng viên đã có bài được nhận",
            "cdf_x": "Điểm CSRankings", "cdf_tip": "{count} giảng viên ({share}) có điểm từ {score} trở xuống",
-           "areas_label": "Số bài được nhận theo từng năm ở mỗi lĩnh vực (AI, ML, CV, NLP, RB), tính chung các giảng viên"},
+           "areas_label": "Số bài được nhận theo từng năm ở mỗi lĩnh vực (AI, ML, CV, NLP, RB), tính chung các giảng viên",
+           "pie_label_iclr": "Bài ICLR năm nay được nhận và bị từ chối, tất cả giảng viên trong danh sách",
+           "stack_label_iclr": "Bài ICLR được nhận và bị từ chối theo năm, tất cả giảng viên trong danh sách",
+           "cdf_label_iclr": "Phân bố tích luỹ điểm ICLR năm nay của các giảng viên đã có bài được nhận",
+           "hist_label": "Số giảng viên theo điểm phản biện ICLR trung bình năm nay", "hist_x": "Điểm phản biện trung bình",
+           "hist_tip": "{count} giảng viên có điểm trung bình từ {lo} đến {hi}", "hist_median": "Trung vị {score}"},
 }
 
 
@@ -1622,7 +1660,9 @@ def main():
     attempted = [r for r in attempted if post_class(r["position"]) != "student"]
     write_json(DATA / "attempted.json", {"people": attempted, "students_hidden": len(students_attempted)})
     now = datetime.datetime.now(datetime.timezone.utc)
-    write_json(DATA / "professors_iclr.json", iclr_view(professors, acc))
+    iclr_rows = iclr_view(professors, acc)
+    write_json(DATA / "professors_iclr.json", iclr_rows)
+    write_json(DATA / "overview_iclr.json", iclr_overview(professors, iclr_rows))
     write_json(DATA / "professors.json", professors)
     write_json(DATA / "institutions.json", institutions)
     ratio_of = {}

@@ -220,3 +220,58 @@ def columns(label, years, values, tip):
             out.append(f'<text x="{cx:.1f}" y="{base + 17}" text-anchor="middle">{year}</text>')
     out.append("</svg>")
     return "".join(out)
+
+
+def violet(v):
+    return round(min(1.0, max(0.1, (v - 1.5) / 2)), 2)
+
+
+def histogram(label, values, words, width_bin=0.5):
+    width, left, right, top, plot_h, bottom = 640, 40, 14, 40, 176, 42
+    lo = int(min(values, default=1)) if values else 1
+    hi = -(-int(max(values, default=4) * 100) // 100) if values else 4
+    hi = max(hi, lo + 1)
+    edges = [lo + k * width_bin for k in range(int((hi - lo) / width_bin) + 1)]
+    counts = [0] * (len(edges) - 1)
+    step = int(width_bin * 100)
+    for v in values:
+        k = min((int(round(v * 100)) - lo * 100) // step, len(counts) - 1)
+        counts[k] += 1
+    peak = max(counts, default=0) or 1
+    ystep = next(s for s in (1, 2, 5, 10, 20) if peak / s <= 5)
+    top_y = ystep * -(-peak // ystep)
+    plot_w, base = width - left - right, top + plot_h
+    x_of = lambda v: left + (v - lo) / (hi - lo) * plot_w
+    y_of = lambda n: base - n / top_y * plot_h
+    out = [f'<svg class="chart" viewBox="0 0 {width} {base + bottom}" role="img" aria-label="{_esc(label)}">']
+    n = 0
+    while n <= top_y:
+        out.append(f'<line class="{"axis" if n == 0 else "grid"}" x1="{left}" y1="{y_of(n):.1f}" x2="{left + plot_w}" '
+                   f'y2="{y_of(n):.1f}"/><text x="{left - 6}" y="{y_of(n) + 4:.1f}" text-anchor="end">{n}</text>')
+        n += ystep
+    for e in edges:
+        out.append(f'<text x="{x_of(e):.1f}" y="{base + 17}" text-anchor="middle">{_fmt(e)}</text>')
+    out.append(f'<text x="{left + plot_w / 2:.1f}" y="{base + 36}" text-anchor="middle">{_esc(words["x"])}</text>')
+    labels = []
+    for k, c in enumerate(counts):
+        if not c:
+            continue
+        x0, x1 = x_of(edges[k]) + 2, x_of(edges[k + 1]) - 2
+        y = y_of(c)
+        mid = (edges[k] + edges[k + 1]) / 2
+        tip = words["tip"].format(count=c, lo=_fmt(edges[k]), hi=_fmt(edges[k + 1]))
+        out.append(f'<rect class="hist-bar" x="{x0:.1f}" y="{y:.1f}" width="{x1 - x0:.1f}" height="{base - y:.1f}" '
+                   f'style="fill: rgba(150, 100, 230, {violet(mid)})"><title>{_esc(tip)}</title></rect>')
+        labels.append(f'<text class="hist-count" x="{(x0 + x1) / 2:.1f}" y="{y - 5:.1f}" text-anchor="middle">{c}</text>')
+    if values:
+        s = sorted(values)
+        med = (s[len(s) // 2] + s[(len(s) - 1) // 2]) / 2
+        mx = x_of(med)
+        text = _esc(words["median"].format(score=_fmt(round(med, 2))))
+        half = len(text) * 3.6
+        tx = min(max(mx, left + half), width - right - half)
+        out.append(f'<line class="hist-median" x1="{mx:.1f}" y1="18" x2="{mx:.1f}" y2="{base:.1f}"><title>{text}</title></line>')
+        out.append(f'<text class="hist-median-label" x="{tx:.1f}" y="13" text-anchor="middle">{text}</text>')
+    out.extend(labels)
+    out.append("</svg>")
+    return "".join(out)

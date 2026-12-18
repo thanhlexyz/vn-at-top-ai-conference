@@ -649,3 +649,11 @@ blockquote.ch-quote .ch-more { font-size: 0.92em ; }
 .scope-switch .scope { font: inherit ; font-size: 0.95em ; color: inherit ; background: none ; border: 0 ; padding: 0.3em 0.9em ; cursor: pointer ; }
 .scope-switch .scope + .scope { border-left: 1px solid var(--line, #888) ; }
 .scope-switch .scope.on { background: var(--link) ; color: var(--bg, #fff) ; }
+th.avg { background: rgba(150, 100, 230, 0.55) ; width: 1px ; }
+.hist-bar { stroke: rgb(150, 100, 230) ; stroke-width: 1.5 ; }
+.hist-median { stroke: var(--fg) ; stroke-width: 1.5 ; stroke-dasharray: 5 4 ; }
+:root { --shade-score: #d9a400 ; --shade-good: #3f9a4a ; --shade-bad: #c94a4a ; --shade-rate: #3d7fd0 ; --shade-sub: #8a8a8a ; }
+:root { --shade-sub-lo: #f4f4f4 ; --shade-sub-hi: #777777 ; }
+:root[data-theme="dark"] { --shade-sub-lo: #626260 ; --shade-sub-hi: #000000 ; }
+.hist-count { paint-order: stroke ; stroke: var(--bg) ; stroke-width: 3px ; stroke-linejoin: round ; fill: var(--fg) ; font-size: 12px ; }
+.hist-median-label { fill: var(--fg) ; font-size: 12px ; font-weight: 600 ; }

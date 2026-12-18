@@ -182,6 +182,28 @@
 		});
 	});
 
+	function shade(table) {
+		if (!table.hasAttribute("data-shade")) return;
+		[["score", 1], ["good", 1], ["bad", 1], ["sub", 1], ["rate", 1]].forEach(function (pair) {
+			var cells = Array.prototype.filter.call(table.tBodies[0].querySelectorAll("td." + pair[0]), function (td) {
+				return !td.classList.contains("na") && !td.hasAttribute("data-last") && number(td.textContent.trim()) !== null;
+			});
+			var vals = cells.map(function (td) { return number(td.textContent.trim()); });
+			var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+			table.tBodies[0].querySelectorAll("td." + pair[0]).forEach(function (td) { td.style.backgroundColor = ""; });
+			cells.forEach(function (td, k) {
+				var t = hi > lo ? (vals[k] - lo) / (hi - lo) : 1;
+				if (pair[1] < 0) t = 1 - t;
+				if (pair[0] === "sub") {
+					var r = hi > lo ? Math.sqrt((vals[k] - lo) / (hi - lo)) : 1;
+					td.style.backgroundColor = "color-mix(in srgb, var(--shade-sub-hi) " + Math.round(100 * r) + "%, var(--shade-sub-lo))";
+					return;
+				}
+				td.style.backgroundColor = "color-mix(in srgb, var(--shade-" + pair[0] + ") " + Math.round(12 + 78 * t) + "%, transparent)";
+			});
+		});
+	}
+
 	document.querySelectorAll("button.period-toggle").forEach(function (button) {
 		var table = button.closest("table");
 		var body = table.tBodies[0];
@@ -224,6 +246,7 @@
 			table.querySelectorAll("th[aria-sort]").forEach(function (th) { th.removeAttribute("aria-sort"); });
 			if (recent && start) sortBy(table, start[1], start[0]);
 			else { renumber(table); podium(table, start ? start[1] : undefined); }
+			shade(table);
 			window.dispatchEvent(new Event("resize"));
 		});
 		button.click();

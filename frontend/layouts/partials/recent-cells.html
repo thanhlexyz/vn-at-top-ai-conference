@@ -5,8 +5,9 @@
 {{- $rej := 0 }}{{ if $rec }}{{ $rej = int $x.rejected }}{{ else }}{{ range $x.venues }}{{ $rej = add $rej (int .not_accepted) }}{{ end }}{{ end }}
 {{- $acc := printf "%d" (int $x.official) }}
 {{- if gt (int $x.own_page) 0 }}{{ $acc = printf "%s <span class=\"own\" title=\"%s\">+%d</span>" $acc (T "own_page_more" (dict "Count" $x.own_page)) (int $x.own_page) }}{{ end }}
-{{- $row := slice (dict "cls" "score" "html" (printf "%.2f" (float $x.score)))
-	(dict "cls" "total good" "html" $acc)
+{{- $row := slice (dict "cls" "score" "html" (printf "%.2f" (float $x.score))) }}
+{{- if $.avg }}{{ with $.p.avg_review }}{{ $row = $row | append (dict "cls" "avg" "html" (printf "%.2f" (float .)) "style" (printf "background: rgba(150, 100, 230, %v)" $.p.avg_alpha)) }}{{ else }}{{ $row = $row | append (dict "cls" "avg na" "html" "&ndash;") }}{{ end }}{{ end }}
+{{- $row = $row | append (dict "cls" "total good" "html" $acc)
 	(dict "cls" (printf "total bad%s" (cond (eq $rej 0) " zero" "")) "html" (string $rej) "title" (T "tip_rejected_where_public")) }}
 {{- if eq $x.rejected_estimated nil }}
 {{- $row = $row | append (dict "cls" "na sub" "html" "&ndash;") (dict "cls" "na rate" "html" "&ndash;") }}
