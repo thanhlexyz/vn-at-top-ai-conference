@@ -1,11 +1,11 @@
-{{- $rows := . }}{{ $compact := false }}{{ $podium := false }}{{ $rank := false }}{{ $brief := false }}{{ $lite := false }}
-{{- if reflect.IsMap . }}{{ $rows = .rows }}{{ $compact = .compact }}{{ $podium = .podium }}{{ $rank = or .rank .podium }}{{ $brief = .brief }}{{ $lite = .lite }}{{ end }}
+{{- $rows := . }}{{ $id := "professors-table" }}{{ $marks := true }}{{ $compact := false }}{{ $podium := false }}{{ $rank := false }}{{ $brief := false }}{{ $lite := false }}
+{{- if reflect.IsMap . }}{{ with .id }}{{ $id = . }}{{ end }}{{ if .nomarks }}{{ $marks = false }}{{ end }}{{ $rows = .rows }}{{ $compact = .compact }}{{ $podium = .podium }}{{ $rank = or .rank .podium }}{{ $brief = .brief }}{{ $lite = .lite }}{{ end }}
 {{- $period := or $brief $lite }}
 {{- $last := hugo.Data.meta.last_year }}
 {{- $topics := (hugo.Data.challenge_topics.topics | default slice) }}
 {{- $from := time.Format (T "recent_from_layout") (time.AsTime (printf "%s-01" hugo.Data.meta.recent_from)) }}
 <div class="scroll pinned top">
-<table{{ if $podium }} class="podium{{ if $brief }} collapsed rows-collapsed{{ end }}{{ if $lite }} collapsed{{ end }}"{{ else if $brief }} class="collapsed rows-collapsed"{{ else if $lite }} class="collapsed"{{ end }}{{ if $brief }} id="professors-table" data-collapsible data-rows-collapsible{{ end }}{{ if $lite }} id="inst-professors" data-collapsible{{ end }}>
+<table{{ if $podium }} class="podium{{ if $brief }} collapsed rows-collapsed{{ end }}{{ if $lite }} collapsed{{ end }}"{{ else if $brief }} class="collapsed rows-collapsed"{{ else if $lite }} class="collapsed"{{ end }}{{ if $brief }} id="{{ $id }}" data-collapsible data-rows-collapsible{{ end }}{{ if $lite }} id="inst-professors" data-collapsible{{ end }}>
 	<thead>
 	<tr>
 		{{- if $rank }}<th rowspan="2" class="pin0 rank" data-nosort>#</th>{{ end }}
@@ -71,8 +71,8 @@
 	<tr{{ if and $brief (eq (int .accepted) 0) }} class="more-row"{{ end }}{{ if $brief }} data-alt-more="{{ eq (int $r.accepted) 0 }}"{{ end }}>
 		{{- if $rank }}<td class="pin0 rank">{{ if $podium }}<span class="cup"></span>{{ end }}<span class="n">{{ add $n 1 }}</span></td>{{ end }}
 		<td class="l pin1"><a href="{{ printf "professors/%s/" .slug | relLangURL }}">{{ partial "pname.html" . }}</a>
-			{{- if and $brief (gt .score 0.0) }}{{ partial "rank-mark.html" (dict "before" .rank_before "change" .rank_change "cls" "rk-all") }}{{ end }}
-			{{- if and $brief (gt (float .recent.score) 0.0) }}{{ partial "rank-mark.html" (dict "before" .rank_before_recent "change" .rank_change_recent "cls" "rk-recent") }}{{ end }}</td>
+			{{- if and $brief $marks (gt .score 0.0) }}{{ partial "rank-mark.html" (dict "before" .rank_before "change" .rank_change "cls" "rk-all") }}{{ end }}
+			{{- if and $brief $marks (gt (float .recent.score) 0.0) }}{{ partial "rank-mark.html" (dict "before" .rank_before_recent "change" .rank_change_recent "cls" "rk-recent") }}{{ end }}</td>
 		<td class="l pin2"><a href="{{ printf "universities/%s/" .institution_slug | relLangURL }}">{{ .institution_short }}</a></td>
 		{{- if not $compact }}
 		{{- if .iclr_complete }}

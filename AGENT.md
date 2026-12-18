@@ -312,6 +312,8 @@ through preprints, `potential_records`) and venue-years: today `["potential"]`, 
 records with authors replace them, replace the entry with the next venue-year with results. Shown only for professors with accepted papers.
 It is explained in About and in two callouts: the professor score on the front page, the institution score on the Institutions page; keep them in step.
 
+The front page opens on an ICLR'{yy}-only view (`iclr_view`, `frontend/data/professors_iclr.json`: the same professor table and award table, counting only ICLR {LAST_YEAR} records; rates exact; only the new-to-the-list mark, no arrows), with a switch to All conferences (the maintainer's request, 2026-12-18).
+
 ## Tables, sorting and cups (`frontend/static/site.js`, `partials/professor-table.html`)
 
 - "x +y" (official, unofficial) sorts as x + y; among equal totals, more official papers first. The default order of

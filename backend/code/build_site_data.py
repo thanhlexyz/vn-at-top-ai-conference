@@ -834,6 +834,35 @@ def projection(p):
     return out
 
 
+def iclr_view(professors, acc):
+    rows = []
+    for p in professors:
+        recs = p.pop("_iclr")
+        if not recs:
+            continue
+        won = [r for r in recs if r["status"] == "accepted"]
+        entries = [page_entry(r) for r in won]
+        row = {k: v for k, v in p.items() if k not in ("accepted_papers", "not_accepted_papers", "excluded_papers",
+                                                        "workshop_papers", "collab", "authorship", "projection")}
+        row.update(summary(recs, acc, p["vn_since"] or None))
+        row["score"] = round(sum(1 / max(len(r["authors"]), 1) for r in won), 2)
+        row["score_areas"] = {g["name"]: round(sum(1 / max(len(r["authors"]), 1) for r in won if r["venue"] in g["venues"]), 4)
+                              for g in VENUE_GROUPS}
+        row["recent"] = recent_totals({**p, "projection": None}, recs)
+        row["recent"]["rejected_estimated"] = row["recent"]["rejected"]
+        row["recent"]["acceptance_rate"] = round(100 * len(won) / len(recs))
+        row["rejected_estimated"], row["acceptance_rate"] = row["recent"]["rejected_estimated"], row["recent"]["acceptance_rate"]
+        row["projection"] = {"basis": "own"}
+        row["awards"] = award_counts(entries)
+        new = p["rank_before"] is None
+        row["rank_before"] = row["rank_before_recent"] = None if new else 1
+        row["rank_change"] = row["rank_change_recent"] = 0
+        rows.append(row)
+    rows.sort(key=lambda p: (-p["score"], -p["accepted"], -p["official"], -p["venues"]["iclr"]["submitted"], p["name"]))
+    award_order(rows)
+    return rows
+
+
 def recent_totals(p, recs):
     complete = p["iclr_complete"]
     i = p["venues"]["iclr"]
@@ -1379,6 +1408,7 @@ def main():
                             for g in VENUE_GROUPS},
             "iclr_complete": complete, "flags": flags, **s, "collab": collaboration(person, counted, workshop), "authorship": authorship(counted, person),
             "_base": rank_keys_without(counted, RANK_BASELINE),
+            "_iclr": [r for r in counted if r["venue"] == "iclr" and r["year"] == LAST_YEAR],
             "accepted_papers": [page_entry(r) for r in sorted(counted, key=paper_order) if r["status"] == "accepted"],
             "not_accepted_papers": [page_entry(r) for r in sorted(counted, key=paper_order)
                                     if r["status"] != "accepted"],
@@ -1592,6 +1622,7 @@ def main():
     attempted = [r for r in attempted if post_class(r["position"]) != "student"]
     write_json(DATA / "attempted.json", {"people": attempted, "students_hidden": len(students_attempted)})
     now = datetime.datetime.now(datetime.timezone.utc)
+    write_json(DATA / "professors_iclr.json", iclr_view(professors, acc))
     write_json(DATA / "professors.json", professors)
     write_json(DATA / "institutions.json", institutions)
     ratio_of = {}

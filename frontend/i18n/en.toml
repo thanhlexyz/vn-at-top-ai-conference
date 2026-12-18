@@ -679,3 +679,11 @@ other = "Spotlight papers: about 4–16% of a conference's papers"
 other = "Highlight papers (CVPR, ICCV): about 10–12% of a conference's papers"
 [award_guest]
 other = "guest"
+[scope_label]
+other = "Which conferences the ranking counts"
+[scope_all]
+other = "All conferences"
+[scope_iclr]
+other = "ICLR'{{ .Year }} only"
+[scope_note]
+other = "ICLR {{ .Year }} only: the same table and score, counting only ICLR {{ .Year }} papers."

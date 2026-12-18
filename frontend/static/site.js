@@ -229,6 +229,23 @@
 		button.click();
 	});
 
+	document.querySelectorAll(".scope-switch").forEach(function (group) {
+		var buttons = group.querySelectorAll("button.scope");
+		buttons.forEach(function (button) {
+			button.addEventListener("click", function () {
+				buttons.forEach(function (b) {
+					var on = b === button;
+					b.classList.toggle("on", on);
+					b.setAttribute("aria-pressed", on ? "true" : "false");
+				});
+				document.querySelectorAll(".scope-view").forEach(function (view) {
+					view.hidden = view.dataset.scope !== button.dataset.scope;
+				});
+				window.dispatchEvent(new Event("resize"));
+			});
+		});
+	});
+
 	document.querySelectorAll("button.graph-period").forEach(function (button) {
 		button.parentNode.hidden = false;
 		button.addEventListener("click", function () {
