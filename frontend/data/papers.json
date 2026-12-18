@@ -18,6 +18,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "3(3), 3(2), 4(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -30,7 +31,6 @@
     "name_vi": ""
    }
   ],
-  "reviews": "3(3), 3(2), 4(4)",
   "sub_id": 32786,
   "chance": 93.0,
   "chance_text": "93",
@@ -83,6 +83,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "3(3), 3(4), 3(2)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -95,7 +96,6 @@
     "name_vi": "Nguyễn Tuấn Bình"
    }
   ],
-  "reviews": "3(3), 3(4), 3(2)",
   "sub_id": 57861,
   "chance": 89.0,
   "chance_text": "89",
@@ -160,7 +160,7 @@
   "status_label": "accepted",
   "pres": "",
   "authors": "Hoang Pham Cong, Long D. Nguyen, Ho Viet Duc Luong, Nguyen Tran Minh Nhat, Binh P. Nguyen, Huynh Thi Thanh Binh",
-  "match": "ICLR decision: Accept (public on OpenReview); authors from the public preprint https://arxiv.org/abs/2611.23886, OpenReview has not shown them yet",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from the authors' OpenReview console (screenshot, 2026-12-18), OpenReview has not shown them yet",
   "note": "",
   "reason": "",
   "later": "",
@@ -168,15 +168,20 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "3(2), 3(3), 3(3)",
   "professors": [
    {
     "slug": "huynh-thi-thanh-binh",
     "name": "Huynh Thi Thanh Binh",
     "name_vi": "Huỳnh Thị Thanh Bình"
+   },
+   {
+    "slug": "ho-viet-duc-luong",
+    "name": "Ho Viet Duc Luong",
+    "name_vi": "Hồ Viết Đức Lương"
    }
   ],
-  "reviews": "3(2), 3(3), 3(3)",
-  "sub_id": 22527,
+  "sub_id": "22527",
   "chance": 89.0,
   "chance_text": "89",
   "ai": 100,
@@ -192,7 +197,7 @@
    },
    {
     "name": "Ho Viet Duc Luong",
-    "slug": ""
+    "slug": "ho-viet-duc-luong"
    },
    {
     "name": "Nguyen Tran Minh Nhat",
@@ -228,6 +233,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "3(3), 2(3), 4(3)",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -255,7 +261,6 @@
     "name_vi": ""
    }
   ],
-  "reviews": "3(3), 2(3), 4(3)",
   "sub_id": 47212,
   "chance": 82.0,
   "chance_text": "82",
@@ -348,6 +353,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "2(4), 3(3), 3(3), 3(2)",
   "professors": [
    {
     "slug": "hoang-thanh-tung",
@@ -355,7 +361,6 @@
     "name_vi": "Hoàng Thanh Tùng"
    }
   ],
-  "reviews": "2(4), 3(3), 3(3), 3(2)",
   "sub_id": 17347,
   "chance": 75.0,
   "chance_text": "75",
@@ -400,6 +405,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "3(3), 3(3), 2(2)",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -422,7 +428,6 @@
     "name_vi": ""
    }
   ],
-  "reviews": "3(3), 3(3), 2(2)",
   "sub_id": 46618,
   "chance": 59.0,
   "chance_text": "59",
@@ -535,6 +540,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "3(3), 3(3), 2(3)",
   "professors": [
    {
     "slug": "ngoc-thanh-dinh",
@@ -542,7 +548,6 @@
     "name_vi": "Đinh Ngọc Thạnh"
    }
   ],
-  "reviews": "3(3), 3(3), 2(3)",
   "sub_id": 40994,
   "chance": 57.0,
   "chance_text": "57",
@@ -595,6 +600,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "3(2), 3(2), 2(2)",
   "professors": [
    {
     "slug": "thanh-duc-ngo",
@@ -602,7 +608,6 @@
     "name_vi": "Ngô Đức Thành"
    }
   ],
-  "reviews": "3(2), 3(2), 2(2)",
   "sub_id": 9715,
   "chance": 55.0,
   "chance_text": "55",
@@ -659,6 +664,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "3(2), 3(3), 2(4)",
   "professors": [
    {
     "slug": "huyen-nguyen",
@@ -666,7 +672,6 @@
     "name_vi": "Nguyễn Thị Ngọc Huyền"
    }
   ],
-  "reviews": "3(2), 3(3), 2(4)",
   "sub_id": 35177,
   "chance": 53.0,
   "chance_text": "53",
@@ -719,6 +724,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "2(4), 3(3), 3(2)",
   "professors": [
    {
     "slug": "minh-triet-tran",
@@ -731,7 +737,6 @@
     "name_vi": "Lê Trung Nghĩa"
    }
   ],
-  "reviews": "2(4), 3(3), 3(2)",
   "sub_id": 11404,
   "chance": 53.0,
   "chance_text": "53",
@@ -776,6 +781,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "3(3), 2(4), 3(3), 2(2)",
   "professors": [
    {
     "slug": "minh-triet-tran",
@@ -788,7 +794,6 @@
     "name_vi": "Lê Trung Nghĩa"
    }
   ],
-  "reviews": "3(3), 2(4), 3(3), 2(2)",
   "sub_id": 11408,
   "chance": 35.0,
   "chance_text": "35",
@@ -841,6 +846,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "2(3), 2(2), 3(3)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -858,7 +864,6 @@
     "name_vi": "Lê Phước Danh"
    }
   ],
-  "reviews": "2(3), 2(2), 3(3)",
   "sub_id": 33563,
   "chance": 18.0,
   "chance_text": "18",
@@ -907,6 +912,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "2(3), 3(2), 2(3)",
   "professors": [
    {
     "slug": "an-thai-le",
@@ -914,7 +920,6 @@
     "name_vi": "Lê Thái An"
    }
   ],
-  "reviews": "2(3), 3(2), 2(3)",
   "sub_id": 9560,
   "chance": 16.0,
   "chance_text": "16",
@@ -979,6 +984,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "2(3), 2(2), 2(2), 3(4)",
   "professors": [
    {
     "slug": "vu-nguyen",
@@ -986,7 +992,6 @@
     "name_vi": "Nguyễn Văn Vũ"
    }
   ],
-  "reviews": "2(3), 2(2), 2(2), 3(4)",
   "sub_id": 37362,
   "chance": 10.0,
   "chance_text": "10",
@@ -1047,6 +1052,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "2(3), 1(3), 2(3), 3(3)",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -1054,7 +1060,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "2(3), 1(3), 2(3), 3(3)",
   "sub_id": 38566,
   "chance": 5.0,
   "chance_text": "5",
@@ -1103,6 +1108,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "3(3), 1(3), 2(4)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -1130,7 +1136,6 @@
     "name_vi": ""
    }
   ],
-  "reviews": "3(3), 1(3), 2(4)",
   "sub_id": 59093,
   "chance": 4.0,
   "chance_text": "4",
@@ -1231,6 +1236,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "3(2), 1(3), 2(3)",
   "professors": [
    {
     "slug": "an-thai-le",
@@ -1238,7 +1244,6 @@
     "name_vi": "Lê Thái An"
    }
   ],
-  "reviews": "3(2), 1(3), 2(3)",
   "sub_id": 25696,
   "chance": 4.0,
   "chance_text": "4",
@@ -1266,6 +1271,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "1(4), 2(2), 1(3)",
   "professors": [
    {
     "slug": "an-thai-le",
@@ -1273,7 +1279,6 @@
     "name_vi": "Lê Thái An"
    }
   ],
-  "reviews": "1(4), 2(2), 1(3)",
   "sub_id": 13438,
   "chance": 0.5,
   "chance_text": "<1",
@@ -1299,14 +1304,14 @@
   "year": 2027,
   "venue": "iclr",
   "venue_name": "ICLR",
-  "title": "Minimax Optimality for Factored Optimal-Transport Distributionally-Robust Policy Learning in Contextual Bandits",
-  "ai_key": "iclr-2027-minimaxoptimalityforfactoredoptimaltrans",
-  "url": "https://openreview.net/forum?id=1TP2oMunsA",
+  "title": "ORBIT: Offset-based Activation Steering for Cross-lingual Multimodal Fact Verification",
+  "ai_key": "iclr-2027-orbitoffsetbasedactivationsteeringforcro",
+  "url": "https://openreview.net/forum?id=uAwsyUczIL",
   "status": "accepted",
   "status_label": "accepted",
   "pres": "",
-  "authors": "Khang Luong, Trung Nguyen, Hoang Ta, Tuan Dam, The Hung Tran",
-  "match": "ICLR decision: Accept (public on OpenReview); authors from the public preprint https://arxiv.org/abs/2611.38654, OpenReview has not shown them yet",
+  "authors": "Huy Trieu, Duy-Minh Nguyen-Tran, Thanh-Dat Nguyen, Huy Tien Nguyen, Tung Le",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from the public preprint https://arxiv.org/abs/2611.27421, OpenReview has not shown them yet",
   "note": "",
   "reason": "",
   "later": "",
@@ -1314,6 +1319,274 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "3(3), 3(3), 3(4)",
+  "professors": [
+   {
+    "slug": "huy-tien-nguyen",
+    "name": "Huy-Tien Nguyen",
+    "name_vi": ""
+   }
+  ],
+  "sub_id": 23051,
+  "chance": null,
+  "chance_text": null,
+  "ai": 98,
+  "forum": "uAwsyUczIL",
+  "author_links": [
+   {
+    "name": "Huy Trieu",
+    "slug": ""
+   },
+   {
+    "name": "Duy-Minh Nguyen-Tran",
+    "slug": ""
+   },
+   {
+    "name": "Thanh-Dat Nguyen",
+    "slug": ""
+   },
+   {
+    "name": "Huy Tien Nguyen",
+    "slug": "huy-tien-nguyen"
+   },
+   {
+    "name": "Tung Le",
+    "slug": ""
+   }
+  ],
+  "id": "iclr2027-orbit-offset-based-activation-steering-for-cross-lingual-mul"
+ },
+ {
+  "year": 2027,
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "title": "The Decision Value of Perception Compute",
+  "ai_key": "iclr-2027-thedecisionvalueofperceptioncompute",
+  "url": "https://openreview.net/forum?id=l9QJO8BIoE",
+  "status": "accepted",
+  "status_label": "accepted",
+  "pres": "",
+  "authors": "Hoang Pham Cong, Ho Viet Duc Luong",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from the authors' OpenReview console (screenshot, 2026-12-18), OpenReview has not shown them yet",
+  "note": "",
+  "reason": "",
+  "later": "",
+  "unofficial": false,
+  "workshop": "",
+  "potential": true,
+  "decided": true,
+  "reviews": "4(2), 3(3), 2(4)",
+  "professors": [
+   {
+    "slug": "ho-viet-duc-luong",
+    "name": "Ho Viet Duc Luong",
+    "name_vi": "Hồ Viết Đức Lương"
+   }
+  ],
+  "sub_id": "16850",
+  "chance": null,
+  "chance_text": null,
+  "ai": null,
+  "forum": "l9QJO8BIoE",
+  "author_links": [
+   {
+    "name": "Hoang Pham Cong",
+    "slug": ""
+   },
+   {
+    "name": "Ho Viet Duc Luong",
+    "slug": "ho-viet-duc-luong"
+   }
+  ],
+  "id": "iclr2027-the-decision-value-of-perception-compute"
+ },
+ {
+  "year": 2027,
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "title": "SCORE: Smoothed Certified Release and the Center-to-Neighborhood Gap in Prompt Repair",
+  "ai_key": "iclr-2027-scoresmoothedcertifiedreleaseandthecente",
+  "url": "https://openreview.net/forum?id=cbxfdbHypL",
+  "status": "accepted",
+  "status_label": "accepted",
+  "pres": "",
+  "authors": "Phuong Huu Vu Tran, Thuan Mai Duc, Phat T. Tran-Truong, Nguyen Le Anh Duy, Son Ha Xuan, Xuan-Bach Le",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from the authors' OpenReview console (screenshot, 2026-12-18), OpenReview has not shown them yet",
+  "note": "",
+  "reason": "",
+  "later": "",
+  "unofficial": false,
+  "workshop": "",
+  "potential": true,
+  "decided": true,
+  "reviews": "3(3), 3(2), 3(3)",
+  "professors": [
+   {
+    "slug": "son-ha-xuan",
+    "name": "Son Ha Xuan",
+    "name_vi": "Hà Xuân Sơn"
+   },
+   {
+    "slug": "xuan-bach-le",
+    "name": "Xuan-Bach Le",
+    "name_vi": "Lê Xuân Bách"
+   },
+   {
+    "slug": "phat-t-tran-truong",
+    "name": "Phat T. Tran-Truong",
+    "name_vi": "Trần Trương Tuấn Phát"
+   }
+  ],
+  "sub_id": "33643",
+  "chance": null,
+  "chance_text": null,
+  "ai": null,
+  "forum": "cbxfdbHypL",
+  "author_links": [
+   {
+    "name": "Phuong Huu Vu Tran",
+    "slug": ""
+   },
+   {
+    "name": "Thuan Mai Duc",
+    "slug": ""
+   },
+   {
+    "name": "Phat T. Tran-Truong",
+    "slug": "phat-t-tran-truong"
+   },
+   {
+    "name": "Nguyen Le Anh Duy",
+    "slug": ""
+   },
+   {
+    "name": "Son Ha Xuan",
+    "slug": "son-ha-xuan"
+   },
+   {
+    "name": "Xuan-Bach Le",
+    "slug": "xuan-bach-le"
+   }
+  ],
+  "id": "iclr2027-score-smoothed-certified-release-and-the-center-to-neighborh"
+ },
+ {
+  "year": 2027,
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "title": "Finite Structural Queries for Asymptotically Optimal Matroid Semi-Bandits",
+  "ai_key": "iclr-2027-finitestructuralqueriesforasymptotically",
+  "url": "https://openreview.net/forum?id=oIVaf80Bsn",
+  "status": "accepted",
+  "status_label": "accepted",
+  "pres": "",
+  "authors": "Nam Nguyen, Tuan Quang Dam",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from the authors' OpenReview console (screenshot, 2026-12-18), OpenReview has not shown them yet",
+  "note": "",
+  "reason": "",
+  "later": "",
+  "unofficial": false,
+  "workshop": "",
+  "potential": true,
+  "decided": true,
+  "reviews": "3(2), 3(3), 3(2)",
+  "professors": [
+   {
+    "slug": "tuan-dam",
+    "name": "Tuan Dam",
+    "name_vi": "Đàm Quang Tuấn"
+   }
+  ],
+  "sub_id": "21357",
+  "chance": null,
+  "chance_text": null,
+  "ai": null,
+  "forum": "oIVaf80Bsn",
+  "author_links": [
+   {
+    "name": "Nam Nguyen",
+    "slug": ""
+   },
+   {
+    "name": "Tuan Quang Dam",
+    "slug": "tuan-dam"
+   }
+  ],
+  "id": "iclr2027-finite-structural-queries-for-asymptotically-optimal-matroid"
+ },
+ {
+  "year": 2027,
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "title": "FOCON: Formula-Conditioned Receiver-Aware Clause Communication Network for Parallel SAT Solving",
+  "ai_key": "iclr-2027-foconformulaconditionedreceiverawareclau",
+  "url": "https://openreview.net/forum?id=9qflPhbzP9",
+  "status": "accepted",
+  "status_label": "accepted",
+  "pres": "",
+  "authors": "Bui Trong Duc, Son N. Tran, Huynh Thi Thanh Binh",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from the authors' OpenReview console (screenshot, 2026-12-18), OpenReview has not shown them yet",
+  "note": "",
+  "reason": "",
+  "later": "",
+  "unofficial": false,
+  "workshop": "",
+  "potential": true,
+  "decided": true,
+  "reviews": "3(2), 2(4), 3(3)",
+  "professors": [
+   {
+    "slug": "huynh-thi-thanh-binh",
+    "name": "Huynh Thi Thanh Binh",
+    "name_vi": "Huỳnh Thị Thanh Bình"
+   },
+   {
+    "slug": "bui-trong-duc",
+    "name": "Bui Trong Duc",
+    "name_vi": "Bùi Trọng Đức"
+   }
+  ],
+  "sub_id": "36492",
+  "chance": null,
+  "chance_text": null,
+  "ai": null,
+  "forum": "9qflPhbzP9",
+  "author_links": [
+   {
+    "name": "Bui Trong Duc",
+    "slug": "bui-trong-duc"
+   },
+   {
+    "name": "Son N. Tran",
+    "slug": ""
+   },
+   {
+    "name": "Huynh Thi Thanh Binh",
+    "slug": "huynh-thi-thanh-binh"
+   }
+  ],
+  "id": "iclr2027-focon-formula-conditioned-receiver-aware-clause-communicatio"
+ },
+ {
+  "year": 2027,
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "title": "Minimax Optimality for Factored Optimal-Transport Distributionally-Robust Policy Learning in Contextual Bandits",
+  "ai_key": "iclr-2027-minimaxoptimalityforfactoredoptimaltrans",
+  "url": "https://openreview.net/forum?id=1TP2oMunsA",
+  "status": "accepted",
+  "status_label": "accepted",
+  "pres": "",
+  "authors": "Khang Luong, Trung Nguyen, Hoang Ta, Tuan Quang Dam, Hung Tran-The",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from the authors' OpenReview console (screenshot, 2026-12-18), OpenReview has not shown them yet",
+  "note": "",
+  "reason": "",
+  "later": "",
+  "unofficial": false,
+  "workshop": "",
+  "potential": true,
+  "decided": true,
+  "reviews": "3(4), 3(3), 2(1)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -1326,8 +1599,7 @@
     "name_vi": "Tạ Duy Hoàng"
    }
   ],
-  "reviews": "3(4), 3(3), 2(1)",
-  "sub_id": 23174,
+  "sub_id": "23174",
   "chance": null,
   "chance_text": null,
   "ai": 94,
@@ -1346,15 +1618,241 @@
     "slug": "hoang-ta"
    },
    {
-    "name": "Tuan Dam",
+    "name": "Tuan Quang Dam",
     "slug": "tuan-dam"
    },
    {
-    "name": "The Hung Tran",
+    "name": "Hung Tran-The",
     "slug": ""
    }
   ],
   "id": "iclr2027-minimax-optimality-for-factored-optimal-transport-distributi"
+ },
+ {
+  "year": 2027,
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "title": "Conservation Laws in Parameterized Quantum Circuits: Complete Characterizations and Rank Separation",
+  "ai_key": "iclr-2027-conservationlawsinparameterizedquantumci",
+  "url": "https://openreview.net/forum?id=oki4NIsjDJ",
+  "status": "accepted",
+  "status_label": "accepted",
+  "pres": "",
+  "authors": "Viet Nguyen, Tung Dao, Hoang Ta, Nhat Ho, Tuan Quang Dam",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from the authors' OpenReview console (screenshot, 2026-12-18), OpenReview has not shown them yet",
+  "note": "",
+  "reason": "",
+  "later": "",
+  "unofficial": false,
+  "workshop": "",
+  "potential": true,
+  "decided": true,
+  "reviews": "3(2), 3(2), 2(3)",
+  "professors": [
+   {
+    "slug": "tuan-dam",
+    "name": "Tuan Dam",
+    "name_vi": "Đàm Quang Tuấn"
+   },
+   {
+    "slug": "hoang-ta",
+    "name": "Hoang Ta",
+    "name_vi": "Tạ Duy Hoàng"
+   }
+  ],
+  "sub_id": "39156",
+  "chance": null,
+  "chance_text": null,
+  "ai": null,
+  "forum": "oki4NIsjDJ",
+  "author_links": [
+   {
+    "name": "Viet Nguyen",
+    "slug": ""
+   },
+   {
+    "name": "Tung Dao",
+    "slug": ""
+   },
+   {
+    "name": "Hoang Ta",
+    "slug": "hoang-ta"
+   },
+   {
+    "name": "Nhat Ho",
+    "slug": ""
+   },
+   {
+    "name": "Tuan Quang Dam",
+    "slug": "tuan-dam"
+   }
+  ],
+  "id": "iclr2027-conservation-laws-in-parameterized-quantum-circuits-complete"
+ },
+ {
+  "year": 2027,
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "title": "Faithful Rules Are Not Enough: Boolean Surrogates for Deep RL and an Audit of Their Concepts",
+  "ai_key": "iclr-2027-faithfulrulesarenotenoughbooleansurrogat",
+  "url": "https://openreview.net/forum?id=3NMGV5gAEg",
+  "status": "accepted",
+  "status_label": "accepted",
+  "pres": "",
+  "authors": "Do Tran Trung Hieu, Quy Nguyen Duc, Son N. Tran, Tuan Quang Dam, Duc Anh Nguyen",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from the authors' OpenReview console (screenshot, 2026-12-18), OpenReview has not shown them yet",
+  "note": "",
+  "reason": "",
+  "later": "",
+  "unofficial": false,
+  "workshop": "",
+  "potential": true,
+  "decided": true,
+  "reviews": "2(3), 3(2), 3(2)",
+  "professors": [
+   {
+    "slug": "tuan-dam",
+    "name": "Tuan Dam",
+    "name_vi": "Đàm Quang Tuấn"
+   }
+  ],
+  "sub_id": "21671",
+  "chance": null,
+  "chance_text": null,
+  "ai": null,
+  "forum": "3NMGV5gAEg",
+  "author_links": [
+   {
+    "name": "Do Tran Trung Hieu",
+    "slug": ""
+   },
+   {
+    "name": "Quy Nguyen Duc",
+    "slug": ""
+   },
+   {
+    "name": "Son N. Tran",
+    "slug": ""
+   },
+   {
+    "name": "Tuan Quang Dam",
+    "slug": "tuan-dam"
+   },
+   {
+    "name": "Duc Anh Nguyen",
+    "slug": ""
+   }
+  ],
+  "id": "iclr2027-faithful-rules-are-not-enough-boolean-surrogates-for-deep-rl"
+ },
+ {
+  "year": 2027,
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "title": "Pathwise Relational Conformer Tensors for Molecular Ensemble Learning",
+  "ai_key": "iclr-2027-pathwiserelationalconformertensorsformol",
+  "url": "https://openreview.net/forum?id=cB0hYIqF9I",
+  "status": "accepted",
+  "status_label": "accepted",
+  "pres": "",
+  "authors": "Huu-Khanh Dang, Ho Viet Duc Luong, Long D. Nguyen, Dũng Trần Lê, Binh P. Nguyen",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from the authors' OpenReview console (screenshot, 2026-12-18), OpenReview has not shown them yet",
+  "note": "",
+  "reason": "",
+  "later": "",
+  "unofficial": false,
+  "workshop": "",
+  "potential": true,
+  "decided": true,
+  "reviews": "3(2), 3(2), 2(2)",
+  "professors": [
+   {
+    "slug": "ho-viet-duc-luong",
+    "name": "Ho Viet Duc Luong",
+    "name_vi": "Hồ Viết Đức Lương"
+   }
+  ],
+  "sub_id": "45155",
+  "chance": null,
+  "chance_text": null,
+  "ai": null,
+  "forum": "cB0hYIqF9I",
+  "author_links": [
+   {
+    "name": "Huu-Khanh Dang",
+    "slug": ""
+   },
+   {
+    "name": "Ho Viet Duc Luong",
+    "slug": "ho-viet-duc-luong"
+   },
+   {
+    "name": "Long D. Nguyen",
+    "slug": ""
+   },
+   {
+    "name": "Dũng Trần Lê",
+    "slug": ""
+   },
+   {
+    "name": "Binh P. Nguyen",
+    "slug": ""
+   }
+  ],
+  "id": "iclr2027-pathwise-relational-conformer-tensors-for-molecular-ensemble"
+ },
+ {
+  "year": 2027,
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "title": "When can test-time search be skipped? Successor-Channel Criticality for Action-Chunked Policies",
+  "ai_key": "iclr-2027-whencantesttimesearchbeskippedsuccessorc",
+  "url": "https://openreview.net/forum?id=Ju0qQRbtl1",
+  "status": "accepted",
+  "status_label": "accepted",
+  "pres": "",
+  "authors": "Tien-Dung Pham, Tuan Quang Dam, Duy Minh Ho Nguyen",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from the authors' OpenReview console (screenshot, 2026-12-18), OpenReview has not shown them yet",
+  "note": "",
+  "reason": "",
+  "later": "",
+  "unofficial": false,
+  "workshop": "",
+  "potential": true,
+  "decided": true,
+  "reviews": "4(2), 2(2), 2(2)",
+  "professors": [
+   {
+    "slug": "tuan-dam",
+    "name": "Tuan Dam",
+    "name_vi": "Đàm Quang Tuấn"
+   },
+   {
+    "slug": "duy-m-h-nguyen",
+    "name": "Duy M. H. Nguyen",
+    "name_vi": ""
+   }
+  ],
+  "sub_id": "54032",
+  "chance": null,
+  "chance_text": null,
+  "ai": null,
+  "forum": "Ju0qQRbtl1",
+  "author_links": [
+   {
+    "name": "Tien-Dung Pham",
+    "slug": ""
+   },
+   {
+    "name": "Tuan Quang Dam",
+    "slug": "tuan-dam"
+   },
+   {
+    "name": "Duy Minh Ho Nguyen",
+    "slug": "duy-m-h-nguyen"
+   }
+  ],
+  "id": "iclr2027-when-can-test-time-search-be-skipped-successor-channel-criti"
  },
  {
   "year": 2027,
@@ -1375,6 +1873,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "1(4), 3(4), 3(4)",
   "professors": [
    {
     "slug": "duy-m-h-nguyen",
@@ -1382,7 +1881,6 @@
     "name_vi": ""
    }
   ],
-  "reviews": "1(4), 3(4), 3(4)",
   "sub_id": 26479,
   "chance": null,
   "chance_text": null,
@@ -1390,6 +1888,71 @@
   "forum": "IlUJINFf8V",
   "author_links": [],
   "id": "iclr2027-tsa-temporal-slot-activation-for-persistent-object-centric-v"
+ },
+ {
+  "year": 2027,
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "title": "Last-Iterate Guarantees for Online Reinforcement Learning in Structured Constrained MDPs",
+  "ai_key": "iclr-2027-lastiterateguaranteesforonlinereinforcem",
+  "url": "https://openreview.net/forum?id=XdxRSnN7zC",
+  "status": "accepted",
+  "status_label": "accepted",
+  "pres": "",
+  "authors": "Nam Phuong Tran, Trinh Ha Mai Huynh, Tuyen Pham Le, Van‐Truong Nguyen, Quan Nguyen, Long Tran-Thanh",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from the public preprint https://arxiv.org/abs/2609.32933, OpenReview has not shown them yet",
+  "note": "",
+  "reason": "",
+  "later": "",
+  "unofficial": false,
+  "workshop": "",
+  "potential": true,
+  "decided": true,
+  "reviews": "2(3), 2(2), 3(2)",
+  "professors": [
+   {
+    "slug": "van-truong-nguyen",
+    "name": "Van-Truong Nguyen",
+    "name_vi": ""
+   },
+   {
+    "slug": "quan-nguyen",
+    "name": "Quan Nguyen",
+    "name_vi": ""
+   }
+  ],
+  "sub_id": 18341,
+  "chance": null,
+  "chance_text": null,
+  "ai": 81,
+  "forum": "XdxRSnN7zC",
+  "author_links": [
+   {
+    "name": "Nam Phuong Tran",
+    "slug": ""
+   },
+   {
+    "name": "Trinh Ha Mai Huynh",
+    "slug": ""
+   },
+   {
+    "name": "Tuyen Pham Le",
+    "slug": ""
+   },
+   {
+    "name": "Van‐Truong Nguyen",
+    "slug": "van-truong-nguyen"
+   },
+   {
+    "name": "Quan Nguyen",
+    "slug": "quan-nguyen"
+   },
+   {
+    "name": "Long Tran-Thanh",
+    "slug": ""
+   }
+  ],
+  "id": "iclr2027-last-iterate-guarantees-for-online-reinforcement-learning-in"
  },
  {
   "year": 2027,
@@ -1410,6 +1973,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(3), 3(2), 2(2)",
   "professors": [
    {
     "slug": "thanh-duc-ngo",
@@ -1417,7 +1981,6 @@
     "name_vi": "Ngô Đức Thành"
    }
   ],
-  "reviews": "2(3), 3(2), 2(2)",
   "sub_id": 56166,
   "author_links": [
    {
@@ -1454,6 +2017,7 @@
   "workshop": "",
   "potential": true,
   "decided": true,
+  "reviews": "1(3), 3(2), 3(2)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -1466,7 +2030,6 @@
     "name_vi": ""
    }
   ],
-  "reviews": "1(3), 3(2), 3(2)",
   "sub_id": 13411,
   "chance": null,
   "chance_text": null,
@@ -1494,6 +2057,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(2), 2(2), 2(3), 1(3)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -1501,7 +2065,6 @@
     "name_vi": "Đàm Quang Tuấn"
    }
   ],
-  "reviews": "4(2), 2(2), 2(3), 1(3)",
   "sub_id": 32455,
   "author_links": [
    {
@@ -1542,6 +2105,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(2), 2(4), 2(2), 3(2)",
   "professors": [
    {
     "slug": "hieu-pham",
@@ -1549,7 +2113,6 @@
     "name_vi": "Phạm Huy Hiệu"
    }
   ],
-  "reviews": "2(2), 2(4), 2(2), 3(2)",
   "sub_id": 58180,
   "author_links": [
    {
@@ -1594,6 +2157,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(3), 2(4), 2(3), 2(4)",
   "professors": [
    {
     "slug": "huynh-thi-thanh-binh",
@@ -1606,7 +2170,6 @@
     "name_vi": "Nguyễn Đức Minh"
    }
   ],
-  "reviews": "2(3), 2(4), 2(3), 2(4)",
   "sub_id": 51363,
   "author_links": [
    {
@@ -1655,6 +2218,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(2), 2(4), 2(3)",
   "professors": [
    {
     "slug": "thi-thuy-uyen-nguyen",
@@ -1667,7 +2231,6 @@
     "name_vi": ""
    }
   ],
-  "reviews": "2(2), 2(4), 2(3)",
   "sub_id": 30019,
   "author_links": [
    {
@@ -1740,6 +2303,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(3), 2(3), 1(3)",
   "professors": [
    {
     "slug": "hieu-pham",
@@ -1747,7 +2311,6 @@
     "name_vi": "Phạm Huy Hiệu"
    }
   ],
-  "reviews": "3(3), 2(3), 1(3)",
   "sub_id": 34202,
   "author_links": [
    {
@@ -1788,6 +2351,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(3), 2(3), 2(2)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -1795,7 +2359,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "2(3), 2(3), 2(2)",
   "sub_id": 13494,
   "author_links": [
    {
@@ -1836,6 +2399,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(2), 2(2), 1(4)",
   "professors": [
    {
     "slug": "minh-nhat-vu",
@@ -1848,7 +2412,6 @@
     "name_vi": ""
    }
   ],
-  "reviews": "3(2), 2(2), 1(4)",
   "sub_id": 43385,
   "author_links": [
    {
@@ -1897,6 +2460,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(2), 1(3), 3(3)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -1904,7 +2468,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "2(2), 1(3), 3(3)",
   "sub_id": 23427,
   "author_links": [
    {
@@ -1969,6 +2532,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(2), 2(3), 2(2)",
   "professors": [
    {
     "slug": "hien-d-nguyen",
@@ -1981,7 +2545,6 @@
     "name_vi": "Nguyễn Viết Hưng"
    }
   ],
-  "reviews": "2(2), 2(3), 2(2)",
   "sub_id": 15571,
   "author_links": [
    {
@@ -2030,6 +2593,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(2), 2(2), 2(3), 1(4)",
   "professors": [
    {
     "slug": "minh-nhat-vu",
@@ -2037,7 +2601,6 @@
     "name_vi": "Vũ Nhật Minh"
    }
   ],
-  "reviews": "2(2), 2(2), 2(3), 1(4)",
   "sub_id": 48763,
   "author_links": [
    {
@@ -2082,6 +2645,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(3), 2(3), 2(2), 1(3)",
   "professors": [
    {
     "slug": "long-hoang-dang",
@@ -2089,7 +2653,6 @@
     "name_vi": "Đặng Hoàng Long"
    }
   ],
-  "reviews": "2(3), 2(3), 2(2), 1(3)",
   "sub_id": 51241,
   "author_links": [
    {
@@ -2134,6 +2697,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(3), 1(4), 2(4)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -2141,7 +2705,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "2(3), 1(4), 2(4)",
   "sub_id": 37585,
   "author_links": [
    {
@@ -2182,6 +2745,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(4), 1(4), 2(3)",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -2189,7 +2753,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "2(4), 1(4), 2(3)",
   "sub_id": 27705,
   "author_links": [
    {
@@ -2218,6 +2781,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(4), 2(2), 1(3)",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -2225,7 +2789,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "2(4), 2(2), 1(3)",
   "sub_id": 60226,
   "author_links": [
    {
@@ -2266,6 +2829,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(3), 1(3), 2(3)",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -2278,7 +2842,6 @@
     "name_vi": "Đinh Ngọc Thạnh"
    }
   ],
-  "reviews": "2(3), 1(3), 2(3)",
   "sub_id": 23312,
   "author_links": [
    {
@@ -2327,6 +2890,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "1(2), 2(4), 2(2)",
   "professors": [
    {
     "slug": "son-ha-xuan",
@@ -2344,7 +2908,6 @@
     "name_vi": "Trần Trương Tuấn Phát"
    }
   ],
-  "reviews": "1(2), 2(4), 2(2)",
   "sub_id": 61692,
   "author_links": [
    {
@@ -2389,6 +2952,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(2), 1(3), 2(3)",
   "professors": [
    {
     "slug": "khiem-nguyen",
@@ -2396,7 +2960,6 @@
     "name_vi": "Nguyễn Tiến Tuấn Khiêm"
    }
   ],
-  "reviews": "2(2), 1(3), 2(3)",
   "sub_id": 25663,
   "author_links": [
    {
@@ -2429,6 +2992,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "1(3), 1(4), 2(3)",
   "professors": [
    {
     "slug": "son-ha-xuan",
@@ -2451,7 +3015,6 @@
     "name_vi": "Phạm Chí Thanh"
    }
   ],
-  "reviews": "1(3), 1(4), 2(3)",
   "sub_id": 45835,
   "author_links": [
    {
@@ -2496,6 +3059,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(2), 1(4), 1(4)",
   "professors": [
    {
     "slug": "son-ha-xuan",
@@ -2513,7 +3077,6 @@
     "name_vi": "Trần Trương Tuấn Phát"
    }
   ],
-  "reviews": "2(2), 1(4), 1(4)",
   "sub_id": 61109,
   "author_links": [
    {
@@ -2554,6 +3117,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(4), 1(3), 1(3)",
   "professors": [
    {
     "slug": "minh-triet-tran",
@@ -2571,7 +3135,6 @@
     "name_vi": "Nguyễn Văn Vũ"
    }
   ],
-  "reviews": "2(4), 1(3), 1(3)",
   "sub_id": 57213,
   "author_links": [
    {
@@ -2608,6 +3171,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "1(3), 1(4), 2(2)",
   "professors": [
    {
     "slug": "thanh-binh-nguyen",
@@ -2615,7 +3179,6 @@
     "name_vi": "Nguyễn Thanh Bình"
    }
   ],
-  "reviews": "1(3), 1(4), 2(2)",
   "sub_id": 31485,
   "author_links": [
    {
@@ -2656,6 +3219,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "1(3), 1(3), 2(2)",
   "professors": [
    {
     "slug": "xuan-bach-le",
@@ -2663,7 +3227,6 @@
     "name_vi": "Lê Xuân Bách"
    }
   ],
-  "reviews": "1(3), 1(3), 2(2)",
   "sub_id": 15319,
   "author_links": [
    {
@@ -2716,6 +3279,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(2), 1(3), 1(3)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -2723,7 +3287,6 @@
     "name_vi": "Đàm Quang Tuấn"
    }
   ],
-  "reviews": "2(2), 1(3), 1(3)",
   "sub_id": 54793,
   "author_links": [
    {
@@ -2760,6 +3323,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "1(2), 2(2), 1(3)",
   "professors": [
    {
     "slug": "son-ha-xuan",
@@ -2777,7 +3341,6 @@
     "name_vi": "Trần Trương Tuấn Phát"
    }
   ],
-  "reviews": "1(2), 2(2), 1(3)",
   "sub_id": 46021,
   "author_links": [
    {
@@ -2818,6 +3381,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "1(2), 1(3), 1(3), 2(2)",
   "professors": [
    {
     "slug": "thanh-duc-ngo",
@@ -2830,7 +3394,6 @@
     "name_vi": "Lê Đình Duy"
    }
   ],
-  "reviews": "1(2), 1(3), 1(3), 2(2)",
   "sub_id": 57104,
   "author_links": [
    {
@@ -2875,6 +3438,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "1(4), 1(3), 1(4)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -2882,7 +3446,6 @@
     "name_vi": "Đàm Quang Tuấn"
    }
   ],
-  "reviews": "1(4), 1(3), 1(4)",
   "sub_id": 33286,
   "author_links": [
    {
@@ -2923,6 +3486,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "1(3), 1(4), 1(2)",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -2930,7 +3494,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "1(3), 1(4), 1(2)",
   "sub_id": 27910,
   "author_links": [
    {
@@ -2975,6 +3538,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "1(3), 1(3)",
   "professors": [
    {
     "slug": "minh-triet-tran",
@@ -2992,7 +3556,6 @@
     "name_vi": "Nguyễn Văn Vũ"
    }
   ],
-  "reviews": "1(3), 1(3)",
   "sub_id": 56785,
   "author_links": [
    {
@@ -3029,6 +3592,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "1(3), 1(3), 1(3)",
   "professors": [
    {
     "slug": "phat-t-tran-truong",
@@ -3036,7 +3600,6 @@
     "name_vi": "Trần Trương Tuấn Phát"
    }
   ],
-  "reviews": "1(3), 1(3), 1(3)",
   "sub_id": 61909,
   "author_links": [
    {
@@ -3077,6 +3640,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "thanh-binh-nguyen",
@@ -3084,7 +3648,6 @@
     "name_vi": "Nguyễn Thanh Bình"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -3121,6 +3684,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "an-thai-le",
@@ -3128,7 +3692,6 @@
     "name_vi": "Lê Thái An"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -3189,6 +3752,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "son-ha-xuan",
@@ -3206,7 +3770,6 @@
     "name_vi": "Trần Trương Tuấn Phát"
    }
   ],
-  "reviews": "",
   "sub_id": 43979,
   "author_links": [
    {
@@ -3247,6 +3810,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "minh-nhat-vu",
@@ -3254,7 +3818,6 @@
     "name_vi": "Vũ Nhật Minh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -3299,6 +3862,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -3306,7 +3870,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -3343,6 +3906,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -3350,7 +3914,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -3383,6 +3946,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -3395,7 +3959,6 @@
     "name_vi": "Đinh Ngọc Thạnh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -3440,6 +4003,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "duc-trong-le",
@@ -3447,7 +4011,6 @@
     "name_vi": "Lê Đức Trọng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -3484,6 +4047,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -3496,7 +4060,6 @@
     "name_vi": "Đinh Ngọc Thạnh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -3545,6 +4108,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "thuy-anh-ta",
@@ -3552,7 +4116,6 @@
     "name_vi": ""
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -3589,6 +4152,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -3596,7 +4160,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -3641,6 +4204,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "huynh-thi-thanh-binh",
@@ -3648,7 +4212,6 @@
     "name_vi": "Huỳnh Thị Thanh Bình"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -3701,6 +4264,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -3708,7 +4272,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -3761,6 +4324,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(3), 5(3), 5(3)",
   "professors": [
    {
     "slug": "binh-t-nguyen",
@@ -3768,7 +4332,6 @@
     "name_vi": "Nguyễn Tuấn Bình"
    }
   ],
-  "reviews": "5(3), 5(3), 5(3)",
   "sub_id": 7871,
   "author_links": [
    {
@@ -3809,6 +4372,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(3), 5(2), 5(4)",
   "professors": [
    {
     "slug": "tuan-do",
@@ -3821,7 +4385,6 @@
     "name_vi": "Nguyễn Tú Uyên"
    }
   ],
-  "reviews": "5(3), 5(2), 5(4)",
   "sub_id": 11673,
   "author_links": [
    {
@@ -3886,6 +4449,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 5(4), 4(4), 5(3)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -3898,7 +4462,6 @@
     "name_vi": "Tạ Duy Hoàng"
    }
   ],
-  "reviews": "5(4), 5(4), 4(4), 5(3)",
   "sub_id": 30884,
   "author_links": [
    {
@@ -3943,6 +4506,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(5), 5(4), 4(4)",
   "professors": [
    {
     "slug": "binh-t-nguyen",
@@ -3950,7 +4514,6 @@
     "name_vi": "Nguyễn Tuấn Bình"
    }
   ],
-  "reviews": "5(5), 5(4), 4(4)",
   "sub_id": 8162,
   "author_links": [
    {
@@ -3987,6 +4550,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(3), 5(4), 5(3)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -3999,7 +4563,6 @@
     "name_vi": "Tạ Duy Hoàng"
    }
   ],
-  "reviews": "4(3), 5(4), 5(3)",
   "sub_id": 36472,
   "author_links": [
    {
@@ -4040,6 +4603,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(2), 5(3), 4(3)",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -4047,7 +4611,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "5(2), 5(3), 4(3)",
   "sub_id": 17206,
   "author_links": [
    {
@@ -4096,6 +4659,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(3), 4(3), 5(1)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -4103,7 +4667,6 @@
     "name_vi": "Đàm Quang Tuấn"
    }
   ],
-  "reviews": "5(3), 4(3), 5(1)",
   "sub_id": 34934,
   "author_links": [
    {
@@ -4136,6 +4699,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(4), 5(3), 5(4)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -4143,7 +4707,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "3(4), 5(3), 5(4)",
   "sub_id": 8788,
   "author_links": [
    {
@@ -4208,6 +4771,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(4), 5(4), 5(3)",
   "professors": [
    {
     "slug": "nhat-quang-tran",
@@ -4220,7 +4784,6 @@
     "name_vi": "Nguyễn Thị Thủy"
    }
   ],
-  "reviews": "3(4), 5(4), 5(3)",
   "sub_id": 16168,
   "author_links": [
    {
@@ -4261,6 +4824,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 4(4), 5(3)",
   "professors": [
    {
     "slug": "tuan-do",
@@ -4273,7 +4837,6 @@
     "name_vi": "Đặng Hoàng Long"
    }
   ],
-  "reviews": "4(4), 4(4), 5(3)",
   "sub_id": 9168,
   "author_links": [
    {
@@ -4338,6 +4901,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(3), 5(3), 4(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -4345,7 +4909,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "4(3), 5(3), 4(4)",
   "sub_id": 30688,
   "author_links": [
    {
@@ -4406,6 +4969,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(3), 4(3), 5(3)",
   "professors": [
    {
     "slug": "huynh-thi-thanh-binh",
@@ -4418,7 +4982,6 @@
     "name_vi": "Bùi Trọng Đức"
    }
   ],
-  "reviews": "4(3), 4(3), 5(3)",
   "sub_id": 19659,
   "author_links": [
    {
@@ -4451,6 +5014,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 4(2), 4(3)",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -4458,7 +5022,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "5(4), 4(2), 4(3)",
   "sub_id": 33473,
   "author_links": [
    {
@@ -4499,6 +5062,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(2), 4(3), 5(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -4506,7 +5070,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "4(2), 4(3), 5(4)",
   "sub_id": 20032,
   "author_links": [
    {
@@ -4551,6 +5114,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(3), 4(3), 4(3)",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -4558,7 +5122,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "5(3), 4(3), 4(3)",
   "sub_id": 35216,
   "author_links": [
    {
@@ -4595,6 +5158,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(2), 4(3), 4(3)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -4602,7 +5166,6 @@
     "name_vi": "Đàm Quang Tuấn"
    }
   ],
-  "reviews": "5(2), 4(3), 4(3)",
   "sub_id": 7588,
   "author_links": [
    {
@@ -4635,6 +5198,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(1), 5(4), 4(2)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -4642,7 +5206,6 @@
     "name_vi": "Đàm Quang Tuấn"
    }
   ],
-  "reviews": "4(1), 5(4), 4(2)",
   "sub_id": 35533,
   "author_links": [
    {
@@ -4683,6 +5246,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 4(4), 4(3)",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -4690,7 +5254,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "4(4), 4(4), 4(3)",
   "sub_id": 22787,
   "author_links": [
    {
@@ -4735,6 +5298,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(3), 4(4), 4(4)",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -4742,7 +5306,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "4(3), 4(4), 4(4)",
   "sub_id": 7561,
   "author_links": [
    {
@@ -4779,6 +5342,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 5(3), 3(4)",
   "professors": [
    {
     "slug": "thuy-t-nguyen",
@@ -4786,7 +5350,6 @@
     "name_vi": "Nguyễn Thị Thủy"
    }
   ],
-  "reviews": "4(4), 5(3), 3(4)",
   "sub_id": 12365,
   "author_links": [
    {
@@ -4823,6 +5386,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(3), 4(4), 4(4)",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -4830,7 +5394,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "4(3), 4(4), 4(4)",
   "sub_id": 12054,
   "author_links": [
    {
@@ -4875,6 +5438,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(3), 4(4), 4(3)",
   "professors": [
    {
     "slug": "huynh-thi-thanh-binh",
@@ -4887,7 +5451,6 @@
     "name_vi": "Bùi Trọng Đức"
    }
   ],
-  "reviews": "4(3), 4(4), 4(3)",
   "sub_id": 25419,
   "author_links": [
    {
@@ -4928,6 +5491,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 4(3), 4(3)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -4935,7 +5499,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "4(4), 4(3), 4(3)",
   "sub_id": 35055,
   "author_links": [
    {
@@ -4984,6 +5547,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 4(3), 4(2)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -4996,7 +5560,6 @@
     "name_vi": "Huỳnh Thành Trung"
    }
   ],
-  "reviews": "4(4), 4(3), 4(2)",
   "sub_id": 26044,
   "author_links": [
    {
@@ -5045,6 +5608,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(1), 4(3), 4(3)",
   "professors": [
    {
     "slug": "ngoc-nam-pham",
@@ -5052,7 +5616,6 @@
     "name_vi": "Phạm Ngọc Nam"
    }
   ],
-  "reviews": "4(1), 4(3), 4(3)",
   "sub_id": 7891,
   "author_links": [
    {
@@ -5093,6 +5656,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(3), 4(4), 3(4), 4(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -5105,7 +5669,6 @@
     "name_vi": "Nguyễn Tuấn Bình"
    }
   ],
-  "reviews": "4(3), 4(4), 3(4), 4(4)",
   "sub_id": 24053,
   "author_links": [
    {
@@ -5154,6 +5717,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 3(3), 4(3)",
   "professors": [
    {
     "slug": "quynh-trang-pham-thi",
@@ -5166,7 +5730,6 @@
     "name_vi": "Lê Đức Trọng"
    }
   ],
-  "reviews": "4(4), 3(3), 4(3)",
   "sub_id": 21395,
   "author_links": [
    {
@@ -5207,6 +5770,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(4), 4(2), 4(3)",
   "professors": [
    {
     "slug": "uyen-n-b-vo",
@@ -5219,7 +5783,6 @@
     "name_vi": "Nguyễn Thái Khánh"
    }
   ],
-  "reviews": "3(4), 4(2), 4(3)",
   "sub_id": 15145,
   "author_links": [
    {
@@ -5268,6 +5831,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(2), 4(4), 3(3)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -5275,7 +5839,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "4(2), 4(4), 3(3)",
   "sub_id": 20755,
   "author_links": [
    {
@@ -5328,6 +5891,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(3), 4(2), 3(3)",
   "professors": [
    {
     "slug": "tuan-do",
@@ -5335,7 +5899,6 @@
     "name_vi": "Đỗ Ngọc Tuấn"
    }
   ],
-  "reviews": "4(3), 4(2), 3(3)",
   "sub_id": 14345,
   "author_links": [
    {
@@ -5392,6 +5955,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 3(3)",
   "professors": [
    {
     "slug": "ngoc-thanh-dinh",
@@ -5399,7 +5963,6 @@
     "name_vi": "Đinh Ngọc Thạnh"
    }
   ],
-  "reviews": "4(4), 3(3)",
   "sub_id": 18057,
   "author_links": [
    {
@@ -5448,6 +6011,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 3(4), 3(5)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -5455,7 +6019,6 @@
     "name_vi": "Đàm Quang Tuấn"
    }
   ],
-  "reviews": "4(4), 3(4), 3(5)",
   "sub_id": 26550,
   "author_links": [
    {
@@ -5504,6 +6067,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-do",
@@ -5511,7 +6075,6 @@
     "name_vi": "Đỗ Danh Cường"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -5560,6 +6123,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "trung-nghia-le",
@@ -5567,7 +6131,6 @@
     "name_vi": "Lê Trung Nghĩa"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -5608,6 +6171,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -5615,7 +6179,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -5676,6 +6239,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "huynh-thi-thanh-binh",
@@ -5688,7 +6252,6 @@
     "name_vi": "Trần Thị Hương"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -5733,6 +6296,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "huynh-quyet-thang",
@@ -5740,7 +6304,6 @@
     "name_vi": "Huỳnh Quyết Thắng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -5797,6 +6360,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -5809,7 +6373,6 @@
     "name_vi": "Lê Hải Nam"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -5862,6 +6425,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "thinh-pham",
@@ -5869,7 +6433,6 @@
     "name_vi": "Phạm Đức Thịnh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -5922,6 +6485,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -5929,7 +6493,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -5982,6 +6545,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "nguyen-thi-hanh",
@@ -5989,7 +6553,6 @@
     "name_vi": "Nguyễn Thị Hạnh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6034,6 +6597,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -6041,7 +6605,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6094,6 +6657,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -6101,7 +6665,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6154,6 +6717,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -6161,7 +6725,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6214,6 +6777,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -6226,7 +6790,6 @@
     "name_vi": "Lê Hải Nam"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6279,6 +6842,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "tho-quan",
@@ -6286,7 +6850,6 @@
     "name_vi": "Quản Thành Thơ"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6343,6 +6906,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -6350,7 +6914,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6399,6 +6962,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -6406,7 +6970,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6455,6 +7018,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -6462,7 +7026,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6515,6 +7078,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "huynh-quyet-thang",
@@ -6522,7 +7086,6 @@
     "name_vi": "Huỳnh Quyết Thắng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6567,6 +7130,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -6579,7 +7143,6 @@
     "name_vi": "Đinh Viết Sang"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6628,6 +7191,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -6635,7 +7199,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6676,6 +7239,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "huynh-thi-thanh-binh",
@@ -6693,7 +7257,6 @@
     "name_vi": "Nguyễn Văn Sơn"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6746,6 +7309,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "tho-quan",
@@ -6753,7 +7317,6 @@
     "name_vi": "Quản Thành Thơ"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6802,6 +7365,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "tuan-do",
@@ -6809,7 +7373,6 @@
     "name_vi": "Đỗ Ngọc Tuấn"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6866,6 +7429,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -6873,7 +7437,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6926,6 +7489,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "tho-quan",
@@ -6933,7 +7497,6 @@
     "name_vi": "Quản Thành Thơ"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -6970,6 +7533,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "son-ha-xuan",
@@ -6987,7 +7551,6 @@
     "name_vi": "Trần Trương Tuấn Phát"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -7024,6 +7587,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -7036,7 +7600,6 @@
     "name_vi": "Lê Hải Nam"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -7085,6 +7648,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "minh-do",
@@ -7092,7 +7656,6 @@
     "name_vi": "Đỗ Ngọc Minh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -7145,6 +7708,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -7152,7 +7716,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -7189,6 +7752,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "van-dinh-nguyen",
@@ -7196,7 +7760,6 @@
     "name_vi": "Nguyễn Văn Định"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -7241,6 +7804,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "minh-triet-tran",
@@ -7253,7 +7817,6 @@
     "name_vi": "Lê Trung Nghĩa"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -7314,6 +7877,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "an-thai-le",
@@ -7326,7 +7890,6 @@
     "name_vi": "Vũ Nhật Minh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -7379,6 +7942,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "dinh-cuong-hoang",
@@ -7391,7 +7955,6 @@
     "name_vi": "Lê Minh Huy"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -7448,6 +8011,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(3), 5(4), 5(4), 4(2), 4(4), 6(2)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -7455,7 +8019,6 @@
     "name_vi": "Đàm Quang Tuấn"
    }
   ],
-  "reviews": "5(3), 5(4), 5(4), 4(2), 4(4), 6(2)",
   "sub_id": 12971,
   "author_links": [
    {
@@ -7504,6 +8067,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(3), 5(3), 4(4)",
   "professors": [
    {
     "slug": "cuong-pham",
@@ -7516,7 +8080,6 @@
     "name_vi": "Võ Ngọc Bích Uyên"
    }
   ],
-  "reviews": "5(3), 5(3), 4(4)",
   "sub_id": 20651,
   "author_links": [
    {
@@ -7561,6 +8124,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 5(3), 4(5), 4(5)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -7568,7 +8132,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "5(4), 5(3), 4(5), 4(5)",
   "sub_id": 24404,
   "author_links": [
    {
@@ -7613,6 +8176,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(3), 4(3), 5(3), 4(5)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -7635,7 +8199,6 @@
     "name_vi": "Dương Nguyên Vũ"
    }
   ],
-  "reviews": "5(3), 4(3), 5(3), 4(5)",
   "sub_id": 18054,
   "author_links": [
    {
@@ -7752,6 +8315,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 5(2), 4(1), 4(3)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -7759,7 +8323,6 @@
     "name_vi": "Đàm Quang Tuấn"
    }
   ],
-  "reviews": "5(4), 5(2), 4(1), 4(3)",
   "sub_id": 34048,
   "author_links": [
    {
@@ -7788,6 +8351,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(3), 4(3), 4(3)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -7800,7 +8364,6 @@
     "name_vi": "Tạ Duy Hoàng"
    }
   ],
-  "reviews": "5(3), 4(3), 4(3)",
   "sub_id": 26096,
   "author_links": [
    {
@@ -7845,6 +8408,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(4), 5(3), 4(3), 5(4)",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -7857,7 +8421,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "3(4), 5(3), 4(3), 5(4)",
   "sub_id": 12545,
   "author_links": [
    {
@@ -7906,6 +8469,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(3), 3(3), 5(4), 4(3)",
   "professors": [
    {
     "slug": "binh-t-nguyen",
@@ -7913,7 +8477,6 @@
     "name_vi": "Nguyễn Tuấn Bình"
    }
   ],
-  "reviews": "5(3), 3(3), 5(4), 4(3)",
   "sub_id": 8946,
   "author_links": [
    {
@@ -7950,6 +8513,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 4(3), 4(4), 4(4)",
   "professors": [
    {
     "slug": "son-ha-xuan",
@@ -7957,7 +8521,6 @@
     "name_vi": "Hà Xuân Sơn"
    }
   ],
-  "reviews": "4(4), 4(3), 4(4), 4(4)",
   "sub_id": 25733,
   "author_links": [
    {
@@ -8006,6 +8569,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(3), 5(3), 5(2), 4(3)",
   "professors": [
    {
     "slug": "tuan-do",
@@ -8013,7 +8577,6 @@
     "name_vi": "Đỗ Ngọc Tuấn"
    }
   ],
-  "reviews": "2(3), 5(3), 5(2), 4(3)",
   "sub_id": 27469,
   "author_links": [
    {
@@ -8066,6 +8629,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(4), 4(3), 4(4), 3(4)",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -8073,7 +8637,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "3(4), 4(3), 4(4), 3(4)",
   "sub_id": 16051,
   "author_links": [
    {
@@ -8126,6 +8689,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(3), 4(3), 3(3), 4(3)",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -8133,7 +8697,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "3(3), 4(3), 3(3), 4(3)",
   "sub_id": 11657,
   "author_links": [
    {
@@ -8182,6 +8745,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "tho-quan",
@@ -8189,7 +8753,6 @@
     "name_vi": "Quản Thành Thơ"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -8242,6 +8805,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "kim-hung-le",
@@ -8249,7 +8813,6 @@
     "name_vi": "Lê Kim Hùng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -8294,6 +8857,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "thuy-anh-ta",
@@ -8301,7 +8865,6 @@
     "name_vi": ""
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -8342,6 +8905,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "canh-v-pham",
@@ -8354,7 +8918,6 @@
     "name_vi": "Trần Đình Tân"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -8395,6 +8958,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "canh-v-pham",
@@ -8407,7 +8971,6 @@
     "name_vi": "Trần Đình Tân"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -8444,6 +9007,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "tuan-do",
@@ -8451,7 +9015,6 @@
     "name_vi": "Đỗ Ngọc Tuấn"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -8500,6 +9063,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -8517,7 +9081,6 @@
     "name_vi": "Nguyễn Thị Ngọc Diệp"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -8566,6 +9129,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -8583,7 +9147,6 @@
     "name_vi": "Lê Hải Nam"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -8636,6 +9199,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -8643,7 +9207,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -8696,6 +9259,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -8703,7 +9267,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -8752,6 +9315,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -8759,7 +9323,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -8804,6 +9367,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -8811,7 +9375,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -8880,6 +9443,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -8892,7 +9456,6 @@
     "name_vi": "Nguyễn Thị Ngọc Diệp"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -8945,6 +9508,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -8957,7 +9521,6 @@
     "name_vi": "Nguyễn Thị Ngọc Diệp"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -9010,6 +9573,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "tho-quan",
@@ -9017,7 +9581,6 @@
     "name_vi": "Quản Thành Thơ"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -9062,6 +9625,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -9074,7 +9638,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": 42512,
   "author_links": [
    {
@@ -9135,6 +9698,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "duc-trong-le",
@@ -9142,7 +9706,6 @@
     "name_vi": "Lê Đức Trọng"
    }
   ],
-  "reviews": "",
   "sub_id": 33604,
   "author_links": [
    {
@@ -9183,6 +9746,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -9190,7 +9754,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "",
   "sub_id": 40157,
   "author_links": [
    {
@@ -9259,6 +9822,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-pham",
@@ -9266,7 +9830,6 @@
     "name_vi": "Phạm Văn Cường"
    }
   ],
-  "reviews": "",
   "sub_id": 40807,
   "author_links": [
    {
@@ -9307,6 +9870,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -9314,7 +9878,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "",
   "sub_id": 41269,
   "author_links": [
    {
@@ -9367,6 +9930,7 @@
   "workshop": "Findings",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -9374,7 +9938,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "",
   "sub_id": 38193,
   "author_links": [
    {
@@ -9419,6 +9982,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -9431,7 +9995,6 @@
     "name_vi": "Nguyễn Thanh Bình"
    }
   ],
-  "reviews": "",
   "sub_id": 39331,
   "author_links": [
    {
@@ -9476,6 +10039,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-pham",
@@ -9483,7 +10047,6 @@
     "name_vi": "Phạm Văn Cường"
    }
   ],
-  "reviews": "",
   "sub_id": 43133,
   "author_links": [
    {
@@ -9540,6 +10103,7 @@
   "workshop": "Findings",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -9547,7 +10111,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "",
   "sub_id": 35804,
   "author_links": [
    {
@@ -9592,6 +10155,7 @@
   "workshop": "Findings",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -9599,7 +10163,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "",
   "sub_id": 37026,
   "author_links": [
    {
@@ -9648,6 +10211,7 @@
   "workshop": "Findings",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -9655,7 +10219,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "",
   "sub_id": 34883,
   "author_links": [
    {
@@ -9716,6 +10279,7 @@
   "workshop": "Findings",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -9723,7 +10287,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "",
   "sub_id": 34223,
   "author_links": [
    {
@@ -9756,6 +10319,7 @@
   "workshop": "Findings",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-pham",
@@ -9763,7 +10327,6 @@
     "name_vi": "Phạm Văn Cường"
    }
   ],
-  "reviews": "",
   "sub_id": 45152,
   "author_links": [
    {
@@ -9812,6 +10375,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "duc-dung-nguyen",
@@ -9819,7 +10383,6 @@
     "name_vi": "Nguyễn Đức Dũng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -9868,6 +10431,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "hoan-cong-nguyen",
@@ -9875,7 +10439,6 @@
     "name_vi": "Nguyễn Công Hoan"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -9936,6 +10499,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "an-thai-le",
@@ -9943,7 +10507,6 @@
     "name_vi": "Lê Thái An"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -9984,6 +10547,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "8(3), 4(4), 6(4), 4(4)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -9991,7 +10555,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "8(3), 4(4), 6(4), 4(4)",
   "sub_id": 21953,
   "author_links": [
    {
@@ -10072,6 +10635,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(5), 6(3), 4(3), 6(2)",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -10079,7 +10643,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "6(5), 6(3), 4(3), 6(2)",
   "sub_id": 6655,
   "author_links": [
    {
@@ -10128,6 +10691,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(2), 6(2), 2(4), 8(4)",
   "professors": [
    {
     "slug": "minh-do",
@@ -10135,7 +10699,6 @@
     "name_vi": "Đỗ Ngọc Minh"
    }
   ],
-  "reviews": "6(2), 6(2), 2(4), 8(4)",
   "sub_id": 1806,
   "author_links": [
    {
@@ -10172,6 +10735,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(3), 4(4), 6(4), 6(5)",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -10179,7 +10743,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "4(3), 4(4), 6(4), 6(5)",
   "sub_id": 10955,
   "author_links": [
    {
@@ -10220,6 +10783,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(4), 6(3), 4(4), 8(4)",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -10227,7 +10791,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "2(4), 6(3), 4(4), 8(4)",
   "sub_id": 23312,
   "author_links": [
    {
@@ -10276,6 +10839,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(3), 4(4), 6(4), 4(3)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -10283,7 +10847,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "6(3), 4(4), 6(4), 4(3)",
   "sub_id": 13814,
   "author_links": [
    {
@@ -10364,6 +10927,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(4), 6(2), 4(4), 8(4)",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -10371,7 +10935,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "2(4), 6(2), 4(4), 8(4)",
   "sub_id": 16828,
   "author_links": [
    {
@@ -10408,6 +10971,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(4), 6(3), 8(3), 4(4)",
   "professors": [
    {
     "slug": "binh-t-nguyen",
@@ -10420,7 +10984,6 @@
     "name_vi": "Chu Thị Mai Hồng"
    }
   ],
-  "reviews": "2(4), 6(3), 8(3), 4(4)",
   "sub_id": 18274,
   "author_links": [
    {
@@ -10461,6 +11024,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(3), 6(3), 4(4), 4(3)",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -10468,7 +11032,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "6(3), 6(3), 4(4), 4(3)",
   "sub_id": 24160,
   "author_links": [
    {
@@ -10501,6 +11064,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(3), 6(3), 2(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -10518,7 +11082,6 @@
     "name_vi": ""
    }
   ],
-  "reviews": "6(3), 6(3), 2(4)",
   "sub_id": 23408,
   "author_links": [
    {
@@ -10567,6 +11130,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(4), 6(5), 6(3), 4(4)",
   "professors": [
    {
     "slug": "long-dao-van",
@@ -10574,7 +11138,6 @@
     "name_vi": "Đào Văn Long"
    }
   ],
-  "reviews": "2(4), 6(5), 6(3), 4(4)",
   "sub_id": 21987,
   "author_links": [
    {
@@ -10679,6 +11242,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(3), 6(3), 4(4), 2(5)",
   "professors": [
    {
     "slug": "doanh-cao-bui",
@@ -10686,7 +11250,6 @@
     "name_vi": "Bùi Cao Doanh"
    }
   ],
-  "reviews": "6(3), 6(3), 4(4), 2(5)",
   "sub_id": 8559,
   "author_links": [
    {
@@ -10727,6 +11290,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(3), 4(3), 2(3), 8(4)",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -10739,7 +11303,6 @@
     "name_vi": "Nguyễn Thị Ngọc Diệp"
    }
   ],
-  "reviews": "4(3), 4(3), 2(3), 8(4)",
   "sub_id": 10860,
   "author_links": [
    {
@@ -10788,6 +11351,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(3), 4(4), 4(3), 4(2)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -10795,7 +11359,6 @@
     "name_vi": "Đàm Quang Tuấn"
    }
   ],
-  "reviews": "6(3), 4(4), 4(3), 4(2)",
   "sub_id": 19231,
   "author_links": [
    {
@@ -10824,6 +11387,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(3), 4(2), 4(3), 6(2)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -10831,7 +11395,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "4(3), 4(2), 4(3), 6(2)",
   "sub_id": 16783,
   "author_links": [
    {
@@ -10880,6 +11443,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 4(5), 2(4), 6(4)",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -10887,7 +11451,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "4(4), 4(5), 2(4), 6(4)",
   "sub_id": 10945,
   "author_links": [
    {
@@ -10932,6 +11495,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 6(4), 4(2), 2(5)",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -10939,7 +11503,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "4(4), 6(4), 4(2), 2(5)",
   "sub_id": 4040,
   "author_links": [
    {
@@ -11004,6 +11567,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(2), 4(5), 4(4), 4(3)",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -11011,7 +11575,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "4(2), 4(5), 4(4), 4(3)",
   "sub_id": 10277,
   "author_links": [
    {
@@ -11048,6 +11611,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 6(2), 4(4), 4(4), 2(4), 4(3)",
   "professors": [
    {
     "slug": "cong-tinh-dao",
@@ -11065,7 +11629,6 @@
     "name_vi": "Phan Nguyễn Minh Thảo"
    }
   ],
-  "reviews": "4(4), 6(2), 4(4), 4(4), 2(4), 4(3)",
   "sub_id": 13375,
   "author_links": [
    {
@@ -11110,6 +11673,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(3), 6(2), 2(4), 6(3)",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -11117,7 +11681,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "2(3), 6(2), 2(4), 6(3)",
   "sub_id": 5619,
   "author_links": [
    {
@@ -11158,6 +11721,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(3), 6(2), 4(3)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -11165,7 +11729,6 @@
     "name_vi": "Đàm Quang Tuấn"
    }
   ],
-  "reviews": "2(3), 6(2), 4(3)",
   "sub_id": 19250,
   "author_links": [
    {
@@ -11210,6 +11773,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 2(3), 4(3), 4(4)",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -11217,7 +11781,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "4(4), 2(3), 4(3), 4(4)",
   "sub_id": 5689,
   "author_links": [
    {
@@ -11258,6 +11821,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(3), 4(3), 4(3), 2(4)",
   "professors": [
    {
     "slug": "quang-vinh-dang",
@@ -11265,7 +11829,6 @@
     "name_vi": "Đặng Quang Vinh"
    }
   ],
-  "reviews": "4(3), 4(3), 4(3), 2(4)",
   "sub_id": 6564,
   "author_links": [
    {
@@ -11298,6 +11861,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(5), 6(5), 2(4), 2(4), 2(3), 6(4)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -11315,7 +11879,6 @@
     "name_vi": "Huỳnh Thành Trung"
    }
   ],
-  "reviews": "2(5), 6(5), 2(4), 2(4), 2(3), 6(4)",
   "sub_id": 22506,
   "author_links": [
    {
@@ -11360,6 +11923,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(4), 4(4), 4(5), 2(5)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -11367,7 +11931,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "2(4), 4(4), 4(5), 2(5)",
   "sub_id": 11219,
   "author_links": [
    {
@@ -11432,6 +11995,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 2(4), 4(3), 2(4)",
   "professors": [
    {
     "slug": "thanh-binh-nguyen",
@@ -11439,7 +12003,6 @@
     "name_vi": "Nguyễn Thanh Bình"
    }
   ],
-  "reviews": "4(4), 2(4), 4(3), 2(4)",
   "sub_id": 18573,
   "author_links": [
    {
@@ -11492,6 +12055,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(3), 2(4), 2(5), 2(5)",
   "professors": [
    {
     "slug": "danh-le-phuoc",
@@ -11504,7 +12068,6 @@
     "name_vi": "Hà Xuân Sơn"
    }
   ],
-  "reviews": "4(3), 2(4), 2(5), 2(5)",
   "sub_id": 7980,
   "author_links": [
    {
@@ -11549,6 +12112,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(4), 2(4), 2(4), 4(4)",
   "professors": [
    {
     "slug": "huynh-thi-thanh-binh",
@@ -11566,7 +12130,6 @@
     "name_vi": "Nguyễn Văn Sơn"
    }
   ],
-  "reviews": "2(4), 2(4), 2(4), 4(4)",
   "sub_id": 19727,
   "author_links": [
    {
@@ -11619,6 +12182,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(3), 2(5), 2(5)",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -11626,7 +12190,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "2(3), 2(5), 2(5)",
   "sub_id": 24231,
   "author_links": [
    {
@@ -11667,6 +12230,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2(4), 2(4), 2(4), 2(5)",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -11674,7 +12238,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "2(4), 2(4), 2(4), 2(5)",
   "sub_id": 10861,
   "author_links": [
    {
@@ -11715,6 +12278,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "hoang-thanh-tung",
@@ -11722,7 +12286,6 @@
     "name_vi": "Hoàng Thanh Tùng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -11763,6 +12326,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "tho-quan",
@@ -11770,7 +12334,6 @@
     "name_vi": "Quản Thành Thơ"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -11823,6 +12386,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "hoang-thanh-tung",
@@ -11830,7 +12394,6 @@
     "name_vi": "Hoàng Thanh Tùng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -11879,6 +12442,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "vo-nguyen-le-duy",
@@ -11886,7 +12450,6 @@
     "name_vi": "Võ Nguyễn Lê Duy"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -11931,6 +12494,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "dinh-cuong-hoang",
@@ -11943,7 +12507,6 @@
     "name_vi": "Lê Minh Huy"
    }
   ],
-  "reviews": "",
   "sub_id": 8152,
   "author_links": [
    {
@@ -11984,6 +12547,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "duy-m-h-nguyen",
@@ -11991,7 +12555,6 @@
     "name_vi": ""
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -12112,6 +12675,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "minh-tran",
@@ -12119,7 +12683,6 @@
     "name_vi": "Trần Minh"
    }
   ],
-  "reviews": "",
   "sub_id": 23554,
   "author_links": [
    {
@@ -12148,6 +12711,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -12155,7 +12719,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -12192,6 +12755,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-do",
@@ -12199,7 +12763,6 @@
     "name_vi": "Đỗ Danh Cường"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -12244,6 +12807,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -12256,7 +12820,6 @@
     "name_vi": "Nguyễn Thị Ngọc Diệp"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -12301,6 +12864,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -12308,7 +12872,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -12353,6 +12916,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "huynh-thi-thanh-binh",
@@ -12360,7 +12924,6 @@
     "name_vi": "Huỳnh Thị Thanh Bình"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -12401,6 +12964,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "huynh-thi-thanh-binh",
@@ -12408,7 +12972,6 @@
     "name_vi": "Huỳnh Thị Thanh Bình"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -12457,6 +13020,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "thanh-binh-nguyen",
@@ -12464,7 +13028,6 @@
     "name_vi": "Nguyễn Thanh Bình"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -12525,6 +13088,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "duy-m-h-nguyen",
@@ -12532,7 +13096,6 @@
     "name_vi": ""
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -12605,6 +13168,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "thanh-binh-nguyen",
@@ -12612,7 +13176,6 @@
     "name_vi": "Nguyễn Thanh Bình"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -12661,6 +13224,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(3), 5(4), 5(5), 5(4)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -12668,7 +13232,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "5(3), 5(4), 5(5), 5(4)",
   "sub_id": 25836,
   "author_links": [
    {
@@ -12713,6 +13276,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 6(4), 5(3), 4(4)",
   "professors": [
    {
     "slug": "cuong-viet-ta",
@@ -12720,7 +13284,6 @@
     "name_vi": "Tạ Việt Cường"
    }
   ],
-  "reviews": "4(4), 6(4), 5(3), 4(4)",
   "sub_id": 9280,
   "author_links": [
    {
@@ -12753,6 +13316,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 4(4), 4(2), 4(4), 5(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -12770,7 +13334,6 @@
     "name_vi": "Nguyễn Thanh Bình"
    }
   ],
-  "reviews": "5(4), 4(4), 4(2), 4(4), 5(4)",
   "sub_id": 24413,
   "author_links": [
    {
@@ -12827,6 +13390,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 4(4), 5(4), 4(4)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -12839,7 +13403,6 @@
     "name_vi": "Huỳnh Thành Trung"
    }
   ],
-  "reviews": "4(4), 4(4), 5(4), 4(4)",
   "sub_id": 23666,
   "author_links": [
    {
@@ -12884,6 +13447,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(3), 5(5), 4(3), 4(4)",
   "professors": [
    {
     "slug": "nhan-phu-chung",
@@ -12891,7 +13455,6 @@
     "name_vi": "Chung Nhân Phú"
    }
   ],
-  "reviews": "4(3), 5(5), 4(3), 4(4)",
   "sub_id": 9969,
   "author_links": [
    {
@@ -12944,6 +13507,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(3), 5(3), 3(3), 4(3)",
   "professors": [
    {
     "slug": "thanh-binh-nguyen",
@@ -12951,7 +13515,6 @@
     "name_vi": "Nguyễn Thanh Bình"
    }
   ],
-  "reviews": "5(3), 5(3), 3(3), 4(3)",
   "sub_id": 22320,
   "author_links": [
    {
@@ -13000,6 +13563,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(3), 5(3), 4(3), 5(1), 4(3)",
   "professors": [
    {
     "slug": "nhan-phu-chung",
@@ -13007,7 +13571,6 @@
     "name_vi": "Chung Nhân Phú"
    }
   ],
-  "reviews": "3(3), 5(3), 4(3), 5(1), 4(3)",
   "sub_id": 12974,
   "author_links": [
    {
@@ -13048,6 +13611,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 4(5), 5(3), 2(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -13055,7 +13619,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "5(4), 4(5), 5(3), 2(4)",
   "sub_id": 28844,
   "author_links": [
    {
@@ -13092,6 +13655,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(3), 4(4), 4(4), 4(4)",
   "professors": [
    {
     "slug": "tran-thai-son",
@@ -13099,7 +13663,6 @@
     "name_vi": "Trần Thái Sơn"
    }
   ],
-  "reviews": "4(3), 4(4), 4(4), 4(4)",
   "sub_id": 19751,
   "author_links": [
    {
@@ -13144,6 +13707,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 4(3), 4(3), 4(3)",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -13151,7 +13715,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "4(4), 4(3), 4(3), 4(3)",
   "sub_id": 22429,
   "author_links": [
    {
@@ -13200,6 +13763,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(5), 4(3), 4(4), 4(3), 3(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -13207,7 +13771,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "4(5), 4(3), 4(4), 4(3), 3(4)",
   "sub_id": 23675,
   "author_links": [
    {
@@ -13272,6 +13835,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(2), 4(4), 4(3), 4(3)",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -13279,7 +13843,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "3(2), 4(4), 4(3), 4(3)",
   "sub_id": 16668,
   "author_links": [
    {
@@ -13312,6 +13875,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 3(3), 4(3), 4(1)",
   "professors": [
    {
     "slug": "canh-v-pham",
@@ -13319,7 +13883,6 @@
     "name_vi": "Phạm Văn Cảnh"
    }
   ],
-  "reviews": "4(4), 3(3), 4(3), 4(1)",
   "sub_id": 17634,
   "author_links": [
    {
@@ -13368,6 +13931,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(2), 4(3), 3(4), 4(1)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -13375,7 +13939,6 @@
     "name_vi": "Đàm Quang Tuấn"
    }
   ],
-  "reviews": "4(2), 4(3), 3(4), 4(1)",
   "sub_id": 21946,
   "author_links": [
    {
@@ -13404,6 +13967,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4(4), 2(4), 5(4), 2(3)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -13411,7 +13975,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "4(4), 2(4), 5(4), 2(3)",
   "sub_id": 21812,
   "author_links": [
    {
@@ -13464,6 +14027,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(2), 3(4), 3(3), 4(3)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -13471,7 +14035,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "3(2), 3(4), 3(3), 4(3)",
   "sub_id": 29016,
   "author_links": [
    {
@@ -13512,6 +14075,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -13524,7 +14088,6 @@
     "name_vi": "Nguyễn Thị Ngọc Diệp"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -13577,6 +14140,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -13594,7 +14158,6 @@
     "name_vi": "Lê Hải Nam"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -13647,6 +14210,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -13654,7 +14218,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -13707,6 +14270,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -13719,7 +14283,6 @@
     "name_vi": "Đinh Viết Sang"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -13772,6 +14335,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "son-ha-xuan",
@@ -13779,7 +14343,6 @@
     "name_vi": "Hà Xuân Sơn"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -13828,6 +14391,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -13840,7 +14404,6 @@
     "name_vi": "Đinh Viết Sang"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -13893,6 +14456,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "hoan-cong-nguyen",
@@ -13900,7 +14464,6 @@
     "name_vi": "Nguyễn Công Hoan"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -13969,6 +14532,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -13981,7 +14545,6 @@
     "name_vi": "Phạm Huy Hiệu"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -14026,6 +14589,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -14033,7 +14597,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -14082,6 +14645,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "hoang-thanh-tung",
@@ -14089,7 +14653,6 @@
     "name_vi": "Hoàng Thanh Tùng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -14126,6 +14689,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "dinh-viet-sang",
@@ -14133,7 +14697,6 @@
     "name_vi": "Đinh Viết Sang"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -14178,6 +14741,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -14185,7 +14749,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -14226,6 +14789,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -14233,7 +14797,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -14310,6 +14873,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-pham",
@@ -14317,7 +14881,6 @@
     "name_vi": "Phạm Văn Cường"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -14354,6 +14917,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-pham",
@@ -14361,7 +14925,6 @@
     "name_vi": "Phạm Văn Cường"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -14414,6 +14977,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -14426,7 +14990,6 @@
     "name_vi": "Đinh Viết Sang"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -14479,6 +15042,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -14501,7 +15065,6 @@
     "name_vi": "Lê Hải Nam"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -14550,6 +15113,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -14562,7 +15126,6 @@
     "name_vi": "Đinh Viết Sang"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -14611,6 +15174,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5, 4, 3, 3",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -14618,7 +15182,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "5, 4, 3, 3",
   "sub_id": 14812,
   "author_links": [
    {
@@ -14667,6 +15230,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "4, 4, 3, 4",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -14674,7 +15238,6 @@
     "name_vi": "Đàm Quang Tuấn"
    }
   ],
-  "reviews": "4, 4, 3, 4",
   "sub_id": 15359,
   "author_links": [
    {
@@ -14723,6 +15286,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3, 3, 3, 3",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -14730,7 +15294,6 @@
     "name_vi": "Đàm Quang Tuấn"
    }
   ],
-  "reviews": "3, 3, 3, 3",
   "sub_id": 15297,
   "author_links": [
    {
@@ -14771,6 +15334,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3, 3, 3",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -14783,7 +15347,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "3, 3, 3",
   "sub_id": 6937,
   "author_links": [
    {
@@ -14832,6 +15395,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "2, 3, 2, 2, 4",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -14839,7 +15403,6 @@
     "name_vi": "Đàm Quang Tuấn"
    }
   ],
-  "reviews": "2, 3, 2, 2, 4",
   "sub_id": 15370,
   "author_links": [
    {
@@ -14868,6 +15431,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -14875,7 +15439,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -14956,6 +15519,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "minh-do",
@@ -14963,7 +15527,6 @@
     "name_vi": "Đỗ Ngọc Minh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -15000,6 +15563,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "8(3), 6(3), 6(4), 6(4)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -15012,7 +15576,6 @@
     "name_vi": "Phạm Huy Hiệu"
    }
   ],
-  "reviews": "8(3), 6(3), 6(4), 6(4)",
   "sub_id": 8036,
   "author_links": [
    {
@@ -15057,6 +15620,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(5), 6(5), 6(5), 6(4)",
   "professors": [
    {
     "slug": "thanh-duc-ngo",
@@ -15064,7 +15628,6 @@
     "name_vi": "Ngô Đức Thành"
    }
   ],
-  "reviews": "6(5), 6(5), 6(5), 6(4)",
   "sub_id": 6574,
   "author_links": [
    {
@@ -15113,6 +15676,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 8(5), 6(4), 5(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -15125,7 +15689,6 @@
     "name_vi": "Hoàng Thanh Tùng"
    }
   ],
-  "reviews": "5(4), 8(5), 6(4), 5(4)",
   "sub_id": 11375,
   "author_links": [
    {
@@ -15178,6 +15741,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(3), 6(2), 6(5), 6(2)",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -15185,7 +15749,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "6(3), 6(2), 6(5), 6(2)",
   "sub_id": 4990,
   "author_links": [
    {
@@ -15238,6 +15801,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(3), 6(4), 5(5), 6(4)",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -15245,7 +15809,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "6(3), 6(4), 5(5), 6(4)",
   "sub_id": 12194,
   "author_links": [
    {
@@ -15298,6 +15861,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(3), 5(3), 6(3)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -15305,7 +15869,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "6(3), 5(3), 6(3)",
   "sub_id": 13300,
   "author_links": [
    {
@@ -15350,6 +15913,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(5), 5(4), 6(4), 8(4)",
   "professors": [
    {
     "slug": "nam-le-hai",
@@ -15357,7 +15921,6 @@
     "name_vi": "Lê Hải Nam"
    }
   ],
-  "reviews": "3(5), 5(4), 6(4), 8(4)",
   "sub_id": 8661,
   "author_links": [
    {
@@ -15410,6 +15973,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "8(4), 3(4), 5(5), 6(4)",
   "professors": [
    {
     "slug": "binh-t-nguyen",
@@ -15417,7 +15981,6 @@
     "name_vi": "Nguyễn Tuấn Bình"
    }
   ],
-  "reviews": "8(4), 3(4), 5(5), 6(4)",
   "sub_id": 8502,
   "author_links": [
    {
@@ -15458,6 +16021,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 5(5), 6(4), 5(4)",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -15465,7 +16029,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "5(4), 5(5), 6(4), 5(4)",
   "sub_id": 1156,
   "author_links": [
    {
@@ -15522,6 +16085,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(3), 5(3), 5(4), 6(3)",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -15529,7 +16093,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "5(3), 5(3), 5(4), 6(3)",
   "sub_id": 11240,
   "author_links": [
    {
@@ -15582,6 +16145,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 5(3), 5(5), 5(3), 6(4)",
   "professors": [
    {
     "slug": "minh-triet-tran",
@@ -15589,7 +16153,6 @@
     "name_vi": "Trần Minh Triết"
    }
   ],
-  "reviews": "5(4), 5(3), 5(5), 5(3), 6(4)",
   "sub_id": 6068,
   "author_links": [
    {
@@ -15626,6 +16189,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 5(4), 5(4), 5(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -15638,7 +16202,6 @@
     "name_vi": "Đỗ Ngọc Minh"
    }
   ],
-  "reviews": "5(4), 5(4), 5(4), 5(4)",
   "sub_id": 9149,
   "author_links": [
    {
@@ -15679,6 +16242,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(3), 5(4), 3(5), 6(4)",
   "professors": [
    {
     "slug": "canh-v-pham",
@@ -15691,7 +16255,6 @@
     "name_vi": "Trần Đình Tân"
    }
   ],
-  "reviews": "6(3), 5(4), 3(5), 6(4)",
   "sub_id": 8680,
   "author_links": [
    {
@@ -15732,6 +16295,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(4), 3(4), 8(4), 3(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -15744,7 +16308,6 @@
     "name_vi": "Nguyễn Thanh Bình"
    }
   ],
-  "reviews": "6(4), 3(4), 8(4), 3(4)",
   "sub_id": 14149,
   "author_links": [
    {
@@ -15785,6 +16348,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 5(4), 5(4), 5(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -15802,7 +16366,6 @@
     "name_vi": "Nguyễn Thanh Bình"
    }
   ],
-  "reviews": "5(4), 5(4), 5(4), 5(4)",
   "sub_id": 8600,
   "author_links": [
    {
@@ -15847,6 +16410,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 5(4), 5(5), 5(3)",
   "professors": [
    {
     "slug": "minh-triet-tran",
@@ -15859,7 +16423,6 @@
     "name_vi": "Lê Trung Nghĩa"
    }
   ],
-  "reviews": "5(4), 5(4), 5(5), 5(3)",
   "sub_id": 4584,
   "author_links": [
    {
@@ -15904,6 +16467,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(2), 6(3), 6(5), 3(5)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -15911,7 +16475,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "5(2), 6(3), 6(5), 3(5)",
   "sub_id": 9437,
   "author_links": [
    {
@@ -15956,6 +16519,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(4), 5(3), 6(4), 5(4)",
   "professors": [
    {
     "slug": "van-duc-nguyen",
@@ -15968,7 +16532,6 @@
     "name_vi": "Trịnh Văn Chiến"
    }
   ],
-  "reviews": "3(4), 5(3), 6(4), 5(4)",
   "sub_id": 9062,
   "author_links": [
    {
@@ -16021,6 +16584,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(2), 6(3), 5(3), 1(5), 5(3)",
   "professors": [
    {
     "slug": "ngoc-hoang-luong",
@@ -16028,7 +16592,6 @@
     "name_vi": "Lương Ngọc Hoàng"
    }
   ],
-  "reviews": "6(2), 6(3), 5(3), 1(5), 5(3)",
   "sub_id": 2921,
   "author_links": [
    {
@@ -16061,6 +16624,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(2), 5(4), 5(4), 3(5)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -16068,7 +16632,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "5(2), 5(4), 5(4), 3(5)",
   "sub_id": 13749,
   "author_links": [
    {
@@ -16125,6 +16688,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 3(4), 5(4)",
   "professors": [
    {
     "slug": "ngoc-hoang-luong",
@@ -16137,7 +16701,6 @@
     "name_vi": "Phan Minh Quân"
    }
   ],
-  "reviews": "5(4), 3(4), 5(4)",
   "sub_id": 2952,
   "author_links": [
    {
@@ -16170,6 +16733,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(5), 5(4), 3(5), 5(5)",
   "professors": [
    {
     "slug": "minh-triet-tran",
@@ -16182,7 +16746,6 @@
     "name_vi": "Lê Trung Nghĩa"
    }
   ],
-  "reviews": "3(5), 5(4), 3(5), 5(5)",
   "sub_id": 4581,
   "author_links": [
    {
@@ -16231,6 +16794,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 3(5), 5(4), 3(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -16238,7 +16802,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "5(4), 3(5), 5(4), 3(4)",
   "sub_id": 13376,
   "author_links": [
    {
@@ -16287,6 +16850,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(5), 3(3), 5(4), 3(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -16294,7 +16858,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "5(5), 3(3), 5(4), 3(4)",
   "sub_id": 13622,
   "author_links": [
    {
@@ -16331,6 +16894,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 1(5), 3(4), 3(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -16338,7 +16902,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "5(4), 1(5), 3(4), 3(4)",
   "sub_id": 13769,
   "author_links": [
    {
@@ -16391,6 +16954,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "1(5), 1(5), 5(4)",
   "professors": [
    {
     "slug": "tien-vu-van",
@@ -16398,7 +16962,6 @@
     "name_vi": "Vũ Văn Tiến"
    }
   ],
-  "reviews": "1(5), 1(5), 5(4)",
   "sub_id": 7628,
   "author_links": [
    {
@@ -16439,6 +17002,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "nguyen-viet-ha",
@@ -16446,7 +17010,6 @@
     "name_vi": "Nguyễn Việt Hà"
    }
   ],
-  "reviews": "",
   "sub_id": 9911,
   "author_links": [
    {
@@ -16483,6 +17046,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "vo-nguyen-le-duy",
@@ -16490,7 +17054,6 @@
     "name_vi": "Võ Nguyễn Lê Duy"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -16535,6 +17098,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "vo-nguyen-le-duy",
@@ -16542,7 +17106,6 @@
     "name_vi": "Võ Nguyễn Lê Duy"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -16587,6 +17150,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-viet-ta",
@@ -16594,7 +17158,6 @@
     "name_vi": "Tạ Việt Cường"
    }
   ],
-  "reviews": "",
   "sub_id": 5935,
   "author_links": [
    {
@@ -16651,6 +17214,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -16658,7 +17222,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "",
   "sub_id": 13996,
   "author_links": [
    {
@@ -16707,6 +17270,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -16714,7 +17278,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -16771,6 +17334,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -16778,7 +17342,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -16827,6 +17390,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "huynh-thi-thanh-binh",
@@ -16834,7 +17398,6 @@
     "name_vi": "Huỳnh Thị Thanh Bình"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -16871,6 +17434,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -16878,7 +17442,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -16923,6 +17486,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "hoang-thanh-tung",
@@ -16930,7 +17494,6 @@
     "name_vi": "Hoàng Thanh Tùng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -16971,6 +17534,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "long-hoang-dang",
@@ -16978,7 +17542,6 @@
     "name_vi": "Đặng Hoàng Long"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -17023,6 +17586,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-pham",
@@ -17040,7 +17604,6 @@
     "name_vi": "Nguyễn Thị Ngọc Huyền"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -17085,6 +17648,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "duc-dung-nguyen",
@@ -17092,7 +17656,6 @@
     "name_vi": "Nguyễn Đức Dũng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -17145,6 +17708,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(5), 6(3), 6(4), 7(3)",
   "professors": [
    {
     "slug": "thanh-binh-nguyen",
@@ -17152,7 +17716,6 @@
     "name_vi": "Nguyễn Thanh Bình"
    }
   ],
-  "reviews": "5(5), 6(3), 6(4), 7(3)",
   "sub_id": 5583,
   "author_links": [
    {
@@ -17217,6 +17780,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 6(3), 7(4), 7(4), 5(3), 7(3), 5(3)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -17224,7 +17788,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "5(4), 6(3), 7(4), 7(4), 5(3), 7(3), 5(3)",
   "sub_id": 14620,
   "author_links": [
    {
@@ -17265,6 +17828,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(5), 5(5), 6(4), 6(2)",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -17272,7 +17836,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "6(5), 5(5), 6(4), 6(2)",
   "sub_id": 6357,
   "author_links": [
    {
@@ -17325,6 +17888,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 3(4), 4(4), 3(4)",
   "professors": [
    {
     "slug": "tuan-dam",
@@ -17332,7 +17896,6 @@
     "name_vi": "Đàm Quang Tuấn"
    }
   ],
-  "reviews": "5(4), 3(4), 4(4), 3(4)",
   "sub_id": 6730,
   "author_links": [
    {
@@ -17369,6 +17932,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -17376,7 +17940,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -17421,6 +17984,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -17428,7 +17992,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -17473,6 +18036,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -17480,7 +18044,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -17529,6 +18092,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -17536,7 +18100,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -17585,6 +18148,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -17597,7 +18161,6 @@
     "name_vi": "Lê Hải Nam"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -17650,6 +18213,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -17657,7 +18221,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -17698,6 +18261,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "trung-thanh-ngo",
@@ -17705,7 +18269,6 @@
     "name_vi": "Ngô Thành Trung"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -17742,6 +18305,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -17749,7 +18313,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -17790,6 +18353,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "van-dinh-nguyen",
@@ -17797,7 +18361,6 @@
     "name_vi": "Nguyễn Văn Định"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -17842,6 +18405,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-pham",
@@ -17849,7 +18413,6 @@
     "name_vi": "Phạm Văn Cường"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -17902,6 +18465,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "huynh-thi-thanh-binh",
@@ -17909,7 +18473,6 @@
     "name_vi": "Huỳnh Thị Thanh Bình"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -17962,6 +18525,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -17969,7 +18533,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -18006,6 +18569,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -18013,7 +18577,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -18062,6 +18625,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -18069,7 +18633,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "",
   "sub_id": 5615,
   "author_links": [
    {
@@ -18110,6 +18673,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "vo-nguyen-le-duy",
@@ -18117,7 +18681,6 @@
     "name_vi": "Võ Nguyễn Lê Duy"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -18166,6 +18729,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "canh-v-pham",
@@ -18178,7 +18742,6 @@
     "name_vi": "Trần Đình Tân"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -18219,6 +18782,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-viet-ta",
@@ -18226,7 +18790,6 @@
     "name_vi": "Tạ Việt Cường"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -18259,6 +18822,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-pham",
@@ -18266,7 +18830,6 @@
     "name_vi": "Phạm Văn Cường"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -18315,6 +18878,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-do",
@@ -18322,7 +18886,6 @@
     "name_vi": "Đỗ Danh Cường"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -18367,6 +18930,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-pham",
@@ -18374,7 +18938,6 @@
     "name_vi": "Phạm Văn Cường"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -18415,6 +18978,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-pham",
@@ -18422,7 +18986,6 @@
     "name_vi": "Phạm Văn Cường"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -18475,6 +19038,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "huynh-thi-thanh-binh",
@@ -18482,7 +19046,6 @@
     "name_vi": "Huỳnh Thị Thanh Bình"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -18539,6 +19102,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "8(3), 6(4), 6(4), 3(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -18546,7 +19110,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "8(3), 6(4), 6(4), 3(4)",
   "sub_id": 7319,
   "author_links": [
    {
@@ -18591,6 +19154,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(3), 6(4), 6(4)",
   "professors": [
    {
     "slug": "hoa-tien-nguyen",
@@ -18598,7 +19162,6 @@
     "name_vi": "Nguyễn Tiến Hòa"
    }
   ],
-  "reviews": "5(3), 6(4), 6(4)",
   "sub_id": 1309,
   "author_links": [
    {
@@ -18643,6 +19206,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(5), 6(3), 3(5), 8(5)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -18650,7 +19214,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "5(5), 6(3), 3(5), 8(5)",
   "sub_id": 9033,
   "author_links": [
    {
@@ -18699,6 +19262,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(4), 6(3), 3(3), 5(4), 6(4), 6(4)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -18711,7 +19275,6 @@
     "name_vi": "Phạm Huy Hiệu"
    }
   ],
-  "reviews": "6(4), 6(3), 3(3), 5(4), 6(4), 6(4)",
   "sub_id": 3667,
   "author_links": [
    {
@@ -18756,6 +19319,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(3), 6(3), 6(3), 3(3)",
   "professors": [
    {
     "slug": "phi-le-nguyen",
@@ -18763,7 +19327,6 @@
     "name_vi": "Nguyễn Phi Lê"
    }
   ],
-  "reviews": "6(3), 6(3), 6(3), 3(3)",
   "sub_id": 7087,
   "author_links": [
    {
@@ -18804,6 +19367,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 6(5), 6(4), 3(5)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -18811,7 +19375,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "5(4), 6(5), 6(4), 3(5)",
   "sub_id": 7351,
   "author_links": [
    {
@@ -18852,6 +19415,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(3), 5(4), 5(3)",
   "professors": [
    {
     "slug": "hoan-cong-nguyen",
@@ -18859,7 +19423,6 @@
     "name_vi": "Nguyễn Công Hoan"
    }
   ],
-  "reviews": "5(3), 5(4), 5(3)",
   "sub_id": 5177,
   "author_links": [
    {
@@ -18924,6 +19487,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 5(4), 3(4), 3(4)",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -18931,7 +19495,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "5(4), 5(4), 3(4), 3(4)",
   "sub_id": 7311,
   "author_links": [
    {
@@ -18980,6 +19543,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(4), 3(5), 3(4)",
   "professors": [
    {
     "slug": "ngoc-hoang-luong",
@@ -18992,7 +19556,6 @@
     "name_vi": "Phan Minh Quân"
    }
   ],
-  "reviews": "3(4), 3(5), 3(4)",
   "sub_id": 2448,
   "author_links": [
    {
@@ -19025,6 +19588,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(4), 3(4), 3(4), 3(5)",
   "professors": [
    {
     "slug": "cuong-pham",
@@ -19037,7 +19601,6 @@
     "name_vi": "Trần Tiến Công"
    }
   ],
-  "reviews": "3(4), 3(4), 3(4), 3(5)",
   "sub_id": 4939,
   "author_links": [
    {
@@ -19082,6 +19645,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-pham",
@@ -19094,7 +19658,6 @@
     "name_vi": "Trần Tiến Công"
    }
   ],
-  "reviews": "",
   "sub_id": 3484,
   "author_links": [
    {
@@ -19131,6 +19694,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -19138,7 +19702,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -19183,6 +19746,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-pham",
@@ -19190,7 +19754,6 @@
     "name_vi": "Phạm Văn Cường"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -19235,6 +19798,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "tho-quan",
@@ -19242,7 +19806,6 @@
     "name_vi": "Quản Thành Thơ"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -19283,6 +19846,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "minh-triet-tran",
@@ -19295,7 +19859,6 @@
     "name_vi": "Lê Trung Nghĩa"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -19344,6 +19907,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -19351,7 +19915,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -19396,6 +19959,7 @@
   "workshop": "Findings",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -19403,7 +19967,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": 5335,
   "author_links": [
    {
@@ -19448,6 +20011,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "duc-trong-le",
@@ -19455,7 +20019,6 @@
     "name_vi": "Lê Đức Trọng"
    }
   ],
-  "reviews": "",
   "sub_id": 5074,
   "author_links": [
    {
@@ -19500,6 +20063,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "thanh-binh-nguyen",
@@ -19507,7 +20071,6 @@
     "name_vi": "Nguyễn Thanh Bình"
    }
   ],
-  "reviews": "",
   "sub_id": 1522,
   "author_links": [
    {
@@ -19572,6 +20135,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -19579,7 +20143,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "",
   "sub_id": 1830,
   "author_links": [
    {
@@ -19620,6 +20183,7 @@
   "workshop": "Findings",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "nam-le-hai",
@@ -19627,7 +20191,6 @@
     "name_vi": "Lê Hải Nam"
    }
   ],
-  "reviews": "",
   "sub_id": 3799,
   "author_links": [
    {
@@ -19680,6 +20243,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(3), 6(4), 8(4), 8(4), 7(4)",
   "professors": [
    {
     "slug": "thanh-binh-nguyen",
@@ -19687,7 +20251,6 @@
     "name_vi": "Nguyễn Thanh Bình"
    }
   ],
-  "reviews": "6(3), 6(4), 8(4), 8(4), 7(4)",
   "sub_id": 12250,
   "author_links": [
    {
@@ -19760,6 +20323,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(4), 6(5), 6(3), 6(4), 6(4)",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -19767,7 +20331,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "5(4), 6(5), 6(3), 6(4), 6(4)",
   "sub_id": 11222,
   "author_links": [
    {
@@ -19820,6 +20383,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "7(3), 6(4), 4(4), 4(5)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -19827,7 +20391,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "7(3), 6(4), 4(4), 4(5)",
   "sub_id": 12149,
   "author_links": [
    {
@@ -19872,6 +20435,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -19879,7 +20443,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -19916,6 +20479,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "canh-v-pham",
@@ -19923,7 +20487,6 @@
     "name_vi": "Phạm Văn Cảnh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -19964,6 +20527,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "cuong-pham",
@@ -19971,7 +20535,6 @@
     "name_vi": "Phạm Văn Cường"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -20020,6 +20583,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "trung-thanh-ngo",
@@ -20027,7 +20591,6 @@
     "name_vi": "Ngô Thành Trung"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -20064,6 +20627,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "8(3), 5(4), 6(4), 6(4)",
   "professors": [
    {
     "slug": "man-ngo",
@@ -20071,7 +20635,6 @@
     "name_vi": "Ngô Minh Mẫn"
    }
   ],
-  "reviews": "8(3), 5(4), 6(4), 6(4)",
   "sub_id": 2658,
   "author_links": [
    {
@@ -20112,6 +20675,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "5(2), 3(4), 5(3), 3(3)",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -20119,7 +20683,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "5(2), 3(4), 5(3), 3(3)",
   "sub_id": 3640,
   "author_links": [
    {
@@ -20164,6 +20727,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(3), 3(5), 3(4), 3(4)",
   "professors": [
    {
     "slug": "minh-n-h-nguyen",
@@ -20171,7 +20735,6 @@
     "name_vi": "Nguyễn Ngọc Hoàng Minh"
    }
   ],
-  "reviews": "3(3), 3(5), 3(4), 3(4)",
   "sub_id": 4233,
   "author_links": [
    {
@@ -20208,6 +20771,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -20215,7 +20779,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -20256,6 +20819,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -20263,7 +20827,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -20304,6 +20867,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -20311,7 +20875,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -20356,6 +20919,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "7(2), 5(5), 6(4), 4(3)",
   "professors": [
    {
     "slug": "cuong-pham",
@@ -20363,7 +20927,6 @@
     "name_vi": "Phạm Văn Cường"
    }
   ],
-  "reviews": "7(2), 5(5), 6(4), 4(3)",
   "sub_id": 7688,
   "author_links": [
    {
@@ -20408,6 +20971,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(5), 6(4), 6(4), 5(4)",
   "professors": [
    {
     "slug": "man-ngo",
@@ -20415,7 +20979,6 @@
     "name_vi": "Ngô Minh Mẫn"
    }
   ],
-  "reviews": "3(5), 6(4), 6(4), 5(4)",
   "sub_id": 3737,
   "author_links": [
    {
@@ -20456,6 +21019,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(4), 5(3), 4(4), 5(5)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -20463,7 +21027,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "6(4), 5(3), 4(4), 5(5)",
   "sub_id": 12086,
   "author_links": [
    {
@@ -20500,6 +21063,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -20507,7 +21071,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -20564,6 +21127,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "dinh-cuong-hoang",
@@ -20571,7 +21135,6 @@
     "name_vi": "Hoàng Đình Cường"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -20608,6 +21171,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "8(4), 5(5), 8(4), 6(3), 6(4)",
   "professors": [
    {
     "slug": "dung-d-le",
@@ -20615,7 +21179,6 @@
     "name_vi": "Lê Duy Dũng"
    }
   ],
-  "reviews": "8(4), 5(5), 8(4), 6(3), 6(4)",
   "sub_id": 2446,
   "author_links": [
    {
@@ -20672,6 +21235,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "6(3), 8(3), 5(4), 3(4)",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -20679,7 +21243,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "6(3), 8(3), 5(4), 3(4)",
   "sub_id": 3202,
   "author_links": [
    {
@@ -20712,6 +21275,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(4), 3(5), 3(4), 3(4)",
   "professors": [
    {
     "slug": "khoa-d-doan",
@@ -20719,7 +21283,6 @@
     "name_vi": "Đoàn Đăng Khoa"
    }
   ],
-  "reviews": "3(4), 3(5), 3(4), 3(4)",
   "sub_id": 3711,
   "author_links": [
    {
@@ -20768,6 +21331,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(4), 3(3), 3(4)",
   "professors": [
    {
     "slug": "hieu-trung-thai",
@@ -20775,7 +21339,6 @@
     "name_vi": "Thái Trung Hiếu"
    }
   ],
-  "reviews": "3(4), 3(3), 3(4)",
   "sub_id": 4503,
   "author_links": [
    {
@@ -20820,6 +21383,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "1(4), 3(4), 1(4), 3(5), 5(3)",
   "professors": [
    {
     "slug": "nghia-duong-tan",
@@ -20827,7 +21391,6 @@
     "name_vi": "Dương Tấn Nghĩa"
    }
   ],
-  "reviews": "1(4), 3(4), 1(4), 3(5), 5(3)",
   "sub_id": 2881,
   "author_links": [
    {
@@ -20880,6 +21443,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "man-ngo",
@@ -20887,7 +21451,6 @@
     "name_vi": "Ngô Minh Mẫn"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -20936,6 +21499,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "tho-quan",
@@ -20943,7 +21507,6 @@
     "name_vi": "Quản Thành Thơ"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -20980,6 +21543,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "ngo-van-linh",
@@ -20987,7 +21551,6 @@
     "name_vi": "Ngô Văn Linh"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -21028,6 +21591,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "7(4), 6(3), 5(5), 5(4)",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -21035,7 +21599,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "7(4), 6(3), 5(5), 5(4)",
   "sub_id": 7786,
   "author_links": [
    {
@@ -21084,6 +21647,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "tho-quan",
@@ -21091,7 +21655,6 @@
     "name_vi": "Quản Thành Thơ"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -21132,6 +21695,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "minh-triet-tran",
@@ -21144,7 +21708,6 @@
     "name_vi": "Ngô Đức Thành"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -21197,6 +21760,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "minh-triet-tran",
@@ -21204,7 +21768,6 @@
     "name_vi": "Trần Minh Triết"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -21257,6 +21820,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "3(2), 4(4), 3(4), 4(4)",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -21264,7 +21828,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "3(2), 4(4), 3(4), 4(4)",
   "sub_id": 1029,
   "author_links": [
    {
@@ -21297,6 +21860,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "duc-trong-le",
@@ -21304,7 +21868,6 @@
     "name_vi": "Lê Đức Trọng"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -21341,6 +21904,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "than-quang-khoat",
@@ -21348,7 +21912,6 @@
     "name_vi": "Thân Quang Khoát"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {
@@ -21405,6 +21968,7 @@
   "workshop": "",
   "potential": false,
   "decided": false,
+  "reviews": "",
   "professors": [
    {
     "slug": "trung-thanh-nguyen",
@@ -21412,7 +21976,6 @@
     "name_vi": "Nguyễn Trung Thành"
    }
   ],
-  "reviews": "",
   "sub_id": "",
   "author_links": [
    {

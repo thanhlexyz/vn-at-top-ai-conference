@@ -12,6 +12,7 @@ RAW = OPENREVIEW_RAW / "guests"
 OUT = FRONTEND / "data" / "guests.json"
 MAX_LEADS = 25
 UNDER_REVIEW = WORK / "under_review.json"
+HAND = WORK / "guest_papers.json"
 
 
 def split(text):
@@ -122,6 +123,14 @@ def records_of(g, acc):
                      "authors": [a["name"] for a in official["authors"]] if official else row["authors"],
                      "unofficial": not official,
                      "match": f"named on {row['label']} (an entry of {row['owner']})" + ("" if official else "; not in the official list yet")})
+    for row in json.loads(HAND.read_text(encoding="utf-8")) if HAND.exists() else []:
+        key = (row["venue"], row["year"], norm_title(row["title"]))
+        if g["slug"] not in row["slugs"] or key in have:
+            continue
+        have.add(key)
+        recs.append({"venue": row["venue"], "year": row["year"], "track": "main", "title": row["title"],
+                     "status": row["status"], "pres": row.get("pres", ""), "url": row["url"], "authors": row["authors"],
+                     "unofficial": True, "match": f"named on {row['source']} (their own page), decision public on OpenReview"})
     review = json.loads(UNDER_REVIEW.read_text(encoding="utf-8")) if UNDER_REVIEW.exists() else {}
     for p in review.get("papers", []) + review.get("outside", []):
         key = ("iclr", review["year"], norm_title(p["title"]))

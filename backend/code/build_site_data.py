@@ -741,13 +741,12 @@ def page_entry(r, people=None):
          "authors": ", ".join(r["authors"]), "match": r["match"], "note": r.get("note", ""),
          "reason": r.get("reason", ""), "later": r.get("later", ""), "unofficial": bool(r.get("unofficial")),
          "workshop": r.get("workshop", ""), "_authors": list(r["authors"]), "potential": bool(r.get("potential")), "decided": bool(r.get("decided"))}
+    u = under_review_entry(r["url"])
+    e["reviews"] = review_scores(r["url"]) or ", ".join(f"{a}({b})" for a, b in (u or {}).get("reviews") or [])
     if people is not None:
         e["professors"] = people
-        e["reviews"] = review_scores(r["url"])
         e["sub_id"] = submission_id(r["url"])
-        u = under_review_entry(r["url"])
         if u:
-            e["reviews"] = e["reviews"] or ", ".join(f"{a}({b})" for a, b in u.get("reviews") or [])
             e["sub_id"] = e["sub_id"] or u.get("number") or ""
             e["chance"], e["chance_text"], e["ai"] = u.get("chance"), u.get("chance_text"), u.get("ai")
             e["forum"] = u["forum"]
@@ -938,6 +937,22 @@ VENUE_CHART_TEXT = {
 ACCEPT_SCORE = 2.6
 
 
+def merge_hand():
+    path, hand = WORK / "under_review.json", WORK / "iclr27_hand.json"
+    if not path.exists() or not hand.exists():
+        return
+    data = json.loads(path.read_text(encoding="utf-8"))
+    by_number = {str(p.get("number")): p for p in data["papers"]}
+    for h in json.loads(hand.read_text(encoding="utf-8")):
+        if str(h["number"]) in by_number:
+            by_number[str(h["number"])].update(h)
+        else:
+            data["papers"].append(h)
+    moved = {p.get("forum") for p in data["papers"]}
+    data["outside"] = [p for p in data.get("outside", []) if p["forum"] not in moved]
+    write_json(path, data)
+
+
 def known_decisions():
     path = WORK / "iclr27_decisions_check.json"
     return {d["forum"]: d["decision"] for d in json.loads(path.read_text(encoding="utf-8"))} if path.exists() else {}
@@ -1006,8 +1021,8 @@ def potential_records(person):
                         "status": "accepted" if accepted else "rejected", "note": "", "pres": "", "url": f"https://openreview.net/forum?id={p['forum']}",
                         "authors": authors, "people": [{"name": a, "aff": ""} for a in authors], "self": None, "topic": "",
                         "unofficial": False, "potential": True, "decided": True,
-                        "match": f"ICLR decision: {decision} (public on OpenReview); authors from the public preprint "
-                                 f"{p['preprint']}, OpenReview has not shown them yet"})
+                        "match": f"ICLR decision: {decision} (public on OpenReview); authors from "
+                                 f"{p.get('source') or 'the public preprint ' + p['preprint']}, OpenReview has not shown them yet"})
             continue
         n = len(p.get("authors") or []) or 1
         tag = hashlib.sha1(p["forum"].encode()).hexdigest()[:6]
@@ -1289,6 +1304,7 @@ def international_graph(authors, by_slug):
 
 
 def main():
+    merge_hand()
     roster = load_roster()
     approved = [p for p in roster if p["approved"] == "yes"]
     coverage = json.loads((WORK / "coverage.json").read_text(encoding="utf-8"))
