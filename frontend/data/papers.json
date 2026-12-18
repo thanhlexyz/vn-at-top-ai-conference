@@ -1379,6 +1379,76 @@
   "year": 2027,
   "venue": "iclr",
   "venue_name": "ICLR",
+  "title": "CoReD: Council-Weighted Reasoning Distillation",
+  "ai_key": "iclr-2027-coredcouncilweightedreasoningdistillatio",
+  "url": "https://openreview.net/forum?id=cI6onCjn6o",
+  "status": "accepted",
+  "status_label": "accepted",
+  "pres": "",
+  "authors": "Linh Duyen Truong, Dung Vo Huu Tri, Son Dang Thai, Linh Ngo Van, Dinh Viet Sang, Thien Huu Nguyen, Trung Le",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from the DreamAI team's announcement (2026-12-18), OpenReview has not shown them yet",
+  "note": "",
+  "reason": "",
+  "later": "",
+  "unofficial": false,
+  "workshop": "",
+  "potential": true,
+  "decided": true,
+  "spotlight_mean": null,
+  "reviews": "3(3), 3(3), 3(3)",
+  "professors": [
+   {
+    "slug": "ngo-van-linh",
+    "name": "Ngo Van Linh",
+    "name_vi": "Ngô Văn Linh"
+   },
+   {
+    "slug": "dinh-viet-sang",
+    "name": "Dinh Viet Sang",
+    "name_vi": "Đinh Viết Sang"
+   }
+  ],
+  "sub_id": "26021",
+  "chance": null,
+  "chance_text": null,
+  "ai": null,
+  "forum": "cI6onCjn6o",
+  "author_links": [
+   {
+    "name": "Linh Duyen Truong",
+    "slug": ""
+   },
+   {
+    "name": "Dung Vo Huu Tri",
+    "slug": ""
+   },
+   {
+    "name": "Son Dang Thai",
+    "slug": ""
+   },
+   {
+    "name": "Linh Ngo Van",
+    "slug": "ngo-van-linh"
+   },
+   {
+    "name": "Dinh Viet Sang",
+    "slug": "dinh-viet-sang"
+   },
+   {
+    "name": "Thien Huu Nguyen",
+    "slug": ""
+   },
+   {
+    "name": "Trung Le",
+    "slug": ""
+   }
+  ],
+  "id": "iclr2027-cored-council-weighted-reasoning-distillation"
+ },
+ {
+  "year": 2027,
+  "venue": "iclr",
+  "venue_name": "ICLR",
   "title": "The Decision Value of Perception Compute",
   "ai_key": "iclr-2027-thedecisionvalueofperceptioncompute",
   "url": "https://openreview.net/forum?id=l9QJO8BIoE",
@@ -1535,6 +1605,133 @@
    }
   ],
   "id": "iclr2027-finite-structural-queries-for-asymptotically-optimal-matroid"
+ },
+ {
+  "year": 2027,
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "title": "CONTRA-KD: Continuous Trajectory Alignment for Knowledge Distillation",
+  "ai_key": "iclr-2027-contrakdcontinuoustrajectoryalignmentfor",
+  "url": "https://openreview.net/forum?id=eVSsYh5zKy",
+  "status": "accepted",
+  "status_label": "accepted",
+  "pres": "",
+  "authors": "Dat Dao, Bach Phan, Linh Ngo Van, Duc Anh Nguyen, Thanh Hong Nguyen",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from the DreamAI team's announcement (2026-12-18), OpenReview has not shown them yet",
+  "note": "",
+  "reason": "",
+  "later": "",
+  "unofficial": false,
+  "workshop": "",
+  "potential": true,
+  "decided": true,
+  "spotlight_mean": null,
+  "reviews": "3(2), 3(2), 3(3), 3(2)",
+  "professors": [
+   {
+    "slug": "ngo-van-linh",
+    "name": "Ngo Van Linh",
+    "name_vi": "Ngô Văn Linh"
+   }
+  ],
+  "sub_id": "19254",
+  "chance": null,
+  "chance_text": null,
+  "ai": null,
+  "forum": "eVSsYh5zKy",
+  "author_links": [
+   {
+    "name": "Dat Dao",
+    "slug": ""
+   },
+   {
+    "name": "Bach Phan",
+    "slug": ""
+   },
+   {
+    "name": "Linh Ngo Van",
+    "slug": "ngo-van-linh"
+   },
+   {
+    "name": "Duc Anh Nguyen",
+    "slug": ""
+   },
+   {
+    "name": "Thanh Hong Nguyen",
+    "slug": ""
+   }
+  ],
+  "id": "iclr2027-contra-kd-continuous-trajectory-alignment-for-knowledge-dist"
+ },
+ {
+  "year": 2027,
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "title": "Neighbor Co-Occurrence Alone Should Not Define Supervision in Embedding Distillation",
+  "ai_key": "iclr-2027-neighborcooccurrencealoneshouldnotdefine",
+  "url": "https://openreview.net/forum?id=qpM6Z8yK7du",
+  "status": "accepted",
+  "status_label": "accepted",
+  "pres": "",
+  "authors": "Pham Khanh Chi, Dung Nguyen Quang, An Nguyen Phu, Linh Ngo Van, Ngoc-Thanh Dinh, Thien Huu Nguyen, Trung Le",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from the DreamAI team's announcement (2026-12-18), OpenReview has not shown them yet",
+  "note": "",
+  "reason": "",
+  "later": "",
+  "unofficial": false,
+  "workshop": "",
+  "potential": true,
+  "decided": true,
+  "spotlight_mean": null,
+  "reviews": "3(3), 2(3), 3(4)",
+  "professors": [
+   {
+    "slug": "ngo-van-linh",
+    "name": "Ngo Van Linh",
+    "name_vi": "Ngô Văn Linh"
+   },
+   {
+    "slug": "ngoc-thanh-dinh",
+    "name": "Ngoc-Thanh Dinh",
+    "name_vi": "Đinh Ngọc Thạnh"
+   }
+  ],
+  "sub_id": "13161",
+  "chance": null,
+  "chance_text": null,
+  "ai": null,
+  "forum": "qpM6Z8yK7du",
+  "author_links": [
+   {
+    "name": "Pham Khanh Chi",
+    "slug": ""
+   },
+   {
+    "name": "Dung Nguyen Quang",
+    "slug": ""
+   },
+   {
+    "name": "An Nguyen Phu",
+    "slug": ""
+   },
+   {
+    "name": "Linh Ngo Van",
+    "slug": "ngo-van-linh"
+   },
+   {
+    "name": "Ngoc-Thanh Dinh",
+    "slug": "ngoc-thanh-dinh"
+   },
+   {
+    "name": "Thien Huu Nguyen",
+    "slug": ""
+   },
+   {
+    "name": "Trung Le",
+    "slug": ""
+   }
+  ],
+  "id": "iclr2027-neighbor-co-occurrence-alone-should-not-define-supervision-i"
  },
  {
   "year": 2027,
@@ -1770,6 +1967,76 @@
    }
   ],
   "id": "iclr2027-faithful-rules-are-not-enough-boolean-surrogates-for-deep-rl"
+ },
+ {
+  "year": 2027,
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "title": "Protecting Continual Reasoning with Depth-Informed Trust Regions",
+  "ai_key": "iclr-2027-protectingcontinualreasoningwithdepthinf",
+  "url": "https://openreview.net/forum?id=bqtNrg9OWy",
+  "status": "accepted",
+  "status_label": "accepted",
+  "pres": "",
+  "authors": "Minh Chu Xuan, Binh Anh Nguyen, Linh Ngo Van, Tuc Nguyen, Ngoc-Thanh Dinh, Thien Huu Nguyen, Trung Le",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from the DreamAI team's announcement (2026-12-18), OpenReview has not shown them yet",
+  "note": "",
+  "reason": "",
+  "later": "",
+  "unofficial": false,
+  "workshop": "",
+  "potential": true,
+  "decided": true,
+  "spotlight_mean": null,
+  "reviews": "2(2), 3(2), 3(3)",
+  "professors": [
+   {
+    "slug": "ngo-van-linh",
+    "name": "Ngo Van Linh",
+    "name_vi": "Ngô Văn Linh"
+   },
+   {
+    "slug": "ngoc-thanh-dinh",
+    "name": "Ngoc-Thanh Dinh",
+    "name_vi": "Đinh Ngọc Thạnh"
+   }
+  ],
+  "sub_id": "15312",
+  "chance": null,
+  "chance_text": null,
+  "ai": null,
+  "forum": "bqtNrg9OWy",
+  "author_links": [
+   {
+    "name": "Minh Chu Xuan",
+    "slug": ""
+   },
+   {
+    "name": "Binh Anh Nguyen",
+    "slug": ""
+   },
+   {
+    "name": "Linh Ngo Van",
+    "slug": "ngo-van-linh"
+   },
+   {
+    "name": "Tuc Nguyen",
+    "slug": ""
+   },
+   {
+    "name": "Ngoc-Thanh Dinh",
+    "slug": "ngoc-thanh-dinh"
+   },
+   {
+    "name": "Thien Huu Nguyen",
+    "slug": ""
+   },
+   {
+    "name": "Trung Le",
+    "slug": ""
+   }
+  ],
+  "id": "iclr2027-protecting-continual-reasoning-with-depth-informed-trust-reg"
  },
  {
   "year": 2027,
