@@ -16,7 +16,6 @@
 <noscript><style>#professors-iclr tr.more-row { display: table-row ; }</style></noscript>
 {{- end }}
 </div>
-<p class="note">{{ T "scope_note" (dict "Year" $meta.last_year) }}</p>
 {{ partial "award-table.html" (dict "rows" (sort (where $ip "awards.any" "gt" 0) "awards.order") "id" "award-table-iclr") }}
 {{- with hugo.Data.overview_iclr }}
 <div class="fig-row">
