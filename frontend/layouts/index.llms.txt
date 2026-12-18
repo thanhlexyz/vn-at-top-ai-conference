@@ -1,0 +1,13 @@
+# {{ site.Title }}
+
+> {{ site.Params.description }}
+
+Site: {{ site.Home.Permalink }} · Papers: {{ absLangURL "papers/" }} · Conferences: {{ absLangURL "conferences/" }} · Universities: {{ absLangURL "universities/" }} · About: {{ absLangURL "about/" }} · Sitemap: {{ "sitemap.xml" | absURL }}
+
+Scores follow CSRankings: each accepted paper adds 1 divided by its number of authors. Updated {{ now.UTC.Format "2006-01-02" }}.
+
+## Professors by score
+
+{{ range $i, $p := sort hugo.Data.professors "score" "desc" -}}
+{{ add $i 1 }}. [{{ $p.name }}]({{ absLangURL (printf "professors/%s/" $p.slug) }}), {{ $p.institution }}: score {{ printf "%.2f" (float $p.score) }}, {{ $p.accepted }} accepted papers
+{{ end }}

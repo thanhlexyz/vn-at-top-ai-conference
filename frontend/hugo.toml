@@ -4,6 +4,14 @@ defaultContentLanguageInSubdir = false
 title = 'Vietnam AIRankings'
 disableKinds = ['taxonomy', 'term', 'rss']
 
+[outputFormats.llms]
+  mediaType = 'text/plain'
+  baseName = 'llms'
+  isPlainText = true
+  notAlternative = true
+[outputs]
+  home = ['html', 'llms']
+
 [params]
   description = 'Papers of professors and lecturers in Vietnam at thirteen top AI and robotics conferences (AAAI, IJCAI, ICLR, NeurIPS, ICML, CVPR, ICCV, ECCV, ACL, EMNLP, ICRA, IROS, RSS) since 2020, ranked by CSRankings score.'
   showNonAcceptedTitles = true

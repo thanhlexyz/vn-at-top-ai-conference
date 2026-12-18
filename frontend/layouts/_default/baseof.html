@@ -30,7 +30,7 @@
 	<meta name="google-site-verification" content="{{ . }}">
 	{{- end }}{{ end }}
 	{{- partial "jsonld.html" . }}
-	<meta name="robots" content="{{ if site.Params.local }}noindex, nofollow{{ else }}index, follow{{ end }}">
+	<meta name="robots" content="{{ if site.Params.local }}noindex, nofollow{{ else }}index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1{{ end }}">
 	{{- range .AllTranslations }}
 	<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
 	{{- end }}
