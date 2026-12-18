@@ -21,8 +21,10 @@
 {{- with hugo.Data.overview_iclr }}
 <div class="fig-row">
 <figure>
-<div class="fill">{{ index . (cond (eq site.Language.Lang "vi") "pie_vi" "pie") | safeHTML }}</div>
-<figcaption>{{ T "home_fig1_iclr" (dict "Year" $meta.last_year) }}</figcaption>
+<div data-iclr-fig="recent"><div class="fill">{{ index . (printf "pie%s" (cond (eq site.Language.Lang "vi") "_vi" "")) | safeHTML }}</div>
+<figcaption>{{ T "home_fig1_iclr" (dict "Year" $meta.last_year) }}</figcaption></div>
+<div data-iclr-fig="total" hidden><div class="fill">{{ index . (printf "pie_all%s" (cond (eq site.Language.Lang "vi") "_vi" "")) | safeHTML }}</div>
+<figcaption>{{ T "home_fig1_iclr_all" (dict "Year" $meta.last_year) }}</figcaption></div>
 </figure>
 <figure>
 {{ index . (cond (eq site.Language.Lang "vi") "stack_vi" "stack") | safeHTML }}
@@ -31,12 +33,16 @@
 </div>
 <div class="fig-row">
 <figure>
-{{ index . (cond (eq site.Language.Lang "vi") "cdf_vi" "cdf") | safeHTML }}
-<figcaption>{{ T "home_fig3_iclr" (dict "Short" (substr (string $meta.last_year) 2)) }}</figcaption>
+<div data-iclr-fig="recent">{{ index . (printf "cdf%s" (cond (eq site.Language.Lang "vi") "_vi" "")) | safeHTML }}
+<figcaption>{{ T "home_fig3_iclr" (dict "Short" (substr (string $meta.last_year) 2)) }}</figcaption></div>
+<div data-iclr-fig="total" hidden>{{ index . (printf "cdf_all%s" (cond (eq site.Language.Lang "vi") "_vi" "")) | safeHTML }}
+<figcaption>{{ T "home_fig3_iclr_all" (dict "Year" $meta.last_year) }}</figcaption></div>
 </figure>
 <figure>
-{{ index . (cond (eq site.Language.Lang "vi") "hist_vi" "hist") | safeHTML }}
-<figcaption>{{ T "home_fig4_iclr" (dict "Year" $meta.last_year "N" (len (where $ip "recent.avg_review" "ne" nil))) }}</figcaption>
+<div data-iclr-fig="recent">{{ index . (printf "hist%s" (cond (eq site.Language.Lang "vi") "_vi" "")) | safeHTML }}
+<figcaption>{{ T "home_fig4_iclr" }}</figcaption></div>
+<div data-iclr-fig="total" hidden>{{ index . (printf "hist_all%s" (cond (eq site.Language.Lang "vi") "_vi" "")) | safeHTML }}
+<figcaption>{{ T "home_fig4_iclr_all" (dict "Year" $meta.last_year) }}</figcaption></div>
 </figure>
 </div>
 {{- end }}

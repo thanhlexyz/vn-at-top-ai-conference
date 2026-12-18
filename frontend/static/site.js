@@ -222,6 +222,7 @@
 			var recent = table.classList.toggle("recent");
 			button.setAttribute("aria-pressed", recent ? "true" : "false");
 			flip(button, "html", "data-alt");
+			if (table.id === "professors-iclr") document.querySelectorAll("[data-iclr-fig]").forEach(function (fig) { fig.hidden = (fig.getAttribute("data-iclr-fig") === "recent") !== recent; });
 			flip(button, "title", "data-alt-title");
 			table.querySelectorAll("td[data-alt]").forEach(function (td) {
 				flip(td, "html", "data-alt");

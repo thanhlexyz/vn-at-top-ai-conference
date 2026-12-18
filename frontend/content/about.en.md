@@ -10,7 +10,7 @@ In computer science, peer-reviewed flagship conferences are the primary conferen
 ## Scope & Data Collection
 
 ### Tracked Conferences
-We track thirteen flagship conferences from 2020 onward, grouped into five subfields following [CSRankings](https://csrankings.org/): **AI** (AAAI, IJCAI), **ML** (ICLR, NeurIPS, ICML), **CV** (CVPR, ICCV in odd years, ECCV in even years), **NLP** (ACL, EMNLP), and **RB**, robotics (ICRA, IROS, RSS).
+We track thirteen flagship conferences from 2020 onward, grouped into five subfields following [CSRankings](https://csrankings.org/): **AI** (AAAI, IJCAI), **ML** (ICLR, NeurIPS, ICML), **CV** (CVPR, ICCV in odd years, ECCV in even years), **NLP** (ACL, EMNLP), and **Rob**, robotics (ICRA, IROS, RSS).
 
 Only full-length Main Track papers (Long Papers) are counted. Short papers, workshops, position papers, Datasets & Benchmarks tracks, journal tracks, blog posts, and Tiny Papers are excluded from the main counts and listed separately under "Not main track" on profile pages. Papers accepted to *Findings* are counted alongside main-track rejections and listed with workshop papers. For ICRA and IROS, the counted papers are those in the conference proceedings, as CSRankings counts them. Journal papers presented at these conferences (for example, RA-L papers) are not counted.
 

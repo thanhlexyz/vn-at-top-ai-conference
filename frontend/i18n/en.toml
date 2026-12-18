@@ -407,7 +407,7 @@ other = "ICLR accepted + 1"
 other = "Professors with accepted papers"
 
 [venue_chart_note]
-other = "Each column is one year: accepted papers, rejections that are public, and the estimated rest; a year still under review shows a projection. Years in grey: the conference was not held, or its list is not published yet."
+other = "Each column is one year: accepted papers, rejections that are public, and the estimated rest. Years in grey: the conference was not held, or its list is not published yet."
 
 [tip_rejected_findings]
 other = "rejections on record even here: papers placed in Findings, and rejections their authors made public"
@@ -699,3 +699,9 @@ other = "avg. review"
 other = "Mean review score over all ICLR {{ .Year }} submissions with reviews (accepted and rejected); a deeper violet means a higher score"
 [home_fig4_iclr]
 other = "Fig. 4. Histogram of average review score per professor."
+[home_fig1_iclr_all]
+other = "Fig. 1. ICLR 2020–{{ .Year }}: accepted papers against rejected and withdrawn papers."
+[home_fig3_iclr_all]
+other = "Fig. 3. Cumulative distribution of ICLR 2020–{{ .Year }} CSRankings scores."
+[home_fig4_iclr_all]
+other = "Fig. 4. Histogram of average review score per professor, ICLR 2020–{{ .Year }} (older scores converted to 1–4)."

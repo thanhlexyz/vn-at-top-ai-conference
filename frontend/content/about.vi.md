@@ -10,7 +10,7 @@ Trong ngành khoa học máy tính, các hội nghị chuyên ngành hàng đầ
 ## Phạm vi và thu thập dữ liệu
 
 ### Hội nghị theo dõi
-Dự án theo dõi 13 hội nghị hàng đầu từ năm 2020, được phân chia thành 5 lĩnh vực theo chuẩn của [CSRankings](https://csrankings.org/): **AI** (AAAI, IJCAI), **ML** (ICLR, NeurIPS, ICML), **CV** (CVPR, ICCV năm lẻ, ECCV năm chẵn), **NLP** (ACL, EMNLP) và **RB**, tức robotics (ICRA, IROS, RSS).
+Dự án theo dõi 13 hội nghị hàng đầu từ năm 2020, được phân chia thành 5 lĩnh vực theo chuẩn của [CSRankings](https://csrankings.org/): **AI** (AAAI, IJCAI), **ML** (ICLR, NeurIPS, ICML), **CV** (CVPR, ICCV năm lẻ, ECCV năm chẵn), **NLP** (ACL, EMNLP) và **Rob**, tức robotics (ICRA, IROS, RSS).
 
 Về loại hình bài báo, hệ thống chỉ thống kê các công trình chính thức dạng Long Papers tại Main Track. Những bài báo ngắn (Short papers), bài workshop, position papers, Datasets & Benchmarks track, journal track, blog posts và Tiny Papers không tính vào số liệu chính mà được thống kê riêng ở mục "Ngoài Main Track". Các bài báo thuộc phân nhánh *Findings* được xếp cùng nhóm với các bài không vào Main Track và hiển thị cùng các bài workshop. Với ICRA và IROS, hệ thống chỉ tính các bài trong kỷ yếu hội nghị, giống cách CSRankings thống kê. Các bài tạp chí được trình bày tại hai hội nghị này (ví dụ bài RA-L) không được tính.
 

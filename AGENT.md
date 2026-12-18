@@ -87,7 +87,7 @@ The local-only pages (Candidates, Not tracked) are drafts, but their data (`cand
 
 - Venues, grouped as CSRankings does (`VENUE_GROUPS` in `common.py`): AI (AAAI, IJCAI), ML (ICLR, NeurIPS, ICML),
   CV (CVPR, ICCV in odd years, ECCV in even years), NLP (ACL, EMNLP; NAACL is not tracked, being CORE rank A and not A*),
-  RB, robotics (ICRA, IROS, RSS; added 2026-11-26 at the maintainer's request); years 2020 on, conference years (IJCAI-PRICAI 2020 met in January 2021 and is 2020). AAAI main
+  Rob, robotics (ICRA, IROS, RSS; added 2026-11-26 at the maintainer's request); years 2020 on, conference years (IJCAI-PRICAI 2020 met in January 2021 and is 2020). AAAI main
   track = the "AAAI Technical Track on ..." sections of ojs.aaai.org issues; IJCAI = the "Main Track" section of
   ijcai.org/proceedings; ACL = the long-paper volumes, never the short-paper ones (no short papers anywhere); the volumes that mix long and short (ACL 2020, EMNLP) cannot be split, so check each counted paper there by its page count in the bib (long papers run 12 pages and more with references); not Findings. The AAAI and IJCAI lists, like ACL and EMNLP,
   print no affiliations: their name matches go through `fetch_affiliations.py` (which also reads the matches waiting
@@ -301,7 +301,7 @@ page after the menu item it names, the others at the end).
 
 The front-page and institution tables are ordered by CSRankings' adjusted count: each accepted paper (official and
 unofficial) is worth 1 / (number of authors) to each listed professor; an institution's score adds up its
-professors' scores in each of the five areas, combined as CSRankings does: the geometric mean over AI, ML, CV, NLP, RB of
+professors' scores in each of the five areas, combined as CSRankings does: the geometric mean over AI, ML, CV, NLP, Rob of
 (area count + 1) (`score_areas` and `score` in `build_site_data.py`).
 The front table marks each professor's rank change (▲n / ▼n; the beginner mark for anyone with no accepted paper
 outside it, i.e. new to the list) against the same ranking

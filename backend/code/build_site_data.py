@@ -980,7 +980,8 @@ def iclr_overview(professors, rows):
             seen.add(k)
             per[e["year"]]["accepted" if e["status"] == "accepted" else "recorded"] += 1
     now = per[LAST_YEAR]
-    out = {"total": now}
+    every = {k: sum(per[y][k] for y in YEARS) for k in ("accepted", "recorded")}
+    out = {"total": now, "all": every}
     for lang, suffix in (("en", ""), ("vi", "_vi")):
         w = CHART_TEXT[lang]
         named = [("acc", w["s_acc"]), ("not", w["s_not"])]
@@ -992,6 +993,11 @@ def iclr_overview(professors, rows):
                                          {"x": w["cdf_x"], "tip": w["cdf_tip"]})
         out["hist" + suffix] = charts.histogram(w["hist_label"], [r["recent"]["avg_review"] for r in rows if r["recent"]["avg_review"] is not None],
                                                 {"x": w["hist_x"], "tip": w["hist_tip"], "median": w["hist_median"]})
+        out["pie_all" + suffix] = charts.pies(w["pie_label_iclr"], [("", [(c, n, every[k]) for (c, n), k in zip(named, ("accepted", "recorded"))])], fit=True)
+        out["cdf_all" + suffix] = charts.cdf(w["cdf_label_iclr"], [r["score"] for r in rows if r["accepted"]],
+                                             {"x": w["cdf_x"], "tip": w["cdf_tip"]})
+        out["hist_all" + suffix] = charts.histogram(w["hist_label"], [r["avg_review"] for r in rows if r["avg_review"] is not None],
+                                                    {"x": w["hist_x"], "tip": w["hist_tip"], "median": w["hist_median"]})
     return out
 
 

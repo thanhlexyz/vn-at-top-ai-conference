@@ -55,13 +55,13 @@
 {{- end }}
 
 {{- with hugo.Data.under_review }}{{ $people := dict }}
-{{- $done := slice }}{{ with hugo.Data.under_review_reviewed }}{{ $done = .reviewed }}{{ end }}
+{{- $done := slice }}{{ with hugo.Data.under_review_reviewed }}{{ $done = .reviewed }}{{ end }}{{ range hugo.Data.professors }}{{ $done = $done | append .name }}{{ end }}
 {{- range (.papers | append .outside) }}{{ $r := . }}{{ range .others }}{{ if not (in $done .name) }}{{ $people = merge $people (dict .name (dict "name" .name "institution" .institution "title" $r.title "forum" $r.forum "mean" $r.mean "likely" (cond (ne $r.decision nil) (cond (eq $r.decision "accepted") "accept" "reject") $r.likely) "decision" $r.decision "or" .openreview)) }}{{ end }}{{ end }}{{ end }}
 {{- with $people }}{{ $order := dict "candidate" 0 "researcher" 1 "other" 2 "student" 3 "abroad" 4 "no profile" 5 }}
 {{- $rows := slice }}{{ range . }}{{ $v := (.or | default dict).verdict | default "no profile" }}{{ $rows = $rows | append (merge . (dict "verdict" $v "rank" (add (mul (index $order $v) 10) (cond (eq .likely "accept") 0 1)))) }}{{ end }}
 {{- $acc := where $rows "likely" "accept" }}
-<li><details open><summary>People in Vietnam on ICLR {{ hugo.Data.under_review.year }} submissions under review who are not on the list ({{ len $rows }}: {{ len $acc }} on a potential accept, {{ len (where $rows "verdict" "candidate") }} possible staff)</summary>
-<p class="note">Authors listed at an institution in Vietnam on a preprint whose title matches a submission under review, judged by their OpenReview profile found by name (a namesake is possible): candidate = lecturer or higher at a university in Vietnam today; abroad = no current post in Vietnam. Students are not candidates.</p>
+<li><details open><summary>People in Vietnam on ICLR {{ hugo.Data.under_review.year }} submissions who are not on the list ({{ len $rows }}: {{ len $acc }} on an accepted paper, {{ len (where $rows "verdict" "candidate") }} possible staff)</summary>
+<p class="note">Authors listed at an institution in Vietnam on a preprint whose title matches an ICLR {{ hugo.Data.under_review.year }} submission, judged by their OpenReview profile found by name (a namesake is possible): candidate = lecturer or higher at a university in Vietnam today; abroad = no current post in Vietnam. Students are not candidates.</p>
 <div class="scroll">
 <table>
 	<thead><tr><th class="l">Name</th><th class="l">Verdict</th><th class="l">Post on OpenReview</th><th class="l">On the preprint</th><th class="l">Submission</th><th>Mean</th><th class="l">Outlook</th></tr></thead>
