@@ -158,7 +158,7 @@
 	<li><span class="tag">ICLR {{ hugo.Data.under_review.year }}</span> {{ with .decision }}<span class="tag {{ . }}">{{ T (printf "status_%s" .) }}</span>{{ else }}<span class="tag under">{{ T "status_under_review" }}</span>{{ end }}
 	{{- if site.Params.local }}
 		{{- if not .decision }}{{ with .likely }} <span class="tag likely-{{ . }}">{{ T (printf "likely_%s" .) }}</span>{{ end }}{{ end }}
-		{{- if and (not .decision) .mean (gt .mean 3.3) }} <span class="tag likely-spotlight">{{ T "likely_spotlight" }}</span> 🎉{{ end }}
+		{{- if and (not .decision) .mean (ge .mean 3.33) }} <span class="tag likely-spotlight">{{ T "likely_spotlight" }}</span> 🎉{{ end }}
 		{{- $u := . }}
 		<a href="https://openreview.net/forum?id={{ .forum }}">{{ .title }}</a> <span class="note">({{ range $n, $r := .reviews }}{{ if $n }}, {{ end }}{{ index $r 0 }}{{ end }}{{ with .ai }}; AI {{ . }}%{{ end }}{{ with .chance_text }}; <a href="https://www.goodpapers.org/iclr?id={{ $u.forum }}">{{ T "chance_inline" . }}</a>{{ end }}; <a href="{{ .preprint }}">{{ T "preprint" }}</a>)</span>
 		{{- with .authors }}<br><span class="authors">{{ range $n, $a := . }}{{ if $n }}, {{ end }}{{ if in $forms $a }}<strong>{{ $a }}</strong>{{ else }}{{ $a }}{{ end }}{{ end }}</span>{{ end }}

@@ -29,9 +29,9 @@
 		<td class="l pin1"><a href="{{ printf "professors/%s/" .slug | relLangURL }}">{{ .name }}</a></td>
 		<td class="l">{{ .institution_short }}</td>
 		{{- end }}
-		<td class="total good">{{ $a.total }}</td>
+		<td class="total good">{{ $a.total }}{{ with $a.spotlight_potential }} <span class="own" title="{{ T "award_tip_potential" . }}">+{{ . }}</span>{{ end }}</td>
 		<td class="aw-o">{{ with $a.oral }}{{ . }}{{ else }}<span class="na">&ndash;</span>{{ end }}</td>
-		<td class="aw-s">{{ with $a.spotlight }}{{ . }}{{ else }}<span class="na">&ndash;</span>{{ end }}</td>
+		<td class="aw-s">{{ if or $a.spotlight $a.spotlight_potential }}{{ $a.spotlight }}{{ else }}<span class="na">&ndash;</span>{{ end }}{{ with $a.spotlight_potential }} <span class="own" title="{{ T "award_tip_potential" . }}">+{{ . }}</span>{{ end }}</td>
 		<td class="aw-h">{{ with $a.highlight }}{{ . }}{{ else }}<span class="na">&ndash;</span>{{ end }}</td>
 	</tr>
 	{{- end }}

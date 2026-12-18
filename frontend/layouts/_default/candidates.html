@@ -74,7 +74,7 @@
 		<td class="l">{{ .institution }}</td>
 		<td class="l"><a href="https://openreview.net/forum?id={{ .forum }}">{{ .title }}</a></td>
 		<td>{{ .mean }}</td>
-		<td class="l">{{ with .decision }}<span class="tag {{ . }}">{{ T (printf "status_%s" .) }}</span>{{ else }}{{ with .likely }}<span class="tag likely-{{ . }}">{{ T (printf "likely_%s" .) }}</span>{{ end }}{{ end }}{{ if and (not .decision) .mean (gt .mean 3.3) }} <span class="tag likely-spotlight">{{ T "likely_spotlight" }}</span> 🎉{{ end }}</td>
+		<td class="l">{{ with .decision }}<span class="tag {{ . }}">{{ T (printf "status_%s" .) }}</span>{{ else }}{{ with .likely }}<span class="tag likely-{{ . }}">{{ T (printf "likely_%s" .) }}</span>{{ end }}{{ end }}{{ if and (not .decision) .mean (ge .mean 3.33) }} <span class="tag likely-spotlight">{{ T "likely_spotlight" }}</span> 🎉{{ end }}</td>
 	</tr>
 	{{- end }}
 	</tbody>

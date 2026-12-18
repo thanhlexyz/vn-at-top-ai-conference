@@ -94,15 +94,16 @@ PRES = ("oral", "spotlight", "highlight")
 def award_counts(papers):
     c = collections.Counter((e.get("pres") or "").lower() for e in papers if e.get("status", "accepted") == "accepted")
     n = {k: c[k] for k in PRES}
-    return {**n, "total": sum(n.values())}
+    guess = sum(1 for e in papers if e.get("spotlight_mean"))
+    return {**n, "total": sum(n.values()), "spotlight_potential": guess, "any": sum(n.values()) + guess}
 
 
 def award_key(a):
-    return a["total"], a["oral"], a["spotlight"], a["highlight"]
+    return a["total"], a["oral"], a["spotlight"], a["highlight"], a.get("spotlight_potential", 0)
 
 
 def award_order(rows):
-    ranked = sorted((x for x in rows if x["awards"]["total"]), key=lambda x: (tuple(-v for v in award_key(x["awards"])), x["name"]))
+    ranked = sorted((x for x in rows if x["awards"].get("any", x["awards"]["total"])), key=lambda x: (tuple(-v for v in award_key(x["awards"])), x["name"]))
     for k, x in enumerate(ranked):
         x["awards"]["order"] = k + 1
     return ranked

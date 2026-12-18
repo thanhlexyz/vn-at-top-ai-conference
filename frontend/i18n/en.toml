@@ -204,7 +204,7 @@ other = "potential acceptance"
 [likely_spotlight]
 other = "potential spotlight"
 [tip_spotlight]
-other = "Mean review score {{ .Mean }}; above 3.3 counts as a potential spotlight"
+other = "Mean review score {{ .Mean }}; 3.33 or more counts as a potential spotlight (our guess, not ICLR's)"
 [cov_sources]
 other = "Sources of the lists:"
 [cols_show]
@@ -667,6 +667,8 @@ other = "No topics yet."
 other = "Oral, spotlight and highlight papers"
 [award_note_guests]
 other = "All years. Guests' accepted main-track papers that the conference chose for an oral, a spotlight or a highlight, from the conference schedules and accepted-paper lists. Rank: the place the guest would take if they alone were added to the {{ .N }} professors, ordered by total, then oral, spotlight and highlight; a tie with a professor takes the professor's place. Guests with none are not listed."
+[award_tip_potential]
+other = "{{ . }} potential spotlight(s) at ICLR 2027: accepted papers with a mean review score of 3.33 or more (our guess, not ICLR's)"
 [award_tip_total]
 other = "Oral, spotlight and highlight papers, all years"
 [award_tip_oral]

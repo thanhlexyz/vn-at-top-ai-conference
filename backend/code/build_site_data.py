@@ -742,6 +742,8 @@ def page_entry(r, people=None):
          "reason": r.get("reason", ""), "later": r.get("later", ""), "unofficial": bool(r.get("unofficial")),
          "workshop": r.get("workshop", ""), "_authors": list(r["authors"]), "potential": bool(r.get("potential")), "decided": bool(r.get("decided"))}
     u = under_review_entry(r["url"])
+    m = review_means(r["url"]) if r["venue"] == "iclr" and r["year"] == LAST_YEAR and r["status"] == "accepted" else None
+    e["spotlight_mean"] = round(m[0], 2) if m and round(m[0], 2) >= SPOTLIGHT_SCORE and not r.get("pres") else None
     e["reviews"] = review_scores(r["url"]) or ", ".join(f"{a}({b})" for a, b in (u or {}).get("reviews") or [])
     if people is not None:
         e["professors"] = people
@@ -935,6 +937,7 @@ VENUE_CHART_TEXT = {
 
 
 ACCEPT_SCORE = 2.6
+SPOTLIGHT_SCORE = 3.33
 
 
 def merge_hand():
