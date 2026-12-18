@@ -12,7 +12,7 @@
 {{ partial "professor-table.html" (dict "rows" $ip "id" "professors-iclr" "avg" true "ent" true "noareas" true "compact" true "podium" true "brief" true) }}
 {{- $imore := len (where $ip "accepted" 0) }}
 {{- if $imore }}
-<p class="table-tools rows-tools"><button type="button" class="more-rows" hidden data-alt-show="{{ T "rows_show" (dict "N" (len (where $ip "recent.accepted" 0))) }}" aria-expanded="false" aria-controls="professors-iclr" data-show="{{ T "rows_show" (dict "N" $imore) }}" data-hide="{{ T "rows_hide" }}">{{ T "rows_show" (dict "N" $imore) }}</button></p>
+<p class="table-tools rows-tools"><button type="button" class="more-rows" hidden data-alt-show="{{ T "rows_show" (dict "N" (len (where (where $ip "recent.accepted" 0) "recent.rejected" "gt" 0))) }}" aria-expanded="false" aria-controls="professors-iclr" data-show="{{ T "rows_show" (dict "N" $imore) }}" data-hide="{{ T "rows_hide" }}">{{ T "rows_show" (dict "N" $imore) }}</button></p>
 <noscript><style>#professors-iclr tr.more-row { display: table-row ; }</style></noscript>
 {{- end }}
 </div>

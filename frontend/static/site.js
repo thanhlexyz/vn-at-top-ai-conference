@@ -67,7 +67,7 @@
 	}
 
 	function hiddenRow(table, tr) {
-		return table.classList.contains("rows-collapsed") && tr.classList.contains("more-row");
+		return (table.classList.contains("rows-collapsed") && tr.classList.contains("more-row")) || (table.classList.contains("recent") && tr.hasAttribute("data-recent-empty"));
 	}
 	function renumber(table) {
 		var k = 0;

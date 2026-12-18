@@ -659,3 +659,4 @@ th.ent { background: rgba(20, 160, 150, 0.55) ; width: 1px ; }
 .hist-count { paint-order: stroke ; stroke: var(--bg) ; stroke-width: 3px ; stroke-linejoin: round ; fill: var(--fg) ; font-size: 12px ; }
 .hist-median-label { fill: var(--fg) ; font-size: 12px ; font-weight: 600 ; }
 table.guests th.grank { background: rgba(217, 130, 43, 0.35) ; }
+table.recent tr[data-recent-empty] { display: none; }

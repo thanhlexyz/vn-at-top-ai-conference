@@ -70,7 +70,7 @@
 	{{- $p := . }}
 	{{- $iclr := .venues.iclr }}
 	{{- $r := .recent }}
-	<tr{{ if and $brief (eq (int .accepted) 0) }} class="more-row"{{ end }}{{ if $brief }} data-alt-more="{{ eq (int $r.accepted) 0 }}"{{ end }}>
+	<tr{{ if and $brief (eq (int .accepted) 0) }} class="more-row"{{ end }}{{ if $brief }} data-alt-more="{{ eq (int $r.accepted) 0 }}"{{ end }}{{ if and $avg (eq (add (int $r.accepted) (int $r.rejected)) 0) }} data-recent-empty{{ end }}>
 		{{- if $rank }}<td class="pin0 rank">{{ if $podium }}<span class="cup"></span>{{ end }}<span class="n">{{ add $n 1 }}</span></td>{{ end }}
 		<td class="l pin1"><a href="{{ printf "professors/%s/" .slug | relLangURL }}">{{ partial "pname.html" . }}</a>
 			{{- if and $brief $marks (gt .score 0.0) }}{{ partial "rank-mark.html" (dict "before" .rank_before "change" .rank_change "cls" "rk-all") }}{{ end }}
