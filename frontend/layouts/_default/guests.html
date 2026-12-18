@@ -5,29 +5,32 @@
 {{- $y := $d.periods.year }}{{ $a := $d.periods.all }}
 <p>
 	Score: each accepted main-track paper at the thirteen venues is worth 1 / (number of authors), as for the professors; <strong>Total</strong> counts since 2020, <strong>Last year</strong> the papers decided since {{ $from }}.
-	Rank: the place the guest would take if they alone were added to the {{ $d.professors }} professors on the site (other guests are not counted), over the same period; a tie with a professor takes the professor's place (top score {{ $a.top }} in total and {{ $y.top }} in the last year; median {{ $a.median }} and {{ $y.median }}); professors' scores include their potential ICLR 2027 and unofficial acceptances.
-	Papers count when they are on the person's OpenReview profile, when they are named on an unofficial acceptance the site records for a professor or on the preprint of an ICLR submission whose reviews average above 2.6 (both marked), when a publication title on that profile is in an official list, or when the paper lists them under their name at an institution from their OpenReview history. Name-only matches are leads, not counted.
+	Rank: the place the guest would take if they alone were added to the {{ $d.professors }} professors on the site (other guests are not counted), over the same period; a tie with a professor takes the professor's place (top score {{ $a.top }} in total and {{ $y.top }} in the last year; median {{ $a.median }} and {{ $y.median }}).
+	Papers count when they are on the person's OpenReview profile, when they are named on an acceptance the site records for a professor, when a publication title on that profile is in an official list, or when the paper lists them under their name at an institution from their OpenReview history. Name-only matches are leads, not counted.
 </p>
 <div class="scroll">
-<table class="guests" id="guests-table">
+<table class="guests" id="guests-table" data-shade>
 	<thead>
 	<tr>
 		<th rowspan="2" class="l">Name</th>
 		<th rowspan="2" class="l">Post</th>
 		<th colspan="5" class="period"><button type="button" class="period-toggle" aria-pressed="false" data-alt="{{ T "th_last_year" }}" data-alt-title="{{ T "tip_period_total" }}" title="{{ T "tip_period_recent" (dict "From" $from) }}">{{ T "th_total" }}</button></th>
 	</tr>
-	<tr><th class="score" data-podium>Score</th><th>Rank among professors</th><th class="good">Accepted</th><th class="l">Venues</th><th class="bad">Not accepted</th></tr>
+	<tr><th class="score" data-podium>Score</th><th class="ent" title="{{ T "tip_entropy" }}">{{ T "th_entropy" }}</th><th class="grank">Rank among professors</th><th class="good">Accepted</th><th class="bad">Rejected</th></tr>
 	</thead>
 	<tbody>
 	{{- range $d.guests }}{{ $t := .periods.all }}{{ $r := .periods.year }}
 	<tr>
 		<td class="l">{{ if .profile_url }}<a href="{{ .profile_url }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}{{ if not .identified }}<br><span class="note">no OpenReview profile identified</span>{{ end }}</td>
 		<td class="l">{{ .post }}</td>
-		<td data-alt="{{ printf "%.2f" $r.score }}">{{ printf "%.2f" $t.score }}</td>
-		<td data-alt="{{ with $r.rank }}{{ . }} / {{ $d.professors }}{{ else }}–{{ end }}">{{ with $t.rank }}{{ . }} / {{ $d.professors }}{{ else }}–{{ end }}</td>
-		<td data-alt="{{ $r.accepted }}{{ with $r.unofficial }}<br><span class=&quot;note&quot;>{{ . }} unofficial</span>{{ end }}">{{ $t.accepted }}{{ with $t.unofficial }}<br><span class="note">{{ . }} unofficial</span>{{ end }}</td>
-		<td class="l" data-alt-class="l" style="white-space: nowrap" data-alt="{{ $r.venues }}">{{ $t.venues }}</td>
-		<td data-alt="{{ $r.not_accepted }}">{{ $t.not_accepted }}</td>
+		<td class="score" data-alt-class="score" data-alt="{{ printf "%.2f" $r.score }}">{{ printf "%.2f" $t.score }}</td>
+		{{- $te := $t.entropy }}{{ $re := $r.entropy }}
+		{{- $ts := cond (ne $te nil) (printf "background: rgba(20, 160, 150, %v)" (cond (ne $te nil) (index (default (dict) $te) "alpha") 0)) "" }}
+		{{- $rs := cond (ne $re nil) (printf "background: rgba(20, 160, 150, %v)" (cond (ne $re nil) (index (default (dict) $re) "alpha") 0)) "" }}
+		<td class="{{ if $te }}ent{{ else }}ent na{{ end }}" style="{{ $ts | safeCSS }}" title="{{ with $te }}{{ T "tip_entropy_cell" (dict "Papers" .papers "Mix" .mix) }}{{ else }}{{ T "tip_entropy_na" }}{{ end }}" data-style="{{ $ts }}" data-alt-style="{{ $rs }}" data-alt-class="{{ if $re }}ent{{ else }}ent na{{ end }}" data-alt-title="{{ with $re }}{{ T "tip_entropy_cell" (dict "Papers" .papers "Mix" .mix) }}{{ else }}{{ T "tip_entropy_na" }}{{ end }}" data-alt="{{ with $re }}{{ printf "%.2f" (float .value) }}{{ else }}&ndash;{{ end }}">{{ with $te }}{{ printf "%.2f" (float .value) }}{{ else }}&ndash;{{ end }}</td>
+		<td class="grank" data-alt-class="grank" data-alt="{{ with $r.rank }}{{ . }} / {{ $d.professors }}{{ else }}–{{ end }}">{{ with $t.rank }}{{ . }} / {{ $d.professors }}{{ else }}–{{ end }}</td>
+		<td class="good" data-alt-class="good" data-alt="{{ $r.accepted }}">{{ $t.accepted }}</td>
+		<td class="bad" data-alt-class="bad" data-alt="{{ $r.not_accepted }}">{{ $t.not_accepted }}</td>
 	</tr>
 	{{- end }}
 	</tbody>
@@ -73,7 +76,7 @@
 	<tbody>
 	{{- range .accepted_papers }}
 	<tr>
-		<td class="l">{{ .venue_name }} {{ .year }}{{ with .pres }} ({{ . }}){{ end }}{{ if and .potential (not .decided) }}<br><span class="note">potential</span>{{ else if .unofficial }}<br><span class="note">unofficial</span>{{ end }}</td>
+		<td class="l">{{ .venue_name }} {{ .year }}{{ with .pres }} ({{ . }}){{ end }}</td>
 		<td class="l">{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}<br><span class="note">{{ .authors }}</span></td>
 		<td>{{ printf "%.2f" .share }}</td>
 		<td class="l"><span class="note">{{ .match }}</span></td>
@@ -86,7 +89,7 @@
 <p>No accepted main-track paper found.</p>
 {{- end }}
 {{- with .not_accepted_papers }}
-<details><summary>Not accepted ({{ len . }})</summary>
+<details><summary>Rejected ({{ len . }})</summary>
 <ul>
 	{{- range . }}
 	<li>{{ .venue_name }} {{ .year }}: {{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }} ({{ .status_label }})</li>

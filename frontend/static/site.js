@@ -184,7 +184,7 @@
 
 	function shade(table) {
 		if (!table.hasAttribute("data-shade")) return;
-		[["score", 1], ["good", 1], ["bad", 1], ["sub", 1], ["rate", 1]].forEach(function (pair) {
+		[["score", 1], ["grank", -1], ["good", 1], ["bad", 1], ["sub", 1], ["rate", 1]].forEach(function (pair) {
 			var cells = Array.prototype.filter.call(table.tBodies[0].querySelectorAll("td." + pair[0]), function (td) {
 				return !td.classList.contains("na") && !td.hasAttribute("data-last") && number(td.textContent.trim()) !== null;
 			});
@@ -255,7 +255,8 @@
 			shade(table);
 			window.dispatchEvent(new Event("resize"));
 		});
-		button.click();
+		if (table.id !== "guests-table") button.click();
+		else shade(table);
 	});
 
 	document.querySelectorAll(".scope-switch").forEach(function (group) {

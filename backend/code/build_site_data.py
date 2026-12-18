@@ -878,6 +878,7 @@ ENTROPY_MIN = 2
 
 
 PAPER_TOPICS = json.loads((JSON_DIR / "paper_topics.json").read_text(encoding="utf-8"))
+EXTRA_TOPICS = {}
 
 
 def paper_topic(r):
@@ -886,7 +887,8 @@ def paper_topic(r):
         k = AREA_TOPIC.get(ICLR_AREAS.get(m.group(1), "").lower().strip())
         if k:
             return k
-    return PAPER_TOPICS.get(f"{r['venue']}{r['year']}-{slugify(r['title'])[:60]}")
+    key = f"{r['venue']}{r['year']}-{slugify(r['title'])[:60]}"
+    return PAPER_TOPICS.get(key) or EXTRA_TOPICS.get(key)
 
 
 def topic_entropy(recs):

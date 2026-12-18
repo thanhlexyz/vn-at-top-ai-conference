@@ -203,6 +203,9 @@ def build(acc=None):
             OUT.unlink()
         return
     import build_site_data as bsd
+    extra = WORK / "guest_topics.json"
+    if extra.exists():
+        bsd.EXTRA_TOPICS.update(json.loads(extra.read_text(encoding="utf-8")))
     if acc is None:
         coverage = json.loads((WORK / "coverage.json").read_text(encoding="utf-8"))
         acc = bsd.Accepted(with_pdf_affiliations(read_jsonl_gz(ACCEPTED), []), coverage)
@@ -224,6 +227,7 @@ def build(acc=None):
                             "not_accepted": sum(1 for r in counted if r["status"] in NOT_ACCEPTED
                                                 and in_period(r["venue"], r["year"], cutoff)),
                             "rank": rank_among(score, prof_scores[key]) if identified else None,
+                            "entropy": bsd.topic_entropy([r for r in counted if in_period(r["venue"], r["year"], cutoff)]),
                             "venues": ", ".join(f"{VENUE_NAME[v]} {n}" for v, n in
                                                 sorted(collections.Counter(r["venue"] for r in mine).items(),
                                                        key=lambda t: VENUE_KEYS.index(t[0])))}
