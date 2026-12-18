@@ -834,29 +834,67 @@ def projection(p):
     return out
 
 
+ICLR_TO_4 = {
+    2020: {1: 1, 3: 2, 6: 3, 8: 3},
+    2021: {1: 1, 2: 1, 3: 2, 4: 2, 5: 2, 6: 3, 7: 3, 8: 3, 9: 4, 10: 4},
+    2022: {1: 1, 3: 2, 5: 2, 6: 3, 8: 3, 10: 4},
+    2023: {1: 1, 3: 2, 5: 2, 6: 3, 8: 3, 10: 4},
+    2024: {1: 1, 3: 2, 5: 2, 6: 3, 8: 3, 10: 4},
+    2025: {1: 1, 3: 2, 5: 2, 6: 3, 8: 3, 10: 4},
+    2026: {0: 1, 2: 2, 4: 2, 6: 3, 8: 3, 10: 4},
+}
+
+
+def iclr_mean4(r):
+    m = re.search(r"openreview\.net/forum\?id=([\w-]+)", r.get("url") or "")
+    review_scores(r.get("url"))
+    pairs = (review_scores.table.get(m.group(1), []) if m else []) or [tuple(x) for x in (under_review_entry(r.get("url")) or {}).get("reviews") or []]
+    if not pairs:
+        return None
+    scale = ICLR_TO_4.get(r["year"])
+    scores = [scale[s] for s, _ in pairs] if scale else [s for s, _ in pairs]
+    return sum(scores) / len(scores)
+
+
+def avg_of(recs):
+    seen, means = set(), []
+    for r in recs:
+        k = r.get("url") or r["title"]
+        if k in seen:
+            continue
+        seen.add(k)
+        m = iclr_mean4(r)
+        if m is not None:
+            means.append(m)
+    v = round(sum(means) / len(means), 2) if means else None
+    return v, charts.violet(v) if v is not None else 0
+
+
 def iclr_view(professors, acc):
+    def exact(recs):
+        won = [r for r in recs if r["status"] == "accepted"]
+        out = recent_totals({**p, "projection": None}, recs)
+        out["rejected_estimated"] = out["rejected"]
+        out["acceptance_rate"] = round(100 * len(won) / len(recs)) if recs else None
+        return out
     rows = []
     for p in professors:
         recs = p.pop("_iclr")
         if not recs:
             continue
+        now = [r for r in recs if r["year"] == LAST_YEAR]
         won = [r for r in recs if r["status"] == "accepted"]
-        entries = [page_entry(r) for r in won]
         row = {k: v for k, v in p.items() if k not in ("accepted_papers", "not_accepted_papers", "excluded_papers",
                                                         "workshop_papers", "collab", "authorship", "projection")}
         row.update(summary(recs, acc, p["vn_since"] or None))
-        row["score"] = round(sum(1 / max(len(r["authors"]), 1) for r in won), 2)
-        row["score_areas"] = {g["name"]: round(sum(1 / max(len(r["authors"]), 1) for r in won if r["venue"] in g["venues"]), 4)
-                              for g in VENUE_GROUPS}
-        row["recent"] = recent_totals({**p, "projection": None}, recs)
-        row["recent"]["rejected_estimated"] = row["recent"]["rejected"]
-        row["recent"]["acceptance_rate"] = round(100 * len(won) / len(recs))
-        row["rejected_estimated"], row["acceptance_rate"] = row["recent"]["rejected_estimated"], row["recent"]["acceptance_rate"]
+        total = exact(recs)
+        row["score"], row["score_areas"] = total["score"], total["score_areas"]
+        row["rejected_estimated"], row["acceptance_rate"] = total["rejected_estimated"], total["acceptance_rate"]
+        row["recent"] = exact(now)
         row["projection"] = {"basis": "own"}
-        row["awards"] = award_counts(entries)
-        means = [m[0] for m in (review_means(r["url"]) for r in recs) if m]
-        row["avg_review"] = round(sum(means) / len(means), 2) if means else None
-        row["avg_alpha"] = charts.violet(row["avg_review"]) if means else 0
+        row["awards"] = award_counts([page_entry(r) for r in won])
+        row["avg_review"], row["avg_alpha"] = avg_of(recs)
+        row["recent"]["avg_review"], row["recent"]["avg_alpha"] = avg_of(now)
         new = p["rank_before"] is None
         row["rank_before"] = row["rank_before_recent"] = None if new else 1
         row["rank_change"] = row["rank_change_recent"] = 0
@@ -950,9 +988,9 @@ def iclr_overview(professors, rows):
         out["stack" + suffix] = charts.stacked_area(
             w["stack_label_iclr"], YEARS, [(c, n, [per[y][k] for y in YEARS]) for (c, n), k in zip(named, ("accepted", "recorded"))],
             short={w["s_not"]: w["short_not"]}, words={"total": w["total"], "incomplete": w["incomplete"]})
-        out["cdf" + suffix] = charts.cdf(w["cdf_label_iclr"], [r["score"] for r in rows if r["accepted"]],
+        out["cdf" + suffix] = charts.cdf(w["cdf_label_iclr"], [r["recent"]["score"] for r in rows if r["recent"]["accepted"]],
                                          {"x": w["cdf_x"], "tip": w["cdf_tip"]})
-        out["hist" + suffix] = charts.histogram(w["hist_label"], [r["avg_review"] for r in rows if r["avg_review"] is not None],
+        out["hist" + suffix] = charts.histogram(w["hist_label"], [r["recent"]["avg_review"] for r in rows if r["recent"]["avg_review"] is not None],
                                                 {"x": w["hist_x"], "tip": w["hist_tip"], "median": w["hist_median"]})
     return out
 
@@ -967,7 +1005,7 @@ CHART_TEXT = {
            "short_not": "recorded", "short_est": "estimated", "total": "total", "incomplete": "list still being completed",
            "cdf_label": "Cumulative distribution of the CSRankings scores of professors with an accepted paper",
            "cdf_x": "CSRankings score", "cdf_tip": "{count} professors ({share}) score {score} or less",
-           "areas_label": "Accepted papers per year in each area (AI, ML, CV, NLP, RB), all listed professors",
+           "areas_label": "Accepted papers per year in each area (AI, ML, CV, NLP, Rob), all listed professors",
            "pie_label_iclr": "Accepted and rejected ICLR papers of this year, all listed professors",
            "stack_label_iclr": "Accepted and rejected ICLR papers per year, all listed professors",
            "cdf_label_iclr": "Cumulative distribution of this year's ICLR scores of professors with an accepted paper",
@@ -982,7 +1020,7 @@ CHART_TEXT = {
            "short_not": "đếm được", "short_est": "ước tính", "total": "tổng", "incomplete": "danh sách còn đang bổ sung",
            "cdf_label": "Phân bố tích luỹ điểm CSRankings của các giảng viên đã có bài được nhận",
            "cdf_x": "Điểm CSRankings", "cdf_tip": "{count} giảng viên ({share}) có điểm từ {score} trở xuống",
-           "areas_label": "Số bài được nhận theo từng năm ở mỗi lĩnh vực (AI, ML, CV, NLP, RB), tính chung các giảng viên",
+           "areas_label": "Số bài được nhận theo từng năm ở mỗi lĩnh vực (AI, ML, CV, NLP, Rob), tính chung các giảng viên",
            "pie_label_iclr": "Bài ICLR năm nay được nhận và bị từ chối, tất cả giảng viên trong danh sách",
            "stack_label_iclr": "Bài ICLR được nhận và bị từ chối theo năm, tất cả giảng viên trong danh sách",
            "cdf_label_iclr": "Phân bố tích luỹ điểm ICLR năm nay của các giảng viên đã có bài được nhận",
@@ -1446,7 +1484,7 @@ def main():
                             for g in VENUE_GROUPS},
             "iclr_complete": complete, "flags": flags, **s, "collab": collaboration(person, counted, workshop), "authorship": authorship(counted, person),
             "_base": rank_keys_without(counted, RANK_BASELINE),
-            "_iclr": [r for r in counted if r["venue"] == "iclr" and r["year"] == LAST_YEAR],
+            "_iclr": [r for r in counted if r["venue"] == "iclr"],
             "accepted_papers": [page_entry(r) for r in sorted(counted, key=paper_order) if r["status"] == "accepted"],
             "not_accepted_papers": [page_entry(r) for r in sorted(counted, key=paper_order)
                                     if r["status"] != "accepted"],

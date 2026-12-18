@@ -129,7 +129,7 @@ VENUE_GROUPS = [{"key": "ai", "name": "AI", "venues": ["aaai", "ijcai"]},
                 {"key": "ml", "name": "ML", "venues": ["iclr", "neurips", "icml"]},
                 {"key": "cv", "name": "CV", "venues": ["cvpr", "iccv", "eccv"]},
                 {"key": "nlp", "name": "NLP", "venues": ["acl", "emnlp"]},
-                {"key": "rb", "name": "RB", "venues": ["icra", "iros", "rss"]}]
+                {"key": "rb", "name": "Rob", "venues": ["icra", "iros", "rss"]}]
 for _g in VENUE_GROUPS:
     _g["names"] = [VENUE_NAME[k] for k in _g["venues"]]
 

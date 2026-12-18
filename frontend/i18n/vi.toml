@@ -73,7 +73,7 @@ other = "đã nộp"
 [th_score]
 other = "điểm CSRankings"
 [tip_score_inst]
-other = "Theo cách CSRankings xếp hạng các trường: điểm hiệu chỉnh của các giảng viên được cộng lại theo từng lĩnh vực (AI, ML, CV, NLP, RB), và điểm là trung bình nhân của (điểm lĩnh vực + 1) trên các lĩnh vực; bảng được xếp theo điểm này"
+other = "Theo cách CSRankings xếp hạng các trường: điểm hiệu chỉnh của các giảng viên được cộng lại theo từng lĩnh vực (AI, ML, CV, NLP, Rob), và điểm là trung bình nhân của (điểm lĩnh vực + 1) trên các lĩnh vực; bảng được xếp theo điểm này"
 [tip_score]
 other = "Mỗi bài được nhận tính 1 / (số tác giả của bài), như CSRankings; bảng được xếp theo điểm này"
 [th_accepted]
@@ -150,7 +150,7 @@ other = "bị từ chối, rút bài hoặc bị loại sơ bộ, nếu công kh
 [home_title]
 other = "Bài báo tại các hội nghị AI hàng đầu của giảng viên ở Việt Nam, {{ .First }}&ndash;{{ .Last }}"
 [inst_score_callout]
-other = "<strong>Cách tính điểm của trường:</strong> Điểm tổng hợp của một trường được tính bằng cách cộng điểm của các giảng viên theo từng lĩnh vực trong 5 lĩnh vực (AI, ML, CV, NLP, RB), sau đó lấy trung bình nhân (geometric mean) của 5 giá trị này (mỗi giá trị cộng thêm 1) theo phương pháp của CSRankings."
+other = "<strong>Cách tính điểm của trường:</strong> Điểm tổng hợp của một trường được tính bằng cách cộng điểm của các giảng viên theo từng lĩnh vực trong 5 lĩnh vực (AI, ML, CV, NLP, Rob), sau đó lấy trung bình nhân (geometric mean) của 5 giá trị này (mỗi giá trị cộng thêm 1) theo phương pháp của CSRankings."
 [rank_was]
 other = "Hạng khi chưa tính các bài mới ở {{ .Base }}: {{ .Rank }}"
 [rank_new]
@@ -678,9 +678,9 @@ other = "Các hội nghị được tính trong bảng xếp hạng"
 [scope_all]
 other = "Tất cả hội nghị"
 [scope_iclr]
-other = "ICLR'{{ .Year }}"
+other = "ICLR"
 [scope_note]
-other = "Chỉ ICLR {{ .Year }}: cùng bảng và cách tính điểm, chỉ tính các bài ở ICLR {{ .Year }}."
+other = "ICLR: cùng bảng và cách tính điểm, chỉ tính các bài ở ICLR. Năm gần nhất là ICLR {{ .Year }}; Tổng là ICLR 2020–{{ .Year }}. Điểm phản biện trung bình ở cột Tổng quy đổi điểm ICLR các năm trước về thang 1–4; bài không có điểm phản biện không được tính."
 [home_fig1_iclr]
 other = "Hình 1. ICLR {{ .Year }}: số bài được nhận so với số bài bị từ chối hoặc rút."
 [home_fig2_iclr]

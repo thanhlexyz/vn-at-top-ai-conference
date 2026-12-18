@@ -228,6 +228,11 @@
 				flip(td, "class", "data-alt-class");
 				flip(td, "title", "data-alt-title");
 				flip(td, "last", "data-alt-last");
+				if (td.classList.contains("avg") || td.getAttribute("data-alt-class") === "avg" || td.getAttribute("data-alt-class") === "avg na") {
+					var now = td.getAttribute("data-alt-style") || "";
+					td.setAttribute("data-alt-style", td.getAttribute("style") || "");
+					td.setAttribute("style", now);
+				}
 			});
 			Array.prototype.forEach.call(body.rows, function (tr) {
 				if (!tr.hasAttribute("data-alt-more")) return;

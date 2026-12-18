@@ -1,5 +1,5 @@
-{{- $rows := . }}{{ $id := "professors-table" }}{{ $marks := true }}{{ $avg := false }}{{ $compact := false }}{{ $podium := false }}{{ $rank := false }}{{ $brief := false }}{{ $lite := false }}
-{{- if reflect.IsMap . }}{{ with .id }}{{ $id = . }}{{ end }}{{ if .nomarks }}{{ $marks = false }}{{ end }}{{ if .avg }}{{ $avg = true }}{{ end }}{{ $rows = .rows }}{{ $compact = .compact }}{{ $podium = .podium }}{{ $rank = or .rank .podium }}{{ $brief = .brief }}{{ $lite = .lite }}{{ end }}
+{{- $rows := . }}{{ $id := "professors-table" }}{{ $marks := true }}{{ $avg := false }}{{ $areas := true }}{{ $compact := false }}{{ $podium := false }}{{ $rank := false }}{{ $brief := false }}{{ $lite := false }}
+{{- if reflect.IsMap . }}{{ with .id }}{{ $id = . }}{{ end }}{{ if .nomarks }}{{ $marks = false }}{{ end }}{{ if .avg }}{{ $avg = true }}{{ end }}{{ if .noareas }}{{ $areas = false }}{{ end }}{{ $rows = .rows }}{{ $compact = .compact }}{{ $podium = .podium }}{{ $rank = or .rank .podium }}{{ $brief = .brief }}{{ $lite = .lite }}{{ end }}
 {{- $period := or $brief $lite }}
 {{- $last := hugo.Data.meta.last_year }}
 {{- $topics := (hugo.Data.challenge_topics.topics | default slice) }}
@@ -15,7 +15,7 @@
 		<th colspan="3">ICLR</th>
 		<th colspan="{{ sub (len hugo.Data.meta.venues) 1 }}">{{ T "th_accepted_at" }}</th>
 		{{- end }}
-		{{- if $compact }}
+		{{- if and $compact $areas }}
 		<th colspan="{{ len hugo.Data.meta.venue_groups }}"{{ if $brief }} data-extra{{ end }}>{{ T "th_accepted_at" }}</th>
 		{{- end }}
 		{{- if $period }}
@@ -38,7 +38,7 @@
 		<th class="bad" title="{{ T "tip_rejected" }}">{{ T "th_rejected" }}</th>
 		{{- range after 1 hugo.Data.meta.venues }}<th>{{ .name }}</th>{{ end }}
 		{{- end }}
-		{{- if $compact }}
+		{{- if and $compact $areas }}
 		{{ partial "group-heads.html" (dict "extra" $brief) }}
 		{{- end }}
 		<th class="score"{{ if $podium }} data-podium{{ end }} title="{{ T "tip_score" }}">{{ T "th_score" }}</th>
@@ -89,7 +89,7 @@
 		{{ partial "acc.html" (index $p.venues .) }}
 		{{- end }}
 		{{- end }}
-		{{- if $compact }}
+		{{- if and $compact $areas }}
 		{{ partial "group-cells.html" .venues }}
 		{{- end }}
 		{{- if $period }}

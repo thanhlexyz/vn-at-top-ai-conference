@@ -75,7 +75,7 @@ other = "accepted"
 [th_score]
 other = "CSRankings score"
 [tip_score_inst]
-other = "As CSRankings ranks universities: the adjusted counts of its professors are added up in each area (AI, ML, CV, NLP, RB), and the score is the geometric mean over the areas of (count + 1); the table is ordered by it"
+other = "As CSRankings ranks universities: the adjusted counts of its professors are added up in each area (AI, ML, CV, NLP, Rob), and the score is the geometric mean over the areas of (count + 1); the table is ordered by it"
 [tip_score]
 other = "Each accepted paper counts 1 / (number of its authors), as in CSRankings; the table is ordered by it"
 [th_rejected]
@@ -150,7 +150,7 @@ other = "rejected, withdrawn or desk-rejected, where public"
 [home_title]
 other = "Conference papers by professors and lecturers in Vietnam, {{ .First }}&ndash;{{ .Last }}"
 [inst_score_callout]
-other = "<strong>How a university's score is calculated:</strong> A university's overall score aggregates its faculty's adjusted counts across the five areas (AI, ML, CV, NLP, RB) and computes the geometric mean of these five totals (each plus 1), following the CSRankings methodology."
+other = "<strong>How a university's score is calculated:</strong> A university's overall score aggregates its faculty's adjusted counts across the five areas (AI, ML, CV, NLP, Rob) and computes the geometric mean of these five totals (each plus 1), following the CSRankings methodology."
 [rank_was]
 other = "Rank without the new {{ .Base }} acceptances: {{ .Rank }}"
 [rank_new]
@@ -684,9 +684,9 @@ other = "Which conferences the ranking counts"
 [scope_all]
 other = "All conferences"
 [scope_iclr]
-other = "ICLR'{{ .Year }}"
+other = "ICLR"
 [scope_note]
-other = "ICLR {{ .Year }} only: the same table and score, counting only ICLR {{ .Year }} papers."
+other = "ICLR: the same table and score, counting only ICLR papers. Last year is ICLR {{ .Year }}; Total is ICLR 2020–{{ .Year }}. The average review on the Total side converts older ICLR scores to the 1–4 scale; papers without reviews are left out."
 [home_fig1_iclr]
 other = "Fig. 1. ICLR {{ .Year }}: accepted papers against rejected and withdrawn papers."
 [home_fig2_iclr]

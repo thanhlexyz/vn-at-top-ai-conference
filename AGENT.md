@@ -314,6 +314,10 @@ It is explained in About and in two callouts: the professor score on the front p
 
 The front page opens on an ICLR'{yy}-only view (`iclr_view`, `frontend/data/professors_iclr.json`: the same professor table and award table, counting only ICLR {LAST_YEAR} records; rates exact; only the new-to-the-list mark, no arrows), with a switch to All conferences (the maintainer's request, 2026-12-18).
 
+### ICLR view on the front page
+
+The front page opens on the ICLR view (`iclr_view`, `professors_iclr.json`): the same table counting only ICLR papers. Total is ICLR 2020 to last year, Last year is ICLR last year; rates are exact. The avg. review column averages per paper, then per professor, after converting older ICLR scores to the 1–4 scale with `ICLR_TO_4` (marginally below → 2, marginally above → 3); papers without reviews are left out. Area columns are hidden there (`noareas`). Figs. 1, 3 and 4 of that view are last-year only.
+
 ## Tables, sorting and cups (`frontend/static/site.js`, `partials/professor-table.html`)
 
 - "x +y" (official, unofficial) sorts as x + y; among equal totals, more official papers first. The default order of

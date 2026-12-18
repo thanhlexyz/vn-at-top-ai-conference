@@ -40,7 +40,7 @@ Khi danh sách chính thức từ hội nghị chưa được phát hành đầy
 Mỗi bài báo được nhận có tổng điểm là 1,0, chia đều cho số tác giả của bài (`1 / N`). Điểm của giảng viên là tổng điểm phân đoạn từ các bài báo hợp lệ theo mô hình của [CSRankings](https://csrankings.org/).
 
 ### Điểm trường
-Điểm của các giảng viên thuộc trường được cộng riêng theo từng lĩnh vực (AI, ML, CV, NLP, RB). Điểm chung cuộc của trường là trung bình nhân (geometric mean) của `(Điểm lĩnh vực + 1)` trên cả 5 lĩnh vực (căn bậc 5 của tích). Việc cộng 1 giúp một lĩnh vực chưa có bài không kéo tổng điểm về 0, đồng thời khuyến khích sự phát triển đồng đều giữa các phân ngành.
+Điểm của các giảng viên thuộc trường được cộng riêng theo từng lĩnh vực (AI, ML, CV, NLP, Rob). Điểm chung cuộc của trường là trung bình nhân (geometric mean) của `(Điểm lĩnh vực + 1)` trên cả 5 lĩnh vực (căn bậc 5 của tích). Việc cộng 1 giúp một lĩnh vực chưa có bài không kéo tổng điểm về 0, đồng thời khuyến khích sự phát triển đồng đều giữa các phân ngành.
 
 ### Vai trò tác giả và hướng dẫn sinh viên
 Trang thông tin của từng trường và giảng viên cung cấp thêm hai biểu đồ lọc riêng các bài báo mà trường hoặc giảng viên giữ vị trí **tác giả đầu (first author)** hoặc chiếm **đa số (>50%) số tác giả**. Đối với các bạn sinh viên và nghiên cứu sinh đang tìm kiếm giáo sư hướng dẫn (advisor), đây là một chỉ dấu rất đáng quan tâm: tỷ lệ bài báo có tác giả đầu hoặc đa số tác giả cùng trường cao thường phản ánh giảng viên dành nhiều thời gian làm việc và trực tiếp hướng dẫn sinh viên trong phòng lab của mình. Ngược lại, nếu tỷ lệ này thấp, điều đó thường cho thấy giảng viên dành nhiều thời gian hơn cho các dự án hợp tác đối ngoại với các nhóm nghiên cứu bên ngoài.
