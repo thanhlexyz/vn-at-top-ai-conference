@@ -699,3 +699,15 @@ other = "Hình 1. ICLR 2020–{{ .Year }}: số bài được nhận so với s�
 other = "Hình 3. Phân bố tích luỹ điểm CSRankings ICLR 2020–{{ .Year }}."
 [home_fig4_iclr_all]
 other = "Hình 4. Biểu đồ tần suất điểm phản biện trung bình của mỗi giảng viên, ICLR 2020–{{ .Year }} (điểm các năm trước quy đổi về thang 1–4)."
+
+[th_entropy]
+other = "Topic entropy"
+
+[tip_entropy]
+other = "Mức độ phân tán các bài của giảng viên giữa 19 chủ đề ở trang Hướng nghiên cứu. Bài ICLR dùng primary area do tác giả chọn; bài khác dùng nhãn chủ đề của trang Hướng nghiên cứu. 0 = mọi bài cùng một chủ đề; 1 = phân tán nhất. Cần ít nhất 2 bài; ít bài thì giá trị còn thô."
+
+[tip_entropy_cell]
+other = "{{ .Papers }} bài: {{ .Mix }}"
+
+[tip_entropy_na]
+other = "Ít hơn 2 bài có chủ đề"

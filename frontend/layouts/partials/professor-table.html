@@ -1,5 +1,5 @@
-{{- $rows := . }}{{ $id := "professors-table" }}{{ $marks := true }}{{ $avg := false }}{{ $areas := true }}{{ $compact := false }}{{ $podium := false }}{{ $rank := false }}{{ $brief := false }}{{ $lite := false }}
-{{- if reflect.IsMap . }}{{ with .id }}{{ $id = . }}{{ end }}{{ if .nomarks }}{{ $marks = false }}{{ end }}{{ if .avg }}{{ $avg = true }}{{ end }}{{ if .noareas }}{{ $areas = false }}{{ end }}{{ $rows = .rows }}{{ $compact = .compact }}{{ $podium = .podium }}{{ $rank = or .rank .podium }}{{ $brief = .brief }}{{ $lite = .lite }}{{ end }}
+{{- $rows := . }}{{ $id := "professors-table" }}{{ $marks := true }}{{ $avg := false }}{{ $ent := false }}{{ $areas := true }}{{ $compact := false }}{{ $podium := false }}{{ $rank := false }}{{ $brief := false }}{{ $lite := false }}
+{{- if reflect.IsMap . }}{{ with .id }}{{ $id = . }}{{ end }}{{ if .nomarks }}{{ $marks = false }}{{ end }}{{ if .avg }}{{ $avg = true }}{{ end }}{{ if .ent }}{{ $ent = true }}{{ end }}{{ if .noareas }}{{ $areas = false }}{{ end }}{{ $rows = .rows }}{{ $compact = .compact }}{{ $podium = .podium }}{{ $rank = or .rank .podium }}{{ $brief = .brief }}{{ $lite = .lite }}{{ end }}
 {{- $period := or $brief $lite }}
 {{- $last := hugo.Data.meta.last_year }}
 {{- $topics := (hugo.Data.challenge_topics.topics | default slice) }}
@@ -19,7 +19,7 @@
 		<th colspan="{{ len hugo.Data.meta.venue_groups }}"{{ if $brief }} data-extra{{ end }}>{{ T "th_accepted_at" }}</th>
 		{{- end }}
 		{{- if $period }}
-		<th colspan="{{ cond $avg 6 5 }}" class="period"><button type="button" class="period-toggle" aria-pressed="false" data-alt="{{ T "th_last_year" }}" data-alt-title="{{ T "tip_period_total" }}" title="{{ T "tip_period_recent" (dict "From" $from) }}">{{ T "th_total" }}</button></th>
+		<th colspan="{{ add 5 (cond $avg 1 0) (cond $ent 1 0) }}" class="period"><button type="button" class="period-toggle" aria-pressed="false" data-alt="{{ T "th_last_year" }}" data-alt-title="{{ T "tip_period_total" }}" title="{{ T "tip_period_recent" (dict "From" $from) }}">{{ T "th_total" }}</button></th>
 		{{- else }}
 		<th colspan="6">{{ T "th_total" }}</th>
 		{{- end }}
@@ -42,6 +42,7 @@
 		{{ partial "group-heads.html" (dict "extra" $brief) }}
 		{{- end }}
 		<th class="score"{{ if $podium }} data-podium{{ end }} title="{{ T "tip_score" }}">{{ T "th_score" }}</th>
+		{{- if $ent }}<th class="ent" title="{{ T "tip_entropy" }}">{{ T "th_entropy" }}</th>{{ end }}
 		{{- if $avg }}<th class="avg" title="{{ T "tip_avg_review" (dict "Year" hugo.Data.meta.last_year) }}">{{ T "th_avg_review" }}</th>{{ end }}
 		<th class="good">{{ T "th_accepted" }}</th>
 		<th class="bad" title="{{ T "tip_rejected_total" }}">{{ T "th_rejected" }}</th>
@@ -93,7 +94,7 @@
 		{{ partial "group-cells.html" .venues }}
 		{{- end }}
 		{{- if $period }}
-		{{ partial "recent-cells.html" (dict "p" . "r" $r "avg" $avg) }}
+		{{ partial "recent-cells.html" (dict "p" . "r" $r "avg" $avg "ent" $ent) }}
 		{{- else }}
 		<td class="score">{{ printf "%.2f" .score }}</td>
 		<td class="total good">{{ .official }}{{ if gt (int .own_page) 0 }} <span class="own" title="{{ T "own_page_more" (dict "Count" .own_page) }}">+{{ .own_page }}</span>{{ end }}</td>

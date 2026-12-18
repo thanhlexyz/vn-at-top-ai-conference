@@ -705,3 +705,15 @@ other = "Fig. 1. ICLR 2020–{{ .Year }}: accepted papers against rejected and w
 other = "Fig. 3. Cumulative distribution of ICLR 2020–{{ .Year }} CSRankings scores."
 [home_fig4_iclr_all]
 other = "Fig. 4. Histogram of average review score per professor, ICLR 2020–{{ .Year }} (older scores converted to 1–4)."
+
+[th_entropy]
+other = "Topic entropy"
+
+[tip_entropy]
+other = "How spread out the professor's papers are across the 19 research topics on the Research page. ICLR papers use the authors' ICLR primary area; other papers use the Research page's topic label. 0 = all papers in one topic; 1 = as spread out as possible. Needs at least 2 papers; with few papers it is coarse."
+
+[tip_entropy_cell]
+other = "{{ .Papers }} papers: {{ .Mix }}"
+
+[tip_entropy_na]
+other = "Fewer than 2 papers with a topic"

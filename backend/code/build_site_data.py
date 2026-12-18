@@ -870,6 +870,46 @@ def avg_of(recs):
     return v, charts.violet(v) if v is not None else 0
 
 
+ICLR_AREAS = json.loads((JSON_DIR / "iclr_primary_areas.json").read_text(encoding="utf-8"))
+AREA_TOPIC = json.loads((JSON_DIR / "iclr_area_topics.json").read_text(encoding="utf-8"))
+TOPIC_TITLES = {t["key"]: (t["title"], t["title_vi"]) for t in
+                json.loads((FRONTEND / "data" / "challenge_topics.json").read_text(encoding="utf-8"))["topics"]}
+ENTROPY_MIN = 2
+
+
+PAPER_TOPICS = json.loads((JSON_DIR / "paper_topics.json").read_text(encoding="utf-8"))
+
+
+def paper_topic(r):
+    m = re.search(r"id=([\w-]+)", r.get("url") or "")
+    if r["venue"] == "iclr" and m:
+        k = AREA_TOPIC.get(ICLR_AREAS.get(m.group(1), "").lower().strip())
+        if k:
+            return k
+    return PAPER_TOPICS.get(f"{r['venue']}{r['year']}-{slugify(r['title'])[:60]}")
+
+
+def topic_entropy(recs):
+    seen, keys = set(), []
+    for r in recs:
+        u = r.get("url") or r["title"]
+        if u in seen:
+            continue
+        seen.add(u)
+        k = paper_topic(r)
+        if k:
+            keys.append(k)
+    n = len(keys)
+    if n < ENTROPY_MIN:
+        return None
+    c = collections.Counter(keys)
+    h = abs(round(-sum(v / n * math.log(v / n) for v in c.values()) / math.log(min(n, len(TOPIC_TITLES))), 2))
+    mix = c.most_common()
+    return {"value": h, "alpha": round(min(max(h, 0.1), 1), 2), "papers": n,
+            "mix": " · ".join(f"{TOPIC_TITLES[k][0]} {v}" for k, v in mix),
+            "mix_vi": " · ".join(f"{TOPIC_TITLES[k][1]} {v}" for k, v in mix)}
+
+
 def iclr_view(professors, acc):
     def exact(recs):
         won = [r for r in recs if r["status"] == "accepted"]
@@ -895,6 +935,7 @@ def iclr_view(professors, acc):
         row["awards"] = award_counts([page_entry(r) for r in won])
         row["avg_review"], row["avg_alpha"] = avg_of(recs)
         row["recent"]["avg_review"], row["recent"]["avg_alpha"] = avg_of(now)
+        row["entropy"], row["recent"]["entropy"] = topic_entropy(recs), topic_entropy(now)
         new = p["rank_before"] is None
         row["rank_before"] = row["rank_before_recent"] = None if new else 1
         row["rank_change"] = row["rank_change_recent"] = 0
@@ -1491,6 +1532,7 @@ def main():
             "iclr_complete": complete, "flags": flags, **s, "collab": collaboration(person, counted, workshop), "authorship": authorship(counted, person),
             "_base": rank_keys_without(counted, RANK_BASELINE),
             "_iclr": [r for r in counted if r["venue"] == "iclr"],
+            "entropy": topic_entropy(counted),
             "accepted_papers": [page_entry(r) for r in sorted(counted, key=paper_order) if r["status"] == "accepted"],
             "not_accepted_papers": [page_entry(r) for r in sorted(counted, key=paper_order)
                                     if r["status"] != "accepted"],
@@ -1571,7 +1613,9 @@ def main():
                 pr["pie" + suffix] = charts.pies(w["pie_label"], [(w["pie_title"], [(c, w[k], v) for c, k, v in parts])], fit=True)
             if int(pr["total"]):
                 p["acceptance_rate"] = round(100 * p["accepted"] / int(pr["total"]))
-        p["recent"] = recent_totals(p, p.pop("_recent"))
+        rr = p.pop("_recent")
+        p["recent"] = recent_totals(p, rr)
+        p["recent"]["entropy"] = topic_entropy(rr)
 
     institutions = []
     for slug in sorted({p["institution_slug"] for p in professors}):

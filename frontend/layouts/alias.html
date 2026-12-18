@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}">
+	<head>
+		<title>{{ .Permalink }}</title>
+		<link rel="canonical" href="{{ .Permalink }}">
+		<meta charset="utf-8">
+		{{- with site.Params.googleSiteVerification }}{{ if not site.Params.local }}
+		<meta name="google-site-verification" content="{{ . }}">
+		{{- end }}{{ end }}
+		<meta http-equiv="refresh" content="0; url={{ .Permalink }}">
+	</head>
+</html>

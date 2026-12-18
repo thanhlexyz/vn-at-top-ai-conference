@@ -229,7 +229,7 @@
 				flip(td, "class", "data-alt-class");
 				flip(td, "title", "data-alt-title");
 				flip(td, "last", "data-alt-last");
-				if (td.classList.contains("avg") || td.getAttribute("data-alt-class") === "avg" || td.getAttribute("data-alt-class") === "avg na") {
+				if (/^(avg|ent)( na)?$/.test(td.className) || /^(avg|ent)( na)?$/.test(td.getAttribute("data-alt-class") || "")) {
 					var now = td.getAttribute("data-alt-style") || "";
 					td.setAttribute("data-alt-style", td.getAttribute("style") || "");
 					td.setAttribute("style", now);
