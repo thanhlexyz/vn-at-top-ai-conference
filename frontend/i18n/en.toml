@@ -684,7 +684,7 @@ other = "Which conferences the ranking counts"
 [scope_all]
 other = "All conferences"
 [scope_iclr]
-other = "ICLR'{{ .Year }} only"
+other = "ICLR'{{ .Year }}"
 [scope_note]
 other = "ICLR {{ .Year }} only: the same table and score, counting only ICLR {{ .Year }} papers."
 [home_fig1_iclr]

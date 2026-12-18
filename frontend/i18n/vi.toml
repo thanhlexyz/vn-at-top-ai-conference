@@ -678,7 +678,7 @@ other = "Các hội nghị được tính trong bảng xếp hạng"
 [scope_all]
 other = "Tất cả hội nghị"
 [scope_iclr]
-other = "Chỉ ICLR'{{ .Year }}"
+other = "ICLR'{{ .Year }}"
 [scope_note]
 other = "Chỉ ICLR {{ .Year }}: cùng bảng và cách tính điểm, chỉ tính các bài ở ICLR {{ .Year }}."
 [home_fig1_iclr]
