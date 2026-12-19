@@ -1937,6 +1937,11 @@ def main():
                                          "to_confirm": [{"slug": p["slug"], "name": p["name"], "institution": p["institution_short"],
                                                          "text": p["to_confirm"]} for p in roster
                                                         if p["approved"] == "yes" and p["to_confirm"]]})
+    decided = json.loads((JSON_DIR / "iclr_decision_counts.json").read_text(encoding="utf-8"))
+    for c in coverage:
+        d = decided.get(str(c["year"])) if c["venue"] == "iclr" else None
+        if d and not c["papers"]:
+            c.update(papers=d["accepted"], with_affiliation=100, provisional=True, sources=["openreview.net"])
     peak = max((c["papers"] for c in coverage if c["papers"]), default=1)
     top_value = next(t for t in (2000, 4000, 6000, 8000, 10000, 12000, 16000, 20000) if t >= peak)
     cov = {(c["venue"], c["year"]): c for c in coverage}

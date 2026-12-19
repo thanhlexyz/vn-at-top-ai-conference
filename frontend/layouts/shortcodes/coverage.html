@@ -5,5 +5,3 @@
 <figure>{{ . | safeHTML }}</figure>
 {{- end }}
 </div>
-<p class="note">{{ T "cov_sources" }}
-{{- range $k, $v := $meta.venues }}{{ $key := .key }}{{ $sources := slice }}{{ range where $meta.coverage "venue" $key }}{{ range .sources }}{{ $sources = $sources | append . }}{{ end }}{{ end }}{{ if $k }};{{ end }} {{ .name }}: {{ delimit ($sources | uniq) ", " }}{{ end }}.</p>
