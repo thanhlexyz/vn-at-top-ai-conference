@@ -220,7 +220,7 @@ other = "The official {{ .Name }} {{ .Year }} proceedings list is still prelimin
 [home_fig1]
 other = "Fig. 1. Total accepted papers against total rejected papers."
 [home_fig4]
-other = "Fig. 4. Accepted papers per year in each area."
+other = "Fig. 5. Accepted papers per year in each area."
 [home_fig3]
 other = "Fig. 3. Cumulative distribution of CSRankings scores, professors with an accepted paper."
 [home_fig2]
@@ -698,13 +698,13 @@ other = "avg. review"
 [tip_avg_review]
 other = "Mean review score over all ICLR {{ .Year }} submissions with reviews (accepted and rejected); a deeper violet means a higher score"
 [home_fig4_iclr]
-other = "Fig. 4. Histogram of average review score per professor."
+other = "Fig. 5. Histogram of average review score per professor."
 [home_fig1_iclr_all]
 other = "Fig. 1. ICLR 2020–{{ .Year }}: accepted papers against rejected and withdrawn papers."
 [home_fig3_iclr_all]
 other = "Fig. 3. Cumulative distribution of ICLR 2020–{{ .Year }} CSRankings scores."
 [home_fig4_iclr_all]
-other = "Fig. 4. Histogram of average review score per professor, ICLR 2020–{{ .Year }} (older scores converted to 1–4)."
+other = "Fig. 5. Histogram of average review score per professor, ICLR 2020–{{ .Year }} (older scores converted to 1–4)."
 
 [th_entropy]
 other = "Topic entropy"
@@ -717,3 +717,9 @@ other = "{{ .Papers }} papers: {{ .Mix }}"
 
 [tip_entropy_na]
 other = "Fewer than 2 papers with a topic"
+[home_fig4_iclr_ent]
+other = "Fig. 4. Cumulative distribution of ICLR'{{ .Short }} topic entropy, professors with at least 2 papers."
+[home_fig4_iclr_ent_all]
+other = "Fig. 4. Cumulative distribution of ICLR 2020–{{ .Year }} topic entropy, professors with at least 2 papers."
+[home_fig4_ent]
+other = "Fig. 4. Cumulative distribution of topic entropy, professors with at least 2 papers."

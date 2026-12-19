@@ -220,7 +220,7 @@ other = "Danh sách chính thức của {{ .Name }} {{ .Year }} hiện là danh 
 [home_fig1]
 other = "Hình 1. Tổng số bài được chấp nhận so với tổng số bài bị từ chối."
 [home_fig4]
-other = "Hình 4. Số bài được nhận theo từng năm ở mỗi lĩnh vực."
+other = "Hình 5. Số bài được nhận theo từng năm ở mỗi lĩnh vực."
 [home_fig3]
 other = "Hình 3. Phân bố tích luỹ điểm CSRankings của các giảng viên đã có bài được nhận."
 [home_fig2]
@@ -692,13 +692,13 @@ other = "điểm phản biện TB"
 [tip_avg_review]
 other = "Điểm phản biện trung bình trên mọi bài nộp ICLR có điểm (được nhận và bị từ chối); màu tím càng đậm, điểm càng cao"
 [home_fig4_iclr]
-other = "Hình 4. Biểu đồ tần suất điểm phản biện trung bình của mỗi giảng viên."
+other = "Hình 5. Biểu đồ tần suất điểm phản biện trung bình của mỗi giảng viên."
 [home_fig1_iclr_all]
 other = "Hình 1. ICLR 2020–{{ .Year }}: số bài được nhận so với số bài bị từ chối hoặc rút."
 [home_fig3_iclr_all]
 other = "Hình 3. Phân bố tích luỹ điểm CSRankings ICLR 2020–{{ .Year }}."
 [home_fig4_iclr_all]
-other = "Hình 4. Biểu đồ tần suất điểm phản biện trung bình của mỗi giảng viên, ICLR 2020–{{ .Year }} (điểm các năm trước quy đổi về thang 1–4)."
+other = "Hình 5. Biểu đồ tần suất điểm phản biện trung bình của mỗi giảng viên, ICLR 2020–{{ .Year }} (điểm các năm trước quy đổi về thang 1–4)."
 
 [th_entropy]
 other = "Topic entropy"
@@ -711,3 +711,9 @@ other = "{{ .Papers }} bài: {{ .Mix }}"
 
 [tip_entropy_na]
 other = "Ít hơn 2 bài có chủ đề"
+[home_fig4_iclr_ent]
+other = "Hình 4. Phân bố tích luỹ Topic entropy ICLR'{{ .Short }}, các giảng viên có từ 2 bài trở lên."
+[home_fig4_iclr_ent_all]
+other = "Hình 4. Phân bố tích luỹ Topic entropy ICLR 2020–{{ .Year }}, các giảng viên có từ 2 bài trở lên."
+[home_fig4_ent]
+other = "Hình 4. Phân bố tích luỹ Topic entropy, các giảng viên có từ 2 bài trở lên."

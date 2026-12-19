@@ -30,12 +30,18 @@
 <figcaption>{{ T "home_fig2_iclr" }}</figcaption>
 </figure>
 </div>
-<div class="fig-row">
+<div class="fig-row three">
 <figure>
 <div data-iclr-fig="recent">{{ index . (printf "cdf%s" (cond (eq site.Language.Lang "vi") "_vi" "")) | safeHTML }}
 <figcaption>{{ T "home_fig3_iclr" (dict "Short" (substr (string $meta.last_year) 2)) }}</figcaption></div>
 <div data-iclr-fig="total" hidden>{{ index . (printf "cdf_all%s" (cond (eq site.Language.Lang "vi") "_vi" "")) | safeHTML }}
 <figcaption>{{ T "home_fig3_iclr_all" (dict "Year" $meta.last_year) }}</figcaption></div>
+</figure>
+<figure>
+<div data-iclr-fig="recent">{{ index . (printf "ent%s" (cond (eq site.Language.Lang "vi") "_vi" "")) | safeHTML }}
+<figcaption>{{ T "home_fig4_iclr_ent" (dict "Short" (substr (string $meta.last_year) 2)) }}</figcaption></div>
+<div data-iclr-fig="total" hidden>{{ index . (printf "ent_all%s" (cond (eq site.Language.Lang "vi") "_vi" "")) | safeHTML }}
+<figcaption>{{ T "home_fig4_iclr_ent_all" (dict "Year" $meta.last_year) }}</figcaption></div>
 </figure>
 <figure>
 <div data-iclr-fig="recent">{{ index . (printf "hist%s" (cond (eq site.Language.Lang "vi") "_vi" "")) | safeHTML }}
@@ -76,10 +82,14 @@
 <figcaption>{{ T "home_fig2" }}</figcaption>
 </figure>
 </div>
-<div class="fig-row">
+<div class="fig-row three">
 <figure>
 {{ index . (cond (eq site.Language.Lang "vi") "cdf_vi" "cdf") | safeHTML }}
 <figcaption>{{ T "home_fig3" }}</figcaption>
+</figure>
+<figure>
+{{ index . (cond (eq site.Language.Lang "vi") "ent_vi" "ent") | safeHTML }}
+<figcaption>{{ T "home_fig4_ent" }}</figcaption>
 </figure>
 <figure>
 {{ index . (cond (eq site.Language.Lang "vi") "areas_vi" "areas") | safeHTML }}

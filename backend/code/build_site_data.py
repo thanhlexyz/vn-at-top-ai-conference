@@ -1010,6 +1010,7 @@ def overview(professors, acc):
             words={"total": w["total"], "incomplete": w["incomplete"]})
         out["cdf" + suffix] = charts.cdf(w["cdf_label"], [p["score"] for p in professors if p["accepted"]],
                                          {"x": w["cdf_x"], "tip": w["cdf_tip"]})
+        out["ent" + suffix] = charts.cdf(w["ent_label"], [p["entropy"]["value"] for p in professors if p.get("entropy")], {"x": w["ent_x"], "tip": w["ent_tip"], "step": 0.25, "top": 1, "cls": " ent"})
     return out
 
 
@@ -1034,6 +1035,8 @@ def iclr_overview(professors, rows):
             short={w["s_not"]: w["short_not"]}, words={"total": w["total"], "incomplete": w["incomplete"]})
         out["cdf" + suffix] = charts.cdf(w["cdf_label_iclr"], [r["recent"]["score"] for r in rows if r["recent"]["accepted"]],
                                          {"x": w["cdf_x"], "tip": w["cdf_tip"]})
+        out["ent" + suffix] = charts.cdf(w["ent_label"], [r["recent"]["entropy"]["value"] for r in rows if r["recent"].get("entropy")], {"x": w["ent_x"], "tip": w["ent_tip"], "step": 0.25, "top": 1, "cls": " ent"})
+        out["ent_all" + suffix] = charts.cdf(w["ent_label"], [r["entropy"]["value"] for r in rows if r.get("entropy")], {"x": w["ent_x"], "tip": w["ent_tip"], "step": 0.25, "top": 1, "cls": " ent"})
         out["hist" + suffix] = charts.histogram(w["hist_label"], [r["recent"]["avg_review"] for r in rows if r["recent"]["avg_review"] is not None],
                                                 {"x": w["hist_x"], "tip": w["hist_tip"], "median": w["hist_median"]})
         out["pie_all" + suffix] = charts.pies(w["pie_label_iclr"], [("", [(c, n, every[k]) for (c, n), k in zip(named, ("accepted", "recorded"))])], fit=True)
@@ -1059,7 +1062,9 @@ CHART_TEXT = {
            "stack_label_iclr": "Accepted and rejected ICLR papers per year, all listed professors",
            "cdf_label_iclr": "Cumulative distribution of this year's ICLR scores of professors with an accepted paper",
            "hist_label": "Professors by their average ICLR review score this year", "hist_x": "Average review score",
-           "hist_tip": "{count} professor(s) with an average from {lo} to {hi}", "hist_median": "Median {score}"},
+           "hist_tip": "{count} professor(s) with an average from {lo} to {hi}", "hist_median": "Median {score}",
+           "ent_label": "Cumulative distribution of topic entropy, professors with at least 2 papers", "ent_x": "Topic entropy",
+           "ent_tip": "{count} professors ({share}) have topic entropy {score} or less"},
     "vi": {"aria": "Số bài nộp và được nhận theo năm của {name}; số liệu ở bảng bên dưới",
            "acc": "Được nhận", "not": "Bị từ chối, đếm được", "est": "Bị từ chối ở nơi khác, ước tính",
            "tip_acc": "{n} bài được nhận", "tip_not": "{n} bài bị từ chối, đếm được", "tip_est": "khoảng {n} bài bị từ chối ở nơi khác (ước tính)",
@@ -1074,7 +1079,9 @@ CHART_TEXT = {
            "stack_label_iclr": "Bài ICLR được nhận và bị từ chối theo năm, tất cả giảng viên trong danh sách",
            "cdf_label_iclr": "Phân bố tích luỹ điểm ICLR năm nay của các giảng viên đã có bài được nhận",
            "hist_label": "Số giảng viên theo điểm phản biện ICLR trung bình năm nay", "hist_x": "Điểm phản biện trung bình",
-           "hist_tip": "{count} giảng viên có điểm trung bình từ {lo} đến {hi}", "hist_median": "Trung vị {score}"},
+           "hist_tip": "{count} giảng viên có điểm trung bình từ {lo} đến {hi}", "hist_median": "Trung vị {score}",
+           "ent_label": "Phân bố tích luỹ Topic entropy của các giảng viên có từ 2 bài trở lên", "ent_x": "Topic entropy",
+           "ent_tip": "{count} giảng viên ({share}) có Topic entropy từ {score} trở xuống"},
 }
 
 

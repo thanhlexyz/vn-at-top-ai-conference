@@ -69,22 +69,14 @@
 {{- range $d.guests }}
 <h2 id="{{ .slug }}">{{ .name }}</h2>
 <p class="note">{{ .note }}{{ with .fetched }} · OpenReview fetched {{ . }}{{ end }}{{ with .openreview_ids }} · {{ delimit . ", " }}{{ end }}</p>
-{{- if .accepted_papers }}
-<div class="scroll">
-<table>
-	<thead><tr><th class="l">Venue</th><th class="l">Paper</th><th>Share</th><th class="l">How it was found</th></tr></thead>
-	<tbody>
-	{{- range .accepted_papers }}
-	<tr>
-		<td class="l">{{ .venue_name }} {{ .year }}{{ with .pres }} ({{ . }}){{ end }}</td>
-		<td class="l">{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}<br><span class="note">{{ .authors }}</span></td>
-		<td>{{ printf "%.2f" .share }}</td>
-		<td class="l"><span class="note">{{ .match }}</span></td>
-	</tr>
+{{- with .accepted_papers }}
+<details><summary>Accepted ({{ len . }})</summary>
+<ul>
+	{{- range . }}
+	<li>{{ .venue_name }} {{ .year }}{{ with .pres }} ({{ . }}){{ end }}: {{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}{{ with .pres }}{{ if in (slice "oral" "spotlight" "highlight") (lower .) }} 🎉{{ end }}{{ end }}<br><span class="note">{{ .authors }}</span></li>
 	{{- end }}
-	</tbody>
-</table>
-</div>
+</ul>
+</details>
 {{- else }}
 <p>No accepted main-track paper found.</p>
 {{- end }}
@@ -92,17 +84,7 @@
 <details><summary>Rejected ({{ len . }})</summary>
 <ul>
 	{{- range . }}
-	<li>{{ .venue_name }} {{ .year }}: {{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }} ({{ .status_label }})</li>
-	{{- end }}
-</ul>
-</details>
-{{- end }}
-{{- $total := .leads_total }}
-{{- with .leads }}
-<details><summary>Leads by name only, not counted ({{ $total }})</summary>
-<ul>
-	{{- range . }}
-	<li>{{ .venue_name }} {{ .year }}: {{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }} · {{ .name }}{{ with .aff }} ({{ . }}){{ end }}</li>
+	<li>{{ .venue_name }} {{ .year }}: {{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }} ({{ .status_label }}){{ with .authors }}<br><span class="note">{{ if reflect.IsSlice . }}{{ delimit . ", " }}{{ else }}{{ . }}{{ end }}</span>{{ end }}</li>
 	{{- end }}
 </ul>
 </details>
