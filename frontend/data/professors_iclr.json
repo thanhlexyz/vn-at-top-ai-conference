@@ -78,11 +78,11 @@
   "venues": {
    "iclr": {
     "accepted": 4,
-    "rejected": 4,
+    "rejected": 5,
     "withdrawn": 6,
     "desk_rejected": 0,
-    "not_accepted": 10,
-    "submitted": 14,
+    "not_accepted": 11,
+    "submitted": 15,
     "own_page": 0,
     "official": 4
    },
@@ -1460,11 +1460,11 @@
     "venues": {
      "iclr": {
       "accepted": 3,
-      "rejected": 0,
+      "rejected": 1,
       "withdrawn": 2,
       "desk_rejected": 0,
-      "not_accepted": 2,
-      "submitted": 5,
+      "not_accepted": 3,
+      "submitted": 6,
       "own_page": 0,
       "official": 3,
       "available": false,
@@ -1634,11 +1634,11 @@
    }
   ],
   "entropy": {
-   "value": 0.54,
-   "alpha": 0.54,
-   "papers": 14,
-   "mix": "Deep learning and representation learning 5 · Datasets, benchmarks, evaluation 4 · Probabilistic methods and causality 3 · Trustworthy AI 1 · Learning theory and cognitive science 1",
-   "mix_vi": "Học sâu và học biểu diễn 5 · Bộ dữ liệu, benchmark và đánh giá 4 · Phương pháp xác suất và nhân quả 3 · AI đáng tin cậy 1 · Lý thuyết học máy và khoa học nhận thức 1"
+   "value": 0.53,
+   "alpha": 0.53,
+   "papers": 15,
+   "mix": "Deep learning and representation learning 5 · Datasets, benchmarks, evaluation 4 · Probabilistic methods and causality 4 · Trustworthy AI 1 · Learning theory and cognitive science 1",
+   "mix_vi": "Học sâu và học biểu diễn 5 · Bộ dữ liệu, benchmark và đánh giá 4 · Phương pháp xác suất và nhân quả 4 · AI đáng tin cậy 1 · Lý thuyết học máy và khoa học nhận thức 1"
   },
   "rank_before_recent": 1,
   "rank_change_recent": 0,
@@ -1662,8 +1662,8 @@
     "svg_vi": "<svg class=\"chart\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"Bài được nhận theo năm: Đa số tác giả cùng HUST\"><rect class=\"own-inst\" x=\"40\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"58\" y=\"18\">Đa số tác giả cùng HUST</text><rect class=\"other-inst\" x=\"217.20000000000002\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"235.20000000000002\" y=\"18\">Đa số tác giả ở đơn vị khác</text><rect class=\"unjudged\" x=\"420.0\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"438.0\" y=\"18\">Chưa rõ đơn vị</text><line class=\"axis\" x1=\"40\" y1=\"230.0\" x2=\"628\" y2=\"230.0\"/><text class=\"tick\" x=\"34\" y=\"234.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"40\" y1=\"184.0\" x2=\"628\" y2=\"184.0\"/><text class=\"tick\" x=\"34\" y=\"188.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"40\" y1=\"138.0\" x2=\"628\" y2=\"138.0\"/><text class=\"tick\" x=\"34\" y=\"142.0\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"40\" y1=\"92.0\" x2=\"628\" y2=\"92.0\"/><text class=\"tick\" x=\"34\" y=\"96.0\" text-anchor=\"end\">6</text><line class=\"grid\" x1=\"40\" y1=\"46.0\" x2=\"628\" y2=\"46.0\"/><text class=\"tick\" x=\"34\" y=\"50.0\" text-anchor=\"end\">8</text><text class=\"tick\" x=\"76.8\" y=\"248\" text-anchor=\"middle\">2020</text><text class=\"tick\" x=\"150.2\" y=\"248\" text-anchor=\"middle\">2021</text><text class=\"tick\" x=\"223.8\" y=\"248\" text-anchor=\"middle\">2022</text><text class=\"tick\" x=\"297.2\" y=\"248\" text-anchor=\"middle\">2023</text><text class=\"tick\" x=\"370.8\" y=\"248\" text-anchor=\"middle\">2024</text><path class=\"other-inst\" d=\"M358.8,230.0 V165.0 Q358.8,161.0 362.8,161.0 H378.8 Q382.8,161.0 382.8,165.0 V230.0 Z\"><title>2024: 3 bài đa số tác giả ở đơn vị khác</title></path><text class=\"value\" x=\"370.8\" y=\"155.0\" text-anchor=\"middle\">3</text><text class=\"tick\" x=\"444.2\" y=\"248\" text-anchor=\"middle\">2025</text><path class=\"other-inst\" d=\"M432.2,230.0 V50.0 Q432.2,46.0 436.2,46.0 H452.2 Q456.2,46.0 456.2,50.0 V230.0 Z\"><title>2025: 8 bài đa số tác giả ở đơn vị khác</title></path><text class=\"value\" x=\"444.2\" y=\"40.0\" text-anchor=\"middle\">8</text><text class=\"tick\" x=\"517.8\" y=\"248\" text-anchor=\"middle\">2026</text><path class=\"own-inst\" d=\"M505.8,230.0 V207.0 Q505.8,207.0 505.8,207.0 H529.8 Q529.8,207.0 529.8,207.0 V230.0 Z\"><title>2026: 1 bài đa số tác giả cùng HUST</title></path><path class=\"other-inst\" d=\"M505.8,205.0 V73.0 Q505.8,69.0 509.8,69.0 H525.8 Q529.8,69.0 529.8,73.0 V205.0 Z\"><title>2026: 6 bài đa số tác giả ở đơn vị khác</title></path><text class=\"value\" x=\"517.8\" y=\"63.0\" text-anchor=\"middle\">7</text><text class=\"tick\" x=\"591.2\" y=\"248\" text-anchor=\"middle\">2027</text><path class=\"unjudged\" d=\"M579.2,230.0 V142.0 Q579.2,138.0 583.2,138.0 H599.2 Q603.2,138.0 603.2,142.0 V230.0 Z\"><title>2027: 4 bài chưa rõ đơn vị</title></path><text class=\"value\" x=\"591.2\" y=\"132.0\" text-anchor=\"middle\">4</text></svg>"
    }
   },
-  "rejected_estimated": 10,
-  "acceptance_rate": 29,
+  "rejected_estimated": 11,
+  "acceptance_rate": 27,
   "recent": {
    "score": 3.0,
    "accepted": 3,
@@ -1676,17 +1676,17 @@
    },
    "own_page": 0,
    "official": 3,
-   "rejected": 2,
-   "rejected_estimated": 2,
-   "acceptance_rate": 60,
-   "avg_review": 2.47,
-   "avg_alpha": 0.49,
+   "rejected": 3,
+   "rejected_estimated": 3,
+   "acceptance_rate": 50,
+   "avg_review": 2.44,
+   "avg_alpha": 0.47,
    "entropy": {
-    "value": 0.59,
-    "alpha": 0.59,
-    "papers": 5,
-    "mix": "Datasets, benchmarks, evaluation 3 · Learning theory and cognitive science 1 · Probabilistic methods and causality 1",
-    "mix_vi": "Bộ dữ liệu, benchmark và đánh giá 3 · Lý thuyết học máy và khoa học nhận thức 1 · Phương pháp xác suất và nhân quả 1"
+    "value": 0.56,
+    "alpha": 0.56,
+    "papers": 6,
+    "mix": "Datasets, benchmarks, evaluation 3 · Probabilistic methods and causality 2 · Learning theory and cognitive science 1",
+    "mix_vi": "Bộ dữ liệu, benchmark và đánh giá 3 · Phương pháp xác suất và nhân quả 2 · Lý thuyết học máy và khoa học nhận thức 1"
    }
   },
   "scholar": {
@@ -1711,7 +1711,7 @@
   "projection": {
    "basis": "own"
   },
-  "avg_review": 2.5,
+  "avg_review": 2.49,
   "avg_alpha": 0.5
  },
  {
@@ -23826,11 +23826,11 @@
    }
   ],
   "entropy": {
-   "value": 0.52,
-   "alpha": 0.52,
+   "value": 0.35,
+   "alpha": 0.35,
    "papers": 8,
-   "mix": "Trustworthy AI 5 · Language models and NLP 1 · Reinforcement learning, planning and agents 1 · Computer vision and multimodal learning 1",
-   "mix_vi": "AI đáng tin cậy 5 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 1 · Học tăng cường, lập kế hoạch và tác tử 1 · Thị giác máy tính và học đa phương thức 1"
+   "mix": "Trustworthy AI 6 · Language models and NLP 1 · Reinforcement learning, planning and agents 1",
+   "mix_vi": "AI đáng tin cậy 6 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 1 · Học tăng cường, lập kế hoạch và tác tử 1"
   },
   "rank_before_recent": null,
   "rank_change_recent": 0,
@@ -23871,14 +23871,14 @@
    "rejected": 6,
    "rejected_estimated": 6,
    "acceptance_rate": 25,
-   "avg_review": 1.61,
-   "avg_alpha": 0.1,
+   "avg_review": 1.76,
+   "avg_alpha": 0.13,
    "entropy": {
-    "value": 0.52,
-    "alpha": 0.52,
+    "value": 0.35,
+    "alpha": 0.35,
     "papers": 8,
-    "mix": "Trustworthy AI 5 · Language models and NLP 1 · Reinforcement learning, planning and agents 1 · Computer vision and multimodal learning 1",
-    "mix_vi": "AI đáng tin cậy 5 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 1 · Học tăng cường, lập kế hoạch và tác tử 1 · Thị giác máy tính và học đa phương thức 1"
+    "mix": "Trustworthy AI 6 · Language models and NLP 1 · Reinforcement learning, planning and agents 1",
+    "mix_vi": "AI đáng tin cậy 6 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 1 · Học tăng cường, lập kế hoạch và tác tử 1"
    }
   },
   "scholar": {
@@ -23903,8 +23903,8 @@
   "projection": {
    "basis": "own"
   },
-  "avg_review": 1.61,
-  "avg_alpha": 0.1
+  "avg_review": 1.76,
+  "avg_alpha": 0.13
  },
  {
   "slug": "son-ha-xuan",
@@ -25531,11 +25531,11 @@
    }
   ],
   "entropy": {
-   "value": 0.52,
-   "alpha": 0.52,
+   "value": 0.35,
+   "alpha": 0.35,
    "papers": 8,
-   "mix": "Trustworthy AI 5 · Language models and NLP 1 · Data mining and graph learning 1 · Computer vision and multimodal learning 1",
-   "mix_vi": "AI đáng tin cậy 5 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 1 · Khai phá dữ liệu và học trên đồ thị 1 · Thị giác máy tính và học đa phương thức 1"
+   "mix": "Trustworthy AI 6 · Language models and NLP 1 · Data mining and graph learning 1",
+   "mix_vi": "AI đáng tin cậy 6 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 1 · Khai phá dữ liệu và học trên đồ thị 1"
   },
   "rank_before_recent": 1,
   "rank_change_recent": 0,
@@ -25576,14 +25576,14 @@
    "rejected": 5,
    "rejected_estimated": 5,
    "acceptance_rate": 29,
-   "avg_review": 1.73,
-   "avg_alpha": 0.11,
+   "avg_review": 1.89,
+   "avg_alpha": 0.19,
    "entropy": {
-    "value": 0.41,
-    "alpha": 0.41,
+    "value": 0.21,
+    "alpha": 0.21,
     "papers": 7,
-    "mix": "Trustworthy AI 5 · Language models and NLP 1 · Computer vision and multimodal learning 1",
-    "mix_vi": "AI đáng tin cậy 5 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 1 · Thị giác máy tính và học đa phương thức 1"
+    "mix": "Trustworthy AI 6 · Language models and NLP 1",
+    "mix_vi": "AI đáng tin cậy 6 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 1"
    }
   },
   "scholar": {
@@ -25608,8 +25608,8 @@
   "projection": {
    "basis": "own"
   },
-  "avg_review": 1.78,
-  "avg_alpha": 0.14
+  "avg_review": 1.9,
+  "avg_alpha": 0.2
  },
  {
   "slug": "xuan-bach-le",
@@ -27240,11 +27240,11 @@
    }
   ],
   "entropy": {
-   "value": 0.43,
-   "alpha": 0.43,
+   "value": 0.27,
+   "alpha": 0.27,
    "papers": 8,
-   "mix": "Trustworthy AI 5 · Language models and NLP 2 · Computer vision and multimodal learning 1",
-   "mix_vi": "AI đáng tin cậy 5 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 2 · Thị giác máy tính và học đa phương thức 1"
+   "mix": "Trustworthy AI 6 · Language models and NLP 2",
+   "mix_vi": "AI đáng tin cậy 6 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 2"
   },
   "rank_before_recent": null,
   "rank_change_recent": 0,
@@ -27285,14 +27285,14 @@
    "rejected": 6,
    "rejected_estimated": 6,
    "acceptance_rate": 25,
-   "avg_review": 1.67,
-   "avg_alpha": 0.1,
+   "avg_review": 1.81,
+   "avg_alpha": 0.16,
    "entropy": {
-    "value": 0.43,
-    "alpha": 0.43,
+    "value": 0.27,
+    "alpha": 0.27,
     "papers": 8,
-    "mix": "Trustworthy AI 5 · Language models and NLP 2 · Computer vision and multimodal learning 1",
-    "mix_vi": "AI đáng tin cậy 5 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 2 · Thị giác máy tính và học đa phương thức 1"
+    "mix": "Trustworthy AI 6 · Language models and NLP 2",
+    "mix_vi": "AI đáng tin cậy 6 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 2"
    }
   },
   "scholar": {
@@ -27317,8 +27317,8 @@
   "projection": {
    "basis": "own"
   },
-  "avg_review": 1.67,
-  "avg_alpha": 0.1
+  "avg_review": 1.81,
+  "avg_alpha": 0.16
  },
  {
   "slug": "minh-do",

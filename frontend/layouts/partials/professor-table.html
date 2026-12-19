@@ -47,8 +47,8 @@
 		<th class="good">{{ T "th_accepted" }}</th>
 		<th class="bad" title="{{ T "tip_rejected_total" }}">{{ T "th_rejected" }}</th>
 		{{- if not $period }}<th class="est" title="{{ T "tip_rejected_est" }}">{{ T "th_rejected_est" }}</th>{{ end }}
-		<th class="sub" title="{{ T "tip_submitted_est" }}">{{ T "th_submitted_est_col" }}</th>
-		<th class="rate" title="{{ T "tip_rate_est" }}">{{ T "th_rate_est" }}</th>
+		<th class="sub"{{ if not $avg }} title="{{ T "tip_submitted_est" }}"{{ end }}>{{ if $avg }}{{ T "th_submitted" }}{{ else }}{{ T "th_submitted_est_col" }}{{ end }}</th>
+		<th class="rate"{{ if not $avg }} title="{{ T "tip_rate_est" }}"{{ end }}>{{ if $avg }}{{ T "th_rate" }}{{ else }}{{ T "th_rate_est" }}{{ end }}</th>
 		{{- if not $brief }}
 		<th{{ if $lite }} data-extra{{ end }} title="{{ T "tip_majority" }}">{{ T "th_majority" }}</th>
 		<th{{ if $lite }} data-extra{{ end }} title="{{ T "tip_first_author" }}">{{ T "th_first_author" }}</th>

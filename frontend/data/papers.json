@@ -2165,6 +2165,73 @@
   "year": 2027,
   "venue": "iclr",
   "venue_name": "ICLR",
+  "title": "Read Less, Recall More in Document VLMs",
+  "ai_key": "iclr-2027-readlessrecallmoreindocumentvlms",
+  "url": "https://openreview.net/forum?id=Ta2WxQVUhI",
+  "status": "accepted",
+  "status_label": "accepted",
+  "pres": "",
+  "authors": "Phat T. Tran-Truong, Son Ha Xuan, Tung Kieu, Xianzhi Wang, Xuan-Bach Le",
+  "match": "ICLR decision: Accept (public on OpenReview); authors from Xuan-Bach Le's homepage (2026-12-18), OpenReview has not shown them yet",
+  "note": "",
+  "reason": "",
+  "later": "",
+  "unofficial": false,
+  "workshop": "",
+  "potential": true,
+  "decided": true,
+  "spotlight_mean": null,
+  "reviews": "3(3), 3(2), 2(2)",
+  "professors": [
+   {
+    "slug": "son-ha-xuan",
+    "name": "Son Ha Xuan",
+    "name_vi": "Hà Xuân Sơn"
+   },
+   {
+    "slug": "xuan-bach-le",
+    "name": "Xuan-Bach Le",
+    "name_vi": "Lê Xuân Bách"
+   },
+   {
+    "slug": "phat-t-tran-truong",
+    "name": "Phat T. Tran-Truong",
+    "name_vi": "Trần Trương Tuấn Phát"
+   }
+  ],
+  "sub_id": "61157",
+  "chance": null,
+  "chance_text": null,
+  "ai": null,
+  "forum": "Ta2WxQVUhI",
+  "author_links": [
+   {
+    "name": "Phat T. Tran-Truong",
+    "slug": "phat-t-tran-truong"
+   },
+   {
+    "name": "Son Ha Xuan",
+    "slug": "son-ha-xuan"
+   },
+   {
+    "name": "Tung Kieu",
+    "slug": ""
+   },
+   {
+    "name": "Xianzhi Wang",
+    "slug": ""
+   },
+   {
+    "name": "Xuan-Bach Le",
+    "slug": "xuan-bach-le"
+   }
+  ],
+  "id": "iclr2027-read-less-recall-more-in-document-vlms"
+ },
+ {
+  "year": 2027,
+  "venue": "iclr",
+  "venue_name": "ICLR",
   "title": "Pathwise Relational Conformer Tensors for Molecular Ensemble Learning",
   "ai_key": "iclr-2027-pathwiserelationalconformertensorsformol",
   "url": "https://openreview.net/forum?id=cB0hYIqF9I",
@@ -2307,6 +2374,67 @@
   "forum": "IlUJINFf8V",
   "author_links": [],
   "id": "iclr2027-tsa-temporal-slot-activation-for-persistent-object-centric-v"
+ },
+ {
+  "year": 2027,
+  "venue": "iclr",
+  "venue_name": "ICLR",
+  "title": "Diffusion-Inspired Reconfiguration of Transformers for Uncertainty Calibration",
+  "ai_key": "iclr-2027-diffusioninspiredreconfigurationoftransf",
+  "url": "https://openreview.net/forum?id=xv9YB72Qqh",
+  "status": "rejected",
+  "status_label": "rejected",
+  "pres": "",
+  "authors": "Manh Cuong Dao, Quang Hung Pham, Phi Le Nguyen, Thao Nguyen Truong, Bryan Kian Hsiang Low, Trong Nghia Hoang",
+  "match": "ICLR decision: Reject (public on OpenReview); authors from arXiv 2602.08920 (title and abstract match, 2026-12-19), OpenReview has not shown them yet",
+  "note": "",
+  "reason": "",
+  "later": "",
+  "unofficial": false,
+  "workshop": "",
+  "potential": true,
+  "decided": true,
+  "spotlight_mean": null,
+  "reviews": "2(3), 3(2), 2(2)",
+  "professors": [
+   {
+    "slug": "phi-le-nguyen",
+    "name": "Phi Le Nguyen",
+    "name_vi": "Nguyễn Phi Lê"
+   }
+  ],
+  "sub_id": "53927",
+  "chance": null,
+  "chance_text": null,
+  "ai": null,
+  "forum": "xv9YB72Qqh",
+  "author_links": [
+   {
+    "name": "Manh Cuong Dao",
+    "slug": ""
+   },
+   {
+    "name": "Quang Hung Pham",
+    "slug": ""
+   },
+   {
+    "name": "Phi Le Nguyen",
+    "slug": "phi-le-nguyen"
+   },
+   {
+    "name": "Thao Nguyen Truong",
+    "slug": ""
+   },
+   {
+    "name": "Bryan Kian Hsiang Low",
+    "slug": ""
+   },
+   {
+    "name": "Trong Nghia Hoang",
+    "slug": ""
+   }
+  ],
+  "id": "iclr2027-diffusion-inspired-reconfiguration-of-transformers-for-uncer"
  },
  {
   "year": 2027,
@@ -4293,73 +4421,6 @@
    }
   ],
   "id": "iclr2027-provact-a-diagnostic-study-of-causal-provenance-gating-for-l"
- },
- {
-  "year": 2027,
-  "venue": "iclr",
-  "venue_name": "ICLR",
-  "title": "Read Less, Recall More in Document VLMs",
-  "ai_key": "iclr-2027-readlessrecallmoreindocumentvlms",
-  "url": "https://openreview.net/forum?id=qTa2WxQVUhI",
-  "status": "accepted",
-  "status_label": "accepted",
-  "pres": "",
-  "authors": "Phat T. Tran-Truong, Son Ha Xuan, Tung Kieu, Xianzhi Wang, Xuan-Bach Le",
-  "match": "ICLR decision: Accept (public on OpenReview); authors from Xuan-Bach Le's homepage (2026-12-18), OpenReview has not shown them yet",
-  "note": "",
-  "reason": "",
-  "later": "",
-  "unofficial": false,
-  "workshop": "",
-  "potential": true,
-  "decided": true,
-  "spotlight_mean": null,
-  "reviews": "",
-  "professors": [
-   {
-    "slug": "son-ha-xuan",
-    "name": "Son Ha Xuan",
-    "name_vi": "Hà Xuân Sơn"
-   },
-   {
-    "slug": "xuan-bach-le",
-    "name": "Xuan-Bach Le",
-    "name_vi": "Lê Xuân Bách"
-   },
-   {
-    "slug": "phat-t-tran-truong",
-    "name": "Phat T. Tran-Truong",
-    "name_vi": "Trần Trương Tuấn Phát"
-   }
-  ],
-  "sub_id": "61157",
-  "chance": null,
-  "chance_text": null,
-  "ai": null,
-  "forum": "qTa2WxQVUhI",
-  "author_links": [
-   {
-    "name": "Phat T. Tran-Truong",
-    "slug": "phat-t-tran-truong"
-   },
-   {
-    "name": "Son Ha Xuan",
-    "slug": "son-ha-xuan"
-   },
-   {
-    "name": "Tung Kieu",
-    "slug": ""
-   },
-   {
-    "name": "Xianzhi Wang",
-    "slug": ""
-   },
-   {
-    "name": "Xuan-Bach Le",
-    "slug": "xuan-bach-le"
-   }
-  ],
-  "id": "iclr2027-read-less-recall-more-in-document-vlms"
  },
  {
   "year": 2027,

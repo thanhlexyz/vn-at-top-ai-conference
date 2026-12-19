@@ -3622,11 +3622,11 @@
   "venues": {
    "iclr": {
     "accepted": 4,
-    "rejected": 4,
+    "rejected": 5,
     "withdrawn": 6,
     "desk_rejected": 0,
-    "not_accepted": 10,
-    "submitted": 14,
+    "not_accepted": 11,
+    "submitted": 15,
     "own_page": 0,
     "official": 4
    },
@@ -5004,11 +5004,11 @@
     "venues": {
      "iclr": {
       "accepted": 3,
-      "rejected": 0,
+      "rejected": 1,
       "withdrawn": 2,
       "desk_rejected": 0,
-      "not_accepted": 2,
-      "submitted": 5,
+      "not_accepted": 3,
+      "submitted": 6,
       "own_page": 0,
       "official": 3,
       "available": false,
@@ -5178,7 +5178,7 @@
    }
   ],
   "collab": {
-   "papers": 36,
+   "papers": 37,
    "avg_coauthors": "5.2",
    "distinct_coauthors": 102,
    "min_coauthors": 0,
@@ -5674,9 +5674,9 @@
   "entropy": {
    "value": 0.71,
    "alpha": 0.71,
-   "papers": 36,
-   "mix": "Deep learning and representation learning 8 · AI for health and science 7 · Datasets, benchmarks, evaluation 5 · Optimization methods 3 · Computer vision and multimodal learning 3 · Probabilistic methods and causality 3 · Trustworthy AI 3 · Efficient and scalable systems 2 · Learning theory and cognitive science 2",
-   "mix_vi": "Học sâu và học biểu diễn 8 · AI cho y tế và khoa học 7 · Bộ dữ liệu, benchmark và đánh giá 5 · Các phương pháp tối ưu hóa 3 · Thị giác máy tính và học đa phương thức 3 · Phương pháp xác suất và nhân quả 3 · AI đáng tin cậy 3 · Hệ thống hiệu quả và có khả năng mở rộng 2 · Lý thuyết học máy và khoa học nhận thức 2"
+   "papers": 37,
+   "mix": "Deep learning and representation learning 8 · AI for health and science 7 · Datasets, benchmarks, evaluation 5 · Probabilistic methods and causality 4 · Optimization methods 3 · Computer vision and multimodal learning 3 · Trustworthy AI 3 · Efficient and scalable systems 2 · Learning theory and cognitive science 2",
+   "mix_vi": "Học sâu và học biểu diễn 8 · AI cho y tế và khoa học 7 · Bộ dữ liệu, benchmark và đánh giá 5 · Phương pháp xác suất và nhân quả 4 · Các phương pháp tối ưu hóa 3 · Thị giác máy tính và học đa phương thức 3 · AI đáng tin cậy 3 · Hệ thống hiệu quả và có khả năng mở rộng 2 · Lý thuyết học máy và khoa học nhận thức 2"
   },
   "accepted_papers": [
    {
@@ -6733,6 +6733,54 @@
    }
   ],
   "not_accepted_papers": [
+   {
+    "year": 2027,
+    "venue": "iclr",
+    "venue_name": "ICLR",
+    "title": "Diffusion-Inspired Reconfiguration of Transformers for Uncertainty Calibration",
+    "ai_key": "iclr-2027-diffusioninspiredreconfigurationoftransf",
+    "url": "https://openreview.net/forum?id=xv9YB72Qqh",
+    "status": "rejected",
+    "status_label": "rejected",
+    "pres": "",
+    "authors": "Manh Cuong Dao, Quang Hung Pham, Phi Le Nguyen, Thao Nguyen Truong, Bryan Kian Hsiang Low, Trong Nghia Hoang",
+    "match": "ICLR decision: Reject (public on OpenReview); authors from arXiv 2602.08920 (title and abstract match, 2026-12-19), OpenReview has not shown them yet",
+    "note": "",
+    "reason": "",
+    "later": "",
+    "unofficial": false,
+    "workshop": "",
+    "potential": true,
+    "decided": true,
+    "spotlight_mean": null,
+    "reviews": "2(3), 3(2), 2(2)",
+    "author_links": [
+     {
+      "name": "Manh Cuong Dao",
+      "slug": ""
+     },
+     {
+      "name": "Quang Hung Pham",
+      "slug": ""
+     },
+     {
+      "name": "Phi Le Nguyen",
+      "slug": "phi-le-nguyen"
+     },
+     {
+      "name": "Thao Nguyen Truong",
+      "slug": ""
+     },
+     {
+      "name": "Bryan Kian Hsiang Low",
+      "slug": ""
+     },
+     {
+      "name": "Trong Nghia Hoang",
+      "slug": ""
+     }
+    ]
+   },
    {
     "year": 2027,
     "venue": "iclr",
@@ -7837,15 +7885,15 @@
   "rank_change": 2,
   "projection": {
    "basis": "own",
-   "ratio": "3.0",
-   "ratio_submitted": 14,
+   "ratio": "3.2",
+   "ratio_submitted": 15,
    "ratio_accepted": 4,
    "accepted": 22,
-   "total": "68",
-   "estimated": "32",
-   "svg": "<svg class=\"chart\" viewBox=\"0 0 640 300\" role=\"img\" aria-label=\"Papers submitted and accepted per year by Phi Le Nguyen; the numbers are in the table below\"><rect class=\"acc\" x=\"40\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"58\" y=\"18\">Accepted</text><rect class=\"not\" x=\"121.2\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"139.2\" y=\"18\">Rejected, recorded</text><rect class=\"est\" x=\"266.4\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"284.4\" y=\"18\">Rejected elsewhere, estimated</text><line class=\"axis\" x1=\"40\" y1=\"270.0\" x2=\"628\" y2=\"270.0\"/><text class=\"tick\" x=\"34\" y=\"274.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"40\" y1=\"225.2\" x2=\"628\" y2=\"225.2\"/><text class=\"tick\" x=\"34\" y=\"229.2\" text-anchor=\"end\">5</text><line class=\"grid\" x1=\"40\" y1=\"180.4\" x2=\"628\" y2=\"180.4\"/><text class=\"tick\" x=\"34\" y=\"184.4\" text-anchor=\"end\">10</text><line class=\"grid\" x1=\"40\" y1=\"135.6\" x2=\"628\" y2=\"135.6\"/><text class=\"tick\" x=\"34\" y=\"139.6\" text-anchor=\"end\">15</text><line class=\"grid\" x1=\"40\" y1=\"90.8\" x2=\"628\" y2=\"90.8\"/><text class=\"tick\" x=\"34\" y=\"94.8\" text-anchor=\"end\">20</text><line class=\"grid\" x1=\"40\" y1=\"46.0\" x2=\"628\" y2=\"46.0\"/><text class=\"tick\" x=\"34\" y=\"50.0\" text-anchor=\"end\">25</text><text class=\"tick\" x=\"76.8\" y=\"288\" text-anchor=\"middle\">2020</text><text class=\"tick\" x=\"150.2\" y=\"288\" text-anchor=\"middle\">2021</text><text class=\"tick\" x=\"223.8\" y=\"288\" text-anchor=\"middle\">2022</text><text class=\"tick\" x=\"297.2\" y=\"288\" text-anchor=\"middle\">2023</text><text class=\"tick\" x=\"370.8\" y=\"288\" text-anchor=\"middle\">2024</text><path class=\"acc\" d=\"M358.8,270.0 V243.1 Q358.8,243.1 358.8,243.1 H382.8 Q382.8,243.1 382.8,243.1 V270.0 Z\"><title>2024: 3 accepted</title></path><path class=\"not\" d=\"M358.8,241.1 V225.2 Q358.8,225.2 358.8,225.2 H382.8 Q382.8,225.2 382.8,225.2 V241.1 Z\"><title>2024: 2 rejected, recorded</title></path><path class=\"est\" d=\"M358.8,223.2 V175.4 Q358.8,171.4 362.8,171.4 H378.8 Q382.8,171.4 382.8,175.4 V223.2 Z\"><title>2024: about 6 rejected elsewhere (estimate)</title></path><text class=\"value\" x=\"370.8\" y=\"165.4\" text-anchor=\"middle\">about 11</text><text class=\"tick\" x=\"444.2\" y=\"288\" text-anchor=\"middle\">2025</text><path class=\"acc\" d=\"M432.2,270.0 V198.3 Q432.2,198.3 432.2,198.3 H456.2 Q456.2,198.3 456.2,198.3 V270.0 Z\"><title>2025: 8 accepted</title></path><path class=\"not\" d=\"M432.2,196.3 V171.4 Q432.2,171.4 432.2,171.4 H456.2 Q456.2,171.4 456.2,171.4 V196.3 Z\"><title>2025: 3 rejected, recorded</title></path><path class=\"est\" d=\"M432.2,169.4 V59.0 Q432.2,55.0 436.2,55.0 H452.2 Q456.2,55.0 456.2,59.0 V169.4 Z\"><title>2025: about 13 rejected elsewhere (estimate)</title></path><text class=\"value\" x=\"444.2\" y=\"49.0\" text-anchor=\"middle\">about 24</text><text class=\"tick\" x=\"517.8\" y=\"288\" text-anchor=\"middle\">2026</text><path class=\"acc\" d=\"M505.8,270.0 V207.3 Q505.8,207.3 505.8,207.3 H529.8 Q529.8,207.3 529.8,207.3 V270.0 Z\"><title>2026: 7 accepted</title></path><path class=\"not\" d=\"M505.8,205.3 V144.6 Q505.8,144.6 505.8,144.6 H529.8 Q529.8,144.6 529.8,144.6 V205.3 Z\"><title>2026: 7 rejected, recorded</title></path><path class=\"est\" d=\"M505.8,142.6 V50.0 Q505.8,46.0 509.8,46.0 H525.8 Q529.8,46.0 529.8,50.0 V142.6 Z\"><title>2026: about 11 rejected elsewhere (estimate)</title></path><text class=\"value\" x=\"517.8\" y=\"40.0\" text-anchor=\"middle\">about 25</text><text class=\"tick\" x=\"591.2\" y=\"288\" text-anchor=\"middle\">2027</text><path class=\"acc\" d=\"M579.2,270.0 V234.2 Q579.2,234.2 579.2,234.2 H603.2 Q603.2,234.2 603.2,234.2 V270.0 Z\"><title>2027: 4 accepted</title></path><path class=\"not\" d=\"M579.2,232.2 V216.2 Q579.2,216.2 579.2,216.2 H603.2 Q603.2,216.2 603.2,216.2 V232.2 Z\"><title>2027: 2 rejected, recorded</title></path><path class=\"est\" d=\"M579.2,214.2 V202.3 Q579.2,198.3 583.2,198.3 H599.2 Q603.2,198.3 603.2,202.3 V214.2 Z\"><title>2027: about 2 rejected elsewhere (estimate)</title></path><text class=\"value\" x=\"591.2\" y=\"192.3\" text-anchor=\"middle\">about 8</text></svg>",
-   "svg_vi": "<svg class=\"chart\" viewBox=\"0 0 640 300\" role=\"img\" aria-label=\"Số bài nộp và được nhận theo năm của Phi Le Nguyen; số liệu ở bảng bên dưới\"><rect class=\"acc\" x=\"40\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"58\" y=\"18\">Được nhận</text><rect class=\"not\" x=\"127.6\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"145.6\" y=\"18\">Bị từ chối, đếm được</text><rect class=\"est\" x=\"285.6\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"303.6\" y=\"18\">Bị từ chối ở nơi khác, ước tính</text><line class=\"axis\" x1=\"40\" y1=\"270.0\" x2=\"628\" y2=\"270.0\"/><text class=\"tick\" x=\"34\" y=\"274.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"40\" y1=\"225.2\" x2=\"628\" y2=\"225.2\"/><text class=\"tick\" x=\"34\" y=\"229.2\" text-anchor=\"end\">5</text><line class=\"grid\" x1=\"40\" y1=\"180.4\" x2=\"628\" y2=\"180.4\"/><text class=\"tick\" x=\"34\" y=\"184.4\" text-anchor=\"end\">10</text><line class=\"grid\" x1=\"40\" y1=\"135.6\" x2=\"628\" y2=\"135.6\"/><text class=\"tick\" x=\"34\" y=\"139.6\" text-anchor=\"end\">15</text><line class=\"grid\" x1=\"40\" y1=\"90.8\" x2=\"628\" y2=\"90.8\"/><text class=\"tick\" x=\"34\" y=\"94.8\" text-anchor=\"end\">20</text><line class=\"grid\" x1=\"40\" y1=\"46.0\" x2=\"628\" y2=\"46.0\"/><text class=\"tick\" x=\"34\" y=\"50.0\" text-anchor=\"end\">25</text><text class=\"tick\" x=\"76.8\" y=\"288\" text-anchor=\"middle\">2020</text><text class=\"tick\" x=\"150.2\" y=\"288\" text-anchor=\"middle\">2021</text><text class=\"tick\" x=\"223.8\" y=\"288\" text-anchor=\"middle\">2022</text><text class=\"tick\" x=\"297.2\" y=\"288\" text-anchor=\"middle\">2023</text><text class=\"tick\" x=\"370.8\" y=\"288\" text-anchor=\"middle\">2024</text><path class=\"acc\" d=\"M358.8,270.0 V243.1 Q358.8,243.1 358.8,243.1 H382.8 Q382.8,243.1 382.8,243.1 V270.0 Z\"><title>2024: 3 bài được nhận</title></path><path class=\"not\" d=\"M358.8,241.1 V225.2 Q358.8,225.2 358.8,225.2 H382.8 Q382.8,225.2 382.8,225.2 V241.1 Z\"><title>2024: 2 bài bị từ chối, đếm được</title></path><path class=\"est\" d=\"M358.8,223.2 V175.4 Q358.8,171.4 362.8,171.4 H378.8 Q382.8,171.4 382.8,175.4 V223.2 Z\"><title>2024: khoảng 6 bài bị từ chối ở nơi khác (ước tính)</title></path><text class=\"value\" x=\"370.8\" y=\"165.4\" text-anchor=\"middle\">~11</text><text class=\"tick\" x=\"444.2\" y=\"288\" text-anchor=\"middle\">2025</text><path class=\"acc\" d=\"M432.2,270.0 V198.3 Q432.2,198.3 432.2,198.3 H456.2 Q456.2,198.3 456.2,198.3 V270.0 Z\"><title>2025: 8 bài được nhận</title></path><path class=\"not\" d=\"M432.2,196.3 V171.4 Q432.2,171.4 432.2,171.4 H456.2 Q456.2,171.4 456.2,171.4 V196.3 Z\"><title>2025: 3 bài bị từ chối, đếm được</title></path><path class=\"est\" d=\"M432.2,169.4 V59.0 Q432.2,55.0 436.2,55.0 H452.2 Q456.2,55.0 456.2,59.0 V169.4 Z\"><title>2025: khoảng 13 bài bị từ chối ở nơi khác (ước tính)</title></path><text class=\"value\" x=\"444.2\" y=\"49.0\" text-anchor=\"middle\">~24</text><text class=\"tick\" x=\"517.8\" y=\"288\" text-anchor=\"middle\">2026</text><path class=\"acc\" d=\"M505.8,270.0 V207.3 Q505.8,207.3 505.8,207.3 H529.8 Q529.8,207.3 529.8,207.3 V270.0 Z\"><title>2026: 7 bài được nhận</title></path><path class=\"not\" d=\"M505.8,205.3 V144.6 Q505.8,144.6 505.8,144.6 H529.8 Q529.8,144.6 529.8,144.6 V205.3 Z\"><title>2026: 7 bài bị từ chối, đếm được</title></path><path class=\"est\" d=\"M505.8,142.6 V50.0 Q505.8,46.0 509.8,46.0 H525.8 Q529.8,46.0 529.8,50.0 V142.6 Z\"><title>2026: khoảng 11 bài bị từ chối ở nơi khác (ước tính)</title></path><text class=\"value\" x=\"517.8\" y=\"40.0\" text-anchor=\"middle\">~25</text><text class=\"tick\" x=\"591.2\" y=\"288\" text-anchor=\"middle\">2027</text><path class=\"acc\" d=\"M579.2,270.0 V234.2 Q579.2,234.2 579.2,234.2 H603.2 Q603.2,234.2 603.2,234.2 V270.0 Z\"><title>2027: 4 bài được nhận</title></path><path class=\"not\" d=\"M579.2,232.2 V216.2 Q579.2,216.2 579.2,216.2 H603.2 Q603.2,216.2 603.2,216.2 V232.2 Z\"><title>2027: 2 bài bị từ chối, đếm được</title></path><path class=\"est\" d=\"M579.2,214.2 V202.3 Q579.2,198.3 583.2,198.3 H599.2 Q603.2,198.3 603.2,202.3 V214.2 Z\"><title>2027: khoảng 2 bài bị từ chối ở nơi khác (ước tính)</title></path><text class=\"value\" x=\"591.2\" y=\"192.3\" text-anchor=\"middle\">~8</text></svg>",
-   "recorded": 14,
+   "total": "72",
+   "estimated": "35",
+   "svg": "<svg class=\"chart\" viewBox=\"0 0 640 300\" role=\"img\" aria-label=\"Papers submitted and accepted per year by Phi Le Nguyen; the numbers are in the table below\"><rect class=\"acc\" x=\"40\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"58\" y=\"18\">Accepted</text><rect class=\"not\" x=\"121.2\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"139.2\" y=\"18\">Rejected, recorded</text><rect class=\"est\" x=\"266.4\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"284.4\" y=\"18\">Rejected elsewhere, estimated</text><line class=\"axis\" x1=\"40\" y1=\"270.0\" x2=\"628\" y2=\"270.0\"/><text class=\"tick\" x=\"34\" y=\"274.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"40\" y1=\"195.3\" x2=\"628\" y2=\"195.3\"/><text class=\"tick\" x=\"34\" y=\"199.3\" text-anchor=\"end\">10</text><line class=\"grid\" x1=\"40\" y1=\"120.7\" x2=\"628\" y2=\"120.7\"/><text class=\"tick\" x=\"34\" y=\"124.7\" text-anchor=\"end\">20</text><line class=\"grid\" x1=\"40\" y1=\"46.0\" x2=\"628\" y2=\"46.0\"/><text class=\"tick\" x=\"34\" y=\"50.0\" text-anchor=\"end\">30</text><text class=\"tick\" x=\"76.8\" y=\"288\" text-anchor=\"middle\">2020</text><text class=\"tick\" x=\"150.2\" y=\"288\" text-anchor=\"middle\">2021</text><text class=\"tick\" x=\"223.8\" y=\"288\" text-anchor=\"middle\">2022</text><text class=\"tick\" x=\"297.2\" y=\"288\" text-anchor=\"middle\">2023</text><text class=\"tick\" x=\"370.8\" y=\"288\" text-anchor=\"middle\">2024</text><path class=\"acc\" d=\"M358.8,270.0 V247.6 Q358.8,247.6 358.8,247.6 H382.8 Q382.8,247.6 382.8,247.6 V270.0 Z\"><title>2024: 3 accepted</title></path><path class=\"not\" d=\"M358.8,245.6 V232.7 Q358.8,232.7 358.8,232.7 H382.8 Q382.8,232.7 382.8,232.7 V245.6 Z\"><title>2024: 2 rejected, recorded</title></path><path class=\"est\" d=\"M358.8,230.7 V187.4 Q358.8,183.4 362.8,183.4 H378.8 Q382.8,183.4 382.8,187.4 V230.7 Z\"><title>2024: about 7 rejected elsewhere (estimate)</title></path><text class=\"value\" x=\"370.8\" y=\"177.4\" text-anchor=\"middle\">about 12</text><text class=\"tick\" x=\"444.2\" y=\"288\" text-anchor=\"middle\">2025</text><path class=\"acc\" d=\"M432.2,270.0 V210.3 Q432.2,210.3 432.2,210.3 H456.2 Q456.2,210.3 456.2,210.3 V270.0 Z\"><title>2025: 8 accepted</title></path><path class=\"not\" d=\"M432.2,208.3 V187.9 Q432.2,187.9 432.2,187.9 H456.2 Q456.2,187.9 456.2,187.9 V208.3 Z\"><title>2025: 3 rejected, recorded</title></path><path class=\"est\" d=\"M432.2,185.9 V84.3 Q432.2,80.3 436.2,80.3 H452.2 Q456.2,80.3 456.2,84.3 V185.9 Z\"><title>2025: about 14 rejected elsewhere (estimate)</title></path><text class=\"value\" x=\"444.2\" y=\"74.3\" text-anchor=\"middle\">about 25</text><text class=\"tick\" x=\"517.8\" y=\"288\" text-anchor=\"middle\">2026</text><path class=\"acc\" d=\"M505.8,270.0 V217.7 Q505.8,217.7 505.8,217.7 H529.8 Q529.8,217.7 529.8,217.7 V270.0 Z\"><title>2026: 7 accepted</title></path><path class=\"not\" d=\"M505.8,215.7 V165.5 Q505.8,165.5 505.8,165.5 H529.8 Q529.8,165.5 529.8,165.5 V215.7 Z\"><title>2026: 7 rejected, recorded</title></path><path class=\"est\" d=\"M505.8,163.5 V76.9 Q505.8,72.9 509.8,72.9 H525.8 Q529.8,72.9 529.8,76.9 V163.5 Z\"><title>2026: about 12 rejected elsewhere (estimate)</title></path><text class=\"value\" x=\"517.8\" y=\"66.9\" text-anchor=\"middle\">about 26</text><text class=\"tick\" x=\"591.2\" y=\"288\" text-anchor=\"middle\">2027</text><path class=\"acc\" d=\"M579.2,270.0 V240.1 Q579.2,240.1 579.2,240.1 H603.2 Q603.2,240.1 603.2,240.1 V270.0 Z\"><title>2027: 4 accepted</title></path><path class=\"not\" d=\"M579.2,238.1 V217.7 Q579.2,217.7 579.2,217.7 H603.2 Q603.2,217.7 603.2,217.7 V238.1 Z\"><title>2027: 3 rejected, recorded</title></path><path class=\"est\" d=\"M579.2,215.7 V205.3 Q579.2,201.3 583.2,201.3 H599.2 Q603.2,201.3 603.2,205.3 V215.7 Z\"><title>2027: about 2 rejected elsewhere (estimate)</title></path><text class=\"value\" x=\"591.2\" y=\"195.3\" text-anchor=\"middle\">about 9</text></svg>",
+   "svg_vi": "<svg class=\"chart\" viewBox=\"0 0 640 300\" role=\"img\" aria-label=\"Số bài nộp và được nhận theo năm của Phi Le Nguyen; số liệu ở bảng bên dưới\"><rect class=\"acc\" x=\"40\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"58\" y=\"18\">Được nhận</text><rect class=\"not\" x=\"127.6\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"145.6\" y=\"18\">Bị từ chối, đếm được</text><rect class=\"est\" x=\"285.6\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"303.6\" y=\"18\">Bị từ chối ở nơi khác, ước tính</text><line class=\"axis\" x1=\"40\" y1=\"270.0\" x2=\"628\" y2=\"270.0\"/><text class=\"tick\" x=\"34\" y=\"274.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"40\" y1=\"195.3\" x2=\"628\" y2=\"195.3\"/><text class=\"tick\" x=\"34\" y=\"199.3\" text-anchor=\"end\">10</text><line class=\"grid\" x1=\"40\" y1=\"120.7\" x2=\"628\" y2=\"120.7\"/><text class=\"tick\" x=\"34\" y=\"124.7\" text-anchor=\"end\">20</text><line class=\"grid\" x1=\"40\" y1=\"46.0\" x2=\"628\" y2=\"46.0\"/><text class=\"tick\" x=\"34\" y=\"50.0\" text-anchor=\"end\">30</text><text class=\"tick\" x=\"76.8\" y=\"288\" text-anchor=\"middle\">2020</text><text class=\"tick\" x=\"150.2\" y=\"288\" text-anchor=\"middle\">2021</text><text class=\"tick\" x=\"223.8\" y=\"288\" text-anchor=\"middle\">2022</text><text class=\"tick\" x=\"297.2\" y=\"288\" text-anchor=\"middle\">2023</text><text class=\"tick\" x=\"370.8\" y=\"288\" text-anchor=\"middle\">2024</text><path class=\"acc\" d=\"M358.8,270.0 V247.6 Q358.8,247.6 358.8,247.6 H382.8 Q382.8,247.6 382.8,247.6 V270.0 Z\"><title>2024: 3 bài được nhận</title></path><path class=\"not\" d=\"M358.8,245.6 V232.7 Q358.8,232.7 358.8,232.7 H382.8 Q382.8,232.7 382.8,232.7 V245.6 Z\"><title>2024: 2 bài bị từ chối, đếm được</title></path><path class=\"est\" d=\"M358.8,230.7 V187.4 Q358.8,183.4 362.8,183.4 H378.8 Q382.8,183.4 382.8,187.4 V230.7 Z\"><title>2024: khoảng 7 bài bị từ chối ở nơi khác (ước tính)</title></path><text class=\"value\" x=\"370.8\" y=\"177.4\" text-anchor=\"middle\">~12</text><text class=\"tick\" x=\"444.2\" y=\"288\" text-anchor=\"middle\">2025</text><path class=\"acc\" d=\"M432.2,270.0 V210.3 Q432.2,210.3 432.2,210.3 H456.2 Q456.2,210.3 456.2,210.3 V270.0 Z\"><title>2025: 8 bài được nhận</title></path><path class=\"not\" d=\"M432.2,208.3 V187.9 Q432.2,187.9 432.2,187.9 H456.2 Q456.2,187.9 456.2,187.9 V208.3 Z\"><title>2025: 3 bài bị từ chối, đếm được</title></path><path class=\"est\" d=\"M432.2,185.9 V84.3 Q432.2,80.3 436.2,80.3 H452.2 Q456.2,80.3 456.2,84.3 V185.9 Z\"><title>2025: khoảng 14 bài bị từ chối ở nơi khác (ước tính)</title></path><text class=\"value\" x=\"444.2\" y=\"74.3\" text-anchor=\"middle\">~25</text><text class=\"tick\" x=\"517.8\" y=\"288\" text-anchor=\"middle\">2026</text><path class=\"acc\" d=\"M505.8,270.0 V217.7 Q505.8,217.7 505.8,217.7 H529.8 Q529.8,217.7 529.8,217.7 V270.0 Z\"><title>2026: 7 bài được nhận</title></path><path class=\"not\" d=\"M505.8,215.7 V165.5 Q505.8,165.5 505.8,165.5 H529.8 Q529.8,165.5 529.8,165.5 V215.7 Z\"><title>2026: 7 bài bị từ chối, đếm được</title></path><path class=\"est\" d=\"M505.8,163.5 V76.9 Q505.8,72.9 509.8,72.9 H525.8 Q529.8,72.9 529.8,76.9 V163.5 Z\"><title>2026: khoảng 12 bài bị từ chối ở nơi khác (ước tính)</title></path><text class=\"value\" x=\"517.8\" y=\"66.9\" text-anchor=\"middle\">~26</text><text class=\"tick\" x=\"591.2\" y=\"288\" text-anchor=\"middle\">2027</text><path class=\"acc\" d=\"M579.2,270.0 V240.1 Q579.2,240.1 579.2,240.1 H603.2 Q603.2,240.1 603.2,240.1 V270.0 Z\"><title>2027: 4 bài được nhận</title></path><path class=\"not\" d=\"M579.2,238.1 V217.7 Q579.2,217.7 579.2,217.7 H603.2 Q603.2,217.7 603.2,217.7 V238.1 Z\"><title>2027: 3 bài bị từ chối, đếm được</title></path><path class=\"est\" d=\"M579.2,215.7 V205.3 Q579.2,201.3 583.2,201.3 H599.2 Q603.2,201.3 603.2,205.3 V215.7 Z\"><title>2027: khoảng 2 bài bị từ chối ở nơi khác (ước tính)</title></path><text class=\"value\" x=\"591.2\" y=\"195.3\" text-anchor=\"middle\">~9</text></svg>",
+   "recorded": 15,
    "rows": [
     {
      "year": 2020,
@@ -7884,36 +7932,36 @@
      "counts": true,
      "accepted": 3,
      "iclr_not_accepted": 2,
-     "estimated": "6",
-     "total": "11"
+     "estimated": "7",
+     "total": "12"
     },
     {
      "year": 2025,
      "counts": true,
      "accepted": 8,
      "iclr_not_accepted": 3,
-     "estimated": "13",
-     "total": "24"
+     "estimated": "14",
+     "total": "25"
     },
     {
      "year": 2026,
      "counts": true,
      "accepted": 7,
      "iclr_not_accepted": 7,
-     "estimated": "11",
-     "total": "25"
+     "estimated": "12",
+     "total": "26"
     },
     {
      "year": 2027,
      "counts": true,
      "accepted": 4,
-     "iclr_not_accepted": 2,
+     "iclr_not_accepted": 3,
      "estimated": "2",
-     "total": "8"
+     "total": "9"
     }
    ],
-   "pie": "<svg class=\"chart\" viewBox=\"0 0 378 190\" role=\"img\" aria-label=\"Accepted, recorded rejected and estimated rejected papers, all listed professors\"><text class=\"value\" x=\"4.0\" y=\"16\">All years and venues</text><path class=\"acc slice\" d=\"M74.0,104.0 L74.0,34.0 A70,70 0 0 1 136.7,135.2 Z\"><title>All years and venues: 22 accepted, 32%</title></path><rect class=\"acc\" x=\"162.0\" y=\"72.0\" width=\"12\" height=\"12\"/><text class=\"value\" x=\"180.0\" y=\"82.0\">22 (32%)</text><text x=\"180.0\" y=\"97.0\">accepted</text><path class=\"not slice\" d=\"M74.0,104.0 L136.7,135.2 A70,70 0 0 1 61.1,172.8 Z\"><title>All years and venues: 14 rejected, recorded, 21%</title></path><rect class=\"not\" x=\"162.0\" y=\"112.0\" width=\"12\" height=\"12\"/><text class=\"value\" x=\"180.0\" y=\"122.0\">14 (21%)</text><text x=\"180.0\" y=\"137.0\">rejected, recorded</text><path class=\"est slice\" d=\"M74.0,104.0 L61.1,172.8 A70,70 0 0 1 74.0,34.0 Z\"><title>All years and venues: 32 rejected elsewhere, estimated, 47%</title></path><rect class=\"est\" x=\"162.0\" y=\"152.0\" width=\"12\" height=\"12\"/><text class=\"value\" x=\"180.0\" y=\"162.0\">32 (47%)</text><text x=\"180.0\" y=\"177.0\">rejected elsewhere, estimated</text></svg>",
-   "pie_vi": "<svg class=\"chart\" viewBox=\"0 0 390 190\" role=\"img\" aria-label=\"Bài được nhận, bị từ chối đếm được và bị từ chối ước tính, tất cả giảng viên trong danh sách\"><text class=\"value\" x=\"4.0\" y=\"16\">Mọi năm và hội nghị</text><path class=\"acc slice\" d=\"M74.0,104.0 L74.0,34.0 A70,70 0 0 1 136.7,135.2 Z\"><title>Mọi năm và hội nghị: 22 được nhận, 32%</title></path><rect class=\"acc\" x=\"162.0\" y=\"72.0\" width=\"12\" height=\"12\"/><text class=\"value\" x=\"180.0\" y=\"82.0\">22 (32%)</text><text x=\"180.0\" y=\"97.0\">được nhận</text><path class=\"not slice\" d=\"M74.0,104.0 L136.7,135.2 A70,70 0 0 1 61.1,172.8 Z\"><title>Mọi năm và hội nghị: 14 bị từ chối, đếm được, 21%</title></path><rect class=\"not\" x=\"162.0\" y=\"112.0\" width=\"12\" height=\"12\"/><text class=\"value\" x=\"180.0\" y=\"122.0\">14 (21%)</text><text x=\"180.0\" y=\"137.0\">bị từ chối, đếm được</text><path class=\"est slice\" d=\"M74.0,104.0 L61.1,172.8 A70,70 0 0 1 74.0,34.0 Z\"><title>Mọi năm và hội nghị: 32 bị từ chối ở nơi khác, ước tính, 47%</title></path><rect class=\"est\" x=\"162.0\" y=\"152.0\" width=\"12\" height=\"12\"/><text class=\"value\" x=\"180.0\" y=\"162.0\">32 (47%)</text><text x=\"180.0\" y=\"177.0\">bị từ chối ở nơi khác, ước tính</text></svg>"
+   "pie": "<svg class=\"chart\" viewBox=\"0 0 378 190\" role=\"img\" aria-label=\"Accepted, recorded rejected and estimated rejected papers, all listed professors\"><text class=\"value\" x=\"4.0\" y=\"16\">All years and venues</text><path class=\"acc slice\" d=\"M74.0,104.0 L74.0,34.0 A70,70 0 0 1 139.8,127.9 Z\"><title>All years and venues: 22 accepted, 31%</title></path><rect class=\"acc\" x=\"162.0\" y=\"72.0\" width=\"12\" height=\"12\"/><text class=\"value\" x=\"180.0\" y=\"82.0\">22 (31%)</text><text x=\"180.0\" y=\"97.0\">accepted</text><path class=\"not slice\" d=\"M74.0,104.0 L139.8,127.9 A70,70 0 0 1 67.9,173.7 Z\"><title>All years and venues: 15 rejected, recorded, 21%</title></path><rect class=\"not\" x=\"162.0\" y=\"112.0\" width=\"12\" height=\"12\"/><text class=\"value\" x=\"180.0\" y=\"122.0\">15 (21%)</text><text x=\"180.0\" y=\"137.0\">rejected, recorded</text><path class=\"est slice\" d=\"M74.0,104.0 L67.9,173.7 A70,70 0 0 1 74.0,34.0 Z\"><title>All years and venues: 35 rejected elsewhere, estimated, 49%</title></path><rect class=\"est\" x=\"162.0\" y=\"152.0\" width=\"12\" height=\"12\"/><text class=\"value\" x=\"180.0\" y=\"162.0\">35 (49%)</text><text x=\"180.0\" y=\"177.0\">rejected elsewhere, estimated</text></svg>",
+   "pie_vi": "<svg class=\"chart\" viewBox=\"0 0 390 190\" role=\"img\" aria-label=\"Bài được nhận, bị từ chối đếm được và bị từ chối ước tính, tất cả giảng viên trong danh sách\"><text class=\"value\" x=\"4.0\" y=\"16\">Mọi năm và hội nghị</text><path class=\"acc slice\" d=\"M74.0,104.0 L74.0,34.0 A70,70 0 0 1 139.8,127.9 Z\"><title>Mọi năm và hội nghị: 22 được nhận, 31%</title></path><rect class=\"acc\" x=\"162.0\" y=\"72.0\" width=\"12\" height=\"12\"/><text class=\"value\" x=\"180.0\" y=\"82.0\">22 (31%)</text><text x=\"180.0\" y=\"97.0\">được nhận</text><path class=\"not slice\" d=\"M74.0,104.0 L139.8,127.9 A70,70 0 0 1 67.9,173.7 Z\"><title>Mọi năm và hội nghị: 15 bị từ chối, đếm được, 21%</title></path><rect class=\"not\" x=\"162.0\" y=\"112.0\" width=\"12\" height=\"12\"/><text class=\"value\" x=\"180.0\" y=\"122.0\">15 (21%)</text><text x=\"180.0\" y=\"137.0\">bị từ chối, đếm được</text><path class=\"est slice\" d=\"M74.0,104.0 L67.9,173.7 A70,70 0 0 1 74.0,34.0 Z\"><title>Mọi năm và hội nghị: 35 bị từ chối ở nơi khác, ước tính, 49%</title></path><rect class=\"est\" x=\"162.0\" y=\"152.0\" width=\"12\" height=\"12\"/><text class=\"value\" x=\"180.0\" y=\"162.0\">35 (49%)</text><text x=\"180.0\" y=\"177.0\">bị từ chối ở nơi khác, ước tính</text></svg>"
   },
   "author_charts": {
    "first": {
@@ -7925,8 +7973,8 @@
     "svg_vi": "<svg class=\"chart\" viewBox=\"0 0 640 260\" role=\"img\" aria-label=\"Bài được nhận theo năm: Đa số tác giả cùng HUST\"><rect class=\"own-inst\" x=\"40\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"58\" y=\"18\">Đa số tác giả cùng HUST</text><rect class=\"other-inst\" x=\"217.20000000000002\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"235.20000000000002\" y=\"18\">Đa số tác giả ở đơn vị khác</text><rect class=\"unjudged\" x=\"420.0\" y=\"8\" width=\"12\" height=\"12\"/><text class=\"label\" x=\"438.0\" y=\"18\">Chưa rõ đơn vị</text><line class=\"axis\" x1=\"40\" y1=\"230.0\" x2=\"628\" y2=\"230.0\"/><text class=\"tick\" x=\"34\" y=\"234.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"40\" y1=\"184.0\" x2=\"628\" y2=\"184.0\"/><text class=\"tick\" x=\"34\" y=\"188.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"40\" y1=\"138.0\" x2=\"628\" y2=\"138.0\"/><text class=\"tick\" x=\"34\" y=\"142.0\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"40\" y1=\"92.0\" x2=\"628\" y2=\"92.0\"/><text class=\"tick\" x=\"34\" y=\"96.0\" text-anchor=\"end\">6</text><line class=\"grid\" x1=\"40\" y1=\"46.0\" x2=\"628\" y2=\"46.0\"/><text class=\"tick\" x=\"34\" y=\"50.0\" text-anchor=\"end\">8</text><text class=\"tick\" x=\"76.8\" y=\"248\" text-anchor=\"middle\">2020</text><text class=\"tick\" x=\"150.2\" y=\"248\" text-anchor=\"middle\">2021</text><text class=\"tick\" x=\"223.8\" y=\"248\" text-anchor=\"middle\">2022</text><text class=\"tick\" x=\"297.2\" y=\"248\" text-anchor=\"middle\">2023</text><text class=\"tick\" x=\"370.8\" y=\"248\" text-anchor=\"middle\">2024</text><path class=\"other-inst\" d=\"M358.8,230.0 V165.0 Q358.8,161.0 362.8,161.0 H378.8 Q382.8,161.0 382.8,165.0 V230.0 Z\"><title>2024: 3 bài đa số tác giả ở đơn vị khác</title></path><text class=\"value\" x=\"370.8\" y=\"155.0\" text-anchor=\"middle\">3</text><text class=\"tick\" x=\"444.2\" y=\"248\" text-anchor=\"middle\">2025</text><path class=\"other-inst\" d=\"M432.2,230.0 V50.0 Q432.2,46.0 436.2,46.0 H452.2 Q456.2,46.0 456.2,50.0 V230.0 Z\"><title>2025: 8 bài đa số tác giả ở đơn vị khác</title></path><text class=\"value\" x=\"444.2\" y=\"40.0\" text-anchor=\"middle\">8</text><text class=\"tick\" x=\"517.8\" y=\"248\" text-anchor=\"middle\">2026</text><path class=\"own-inst\" d=\"M505.8,230.0 V207.0 Q505.8,207.0 505.8,207.0 H529.8 Q529.8,207.0 529.8,207.0 V230.0 Z\"><title>2026: 1 bài đa số tác giả cùng HUST</title></path><path class=\"other-inst\" d=\"M505.8,205.0 V73.0 Q505.8,69.0 509.8,69.0 H525.8 Q529.8,69.0 529.8,73.0 V205.0 Z\"><title>2026: 6 bài đa số tác giả ở đơn vị khác</title></path><text class=\"value\" x=\"517.8\" y=\"63.0\" text-anchor=\"middle\">7</text><text class=\"tick\" x=\"591.2\" y=\"248\" text-anchor=\"middle\">2027</text><path class=\"unjudged\" d=\"M579.2,230.0 V142.0 Q579.2,138.0 583.2,138.0 H599.2 Q603.2,138.0 603.2,142.0 V230.0 Z\"><title>2027: 4 bài chưa rõ đơn vị</title></path><text class=\"value\" x=\"591.2\" y=\"132.0\" text-anchor=\"middle\">4</text></svg>"
    }
   },
-  "rejected_estimated": 46,
-  "acceptance_rate": 32,
+  "rejected_estimated": 50,
+  "acceptance_rate": 31,
   "recent": {
    "score": 4.32,
    "accepted": 11,
@@ -7939,15 +7987,15 @@
    },
    "own_page": 1,
    "official": 10,
-   "rejected": 9,
-   "rejected_estimated": 22,
-   "acceptance_rate": 33,
+   "rejected": 10,
+   "rejected_estimated": 25,
+   "acceptance_rate": 31,
    "entropy": {
-    "value": 0.61,
-    "alpha": 0.61,
-    "papers": 20,
-    "mix": "Deep learning and representation learning 5 · Datasets, benchmarks, evaluation 4 · AI for health and science 4 · Computer vision and multimodal learning 3 · Learning theory and cognitive science 2 · Trustworthy AI 1 · Probabilistic methods and causality 1",
-    "mix_vi": "Học sâu và học biểu diễn 5 · Bộ dữ liệu, benchmark và đánh giá 4 · AI cho y tế và khoa học 4 · Thị giác máy tính và học đa phương thức 3 · Lý thuyết học máy và khoa học nhận thức 2 · AI đáng tin cậy 1 · Phương pháp xác suất và nhân quả 1"
+    "value": 0.63,
+    "alpha": 0.63,
+    "papers": 21,
+    "mix": "Deep learning and representation learning 5 · Datasets, benchmarks, evaluation 4 · AI for health and science 4 · Computer vision and multimodal learning 3 · Learning theory and cognitive science 2 · Probabilistic methods and causality 2 · Trustworthy AI 1",
+    "mix_vi": "Học sâu và học biểu diễn 5 · Bộ dữ liệu, benchmark và đánh giá 4 · AI cho y tế và khoa học 4 · Thị giác máy tính và học đa phương thức 3 · Lý thuyết học máy và khoa học nhận thức 2 · Phương pháp xác suất và nhân quả 2 · AI đáng tin cậy 1"
    }
   },
   "scholar": {
@@ -100639,11 +100687,11 @@
    ]
   },
   "entropy": {
-   "value": 0.59,
-   "alpha": 0.59,
+   "value": 0.49,
+   "alpha": 0.49,
    "papers": 11,
-   "mix": "Trustworthy AI 5 · Data mining and graph learning 2 · Datasets, benchmarks, evaluation 2 · Language models and NLP 1 · Computer vision and multimodal learning 1",
-   "mix_vi": "AI đáng tin cậy 5 · Khai phá dữ liệu và học trên đồ thị 2 · Bộ dữ liệu, benchmark và đánh giá 2 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 1 · Thị giác máy tính và học đa phương thức 1"
+   "mix": "Trustworthy AI 6 · Data mining and graph learning 2 · Datasets, benchmarks, evaluation 2 · Language models and NLP 1",
+   "mix_vi": "AI đáng tin cậy 6 · Khai phá dữ liệu và học trên đồ thị 2 · Bộ dữ liệu, benchmark và đánh giá 2 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 1"
   },
   "accepted_papers": [
    {
@@ -100652,7 +100700,7 @@
     "venue_name": "ICLR",
     "title": "Read Less, Recall More in Document VLMs",
     "ai_key": "iclr-2027-readlessrecallmoreindocumentvlms",
-    "url": "https://openreview.net/forum?id=qTa2WxQVUhI",
+    "url": "https://openreview.net/forum?id=Ta2WxQVUhI",
     "status": "accepted",
     "status_label": "accepted",
     "pres": "",
@@ -100666,7 +100714,7 @@
     "potential": true,
     "decided": true,
     "spotlight_mean": null,
-    "reviews": "",
+    "reviews": "3(3), 3(2), 2(2)",
     "author_links": [
      {
       "name": "Phat T. Tran-Truong",
@@ -101320,11 +101368,11 @@
    "rejected_estimated": 8,
    "acceptance_rate": 27,
    "entropy": {
-    "value": 0.59,
-    "alpha": 0.59,
+    "value": 0.47,
+    "alpha": 0.47,
     "papers": 10,
-    "mix": "Trustworthy AI 5 · Data mining and graph learning 2 · Language models and NLP 1 · Datasets, benchmarks, evaluation 1 · Computer vision and multimodal learning 1",
-    "mix_vi": "AI đáng tin cậy 5 · Khai phá dữ liệu và học trên đồ thị 2 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 1 · Bộ dữ liệu, benchmark và đánh giá 1 · Thị giác máy tính và học đa phương thức 1"
+    "mix": "Trustworthy AI 6 · Data mining and graph learning 2 · Language models and NLP 1 · Datasets, benchmarks, evaluation 1",
+    "mix_vi": "AI đáng tin cậy 6 · Khai phá dữ liệu và học trên đồ thị 2 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 1 · Bộ dữ liệu, benchmark và đánh giá 1"
    }
   },
   "scholar": {
@@ -121240,11 +121288,11 @@
    ]
   },
   "entropy": {
-   "value": 0.59,
-   "alpha": 0.59,
+   "value": 0.46,
+   "alpha": 0.46,
    "papers": 9,
-   "mix": "Trustworthy AI 5 · Language models and NLP 1 · Reinforcement learning, planning and agents 1 · Datasets, benchmarks, evaluation 1 · Computer vision and multimodal learning 1",
-   "mix_vi": "AI đáng tin cậy 5 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 1 · Học tăng cường, lập kế hoạch và tác tử 1 · Bộ dữ liệu, benchmark và đánh giá 1 · Thị giác máy tính và học đa phương thức 1"
+   "mix": "Trustworthy AI 6 · Language models and NLP 1 · Reinforcement learning, planning and agents 1 · Datasets, benchmarks, evaluation 1",
+   "mix_vi": "AI đáng tin cậy 6 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 1 · Học tăng cường, lập kế hoạch và tác tử 1 · Bộ dữ liệu, benchmark và đánh giá 1"
   },
   "accepted_papers": [
    {
@@ -121253,7 +121301,7 @@
     "venue_name": "ICLR",
     "title": "Read Less, Recall More in Document VLMs",
     "ai_key": "iclr-2027-readlessrecallmoreindocumentvlms",
-    "url": "https://openreview.net/forum?id=qTa2WxQVUhI",
+    "url": "https://openreview.net/forum?id=Ta2WxQVUhI",
     "status": "accepted",
     "status_label": "accepted",
     "pres": "",
@@ -121267,7 +121315,7 @@
     "potential": true,
     "decided": true,
     "spotlight_mean": null,
-    "reviews": "",
+    "reviews": "3(3), 3(2), 2(2)",
     "author_links": [
      {
       "name": "Phat T. Tran-Truong",
@@ -121769,11 +121817,11 @@
    "rejected_estimated": 7,
    "acceptance_rate": 22,
    "entropy": {
-    "value": 0.59,
-    "alpha": 0.59,
+    "value": 0.46,
+    "alpha": 0.46,
     "papers": 9,
-    "mix": "Trustworthy AI 5 · Language models and NLP 1 · Reinforcement learning, planning and agents 1 · Datasets, benchmarks, evaluation 1 · Computer vision and multimodal learning 1",
-    "mix_vi": "AI đáng tin cậy 5 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 1 · Học tăng cường, lập kế hoạch và tác tử 1 · Bộ dữ liệu, benchmark và đánh giá 1 · Thị giác máy tính và học đa phương thức 1"
+    "mix": "Trustworthy AI 6 · Language models and NLP 1 · Reinforcement learning, planning and agents 1 · Datasets, benchmarks, evaluation 1",
+    "mix_vi": "AI đáng tin cậy 6 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 1 · Học tăng cường, lập kế hoạch và tác tử 1 · Bộ dữ liệu, benchmark và đánh giá 1"
    }
   },
   "scholar": {
@@ -123852,11 +123900,11 @@
    ]
   },
   "entropy": {
-   "value": 0.52,
-   "alpha": 0.52,
+   "value": 0.39,
+   "alpha": 0.39,
    "papers": 9,
-   "mix": "Trustworthy AI 5 · Language models and NLP 2 · Datasets, benchmarks, evaluation 1 · Computer vision and multimodal learning 1",
-   "mix_vi": "AI đáng tin cậy 5 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 2 · Bộ dữ liệu, benchmark và đánh giá 1 · Thị giác máy tính và học đa phương thức 1"
+   "mix": "Trustworthy AI 6 · Language models and NLP 2 · Datasets, benchmarks, evaluation 1",
+   "mix_vi": "AI đáng tin cậy 6 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 2 · Bộ dữ liệu, benchmark và đánh giá 1"
   },
   "accepted_papers": [
    {
@@ -123865,7 +123913,7 @@
     "venue_name": "ICLR",
     "title": "Read Less, Recall More in Document VLMs",
     "ai_key": "iclr-2027-readlessrecallmoreindocumentvlms",
-    "url": "https://openreview.net/forum?id=qTa2WxQVUhI",
+    "url": "https://openreview.net/forum?id=Ta2WxQVUhI",
     "status": "accepted",
     "status_label": "accepted",
     "pres": "",
@@ -123879,7 +123927,7 @@
     "potential": true,
     "decided": true,
     "spotlight_mean": null,
-    "reviews": "",
+    "reviews": "3(3), 3(2), 2(2)",
     "author_links": [
      {
       "name": "Phat T. Tran-Truong",
@@ -124478,11 +124526,11 @@
    "rejected_estimated": 7,
    "acceptance_rate": 22,
    "entropy": {
-    "value": 0.52,
-    "alpha": 0.52,
+    "value": 0.39,
+    "alpha": 0.39,
     "papers": 9,
-    "mix": "Trustworthy AI 5 · Language models and NLP 2 · Datasets, benchmarks, evaluation 1 · Computer vision and multimodal learning 1",
-    "mix_vi": "AI đáng tin cậy 5 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 2 · Bộ dữ liệu, benchmark và đánh giá 1 · Thị giác máy tính và học đa phương thức 1"
+    "mix": "Trustworthy AI 6 · Language models and NLP 2 · Datasets, benchmarks, evaluation 1",
+    "mix_vi": "AI đáng tin cậy 6 · Mô hình ngôn ngữ và xử lý ngôn ngữ tự nhiên 2 · Bộ dữ liệu, benchmark và đánh giá 1"
    }
   },
   "scholar": {
