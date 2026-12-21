@@ -73,7 +73,7 @@
 <details><summary>Accepted ({{ len . }})</summary>
 <ul>
 	{{- range . }}
-	<li>{{ .venue_name }} {{ .year }}{{ with .pres }} ({{ . }}){{ end }}: {{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}{{ with .pres }}{{ if in (slice "oral" "spotlight" "highlight") (lower .) }} 🎉{{ end }}{{ end }}<br><span class="note">{{ .authors }}</span></li>
+	<li>{{ .venue_name }} {{ .year }}{{ with .pres }} ({{ . }}){{ end }}: {{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}{{ with .pres }}{{ if in (slice "oral" "spotlight" "highlight") (lower .) }} 🎉{{ end }}{{ end }}{{ with .avg4 }} · avg review {{ printf "%.2f" . }}{{ end }}{{ with .cites }} · {{ . }} citation{{ if ne . 1 }}s{{ end }}{{ end }}<br><span class="note">{{ .authors }}</span></li>
 	{{- end }}
 </ul>
 </details>

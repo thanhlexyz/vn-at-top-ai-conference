@@ -1,3 +1,4 @@
+import re
 import argparse
 import collections
 import csv
@@ -212,6 +213,13 @@ def build(acc=None):
     professors = json.loads((FRONTEND / "data" / "professors.json").read_text(encoding="utf-8"))
     cutoffs = period_cutoffs()
     prof_scores = {k: professor_scores(professors, c) for k, c in cutoffs.items()}
+    cites_file = WORK / "guest_citations.json"
+    cites = json.loads(cites_file.read_text(encoding="utf-8")) if cites_file.exists() else {}
+    rev_file = WORK / "guest_reviews.json"
+    bsd.review_scores(None)
+    if rev_file.exists():
+        for f, pairs in json.loads(rev_file.read_text(encoding="utf-8")).items():
+            bsd.review_scores.table.setdefault(f, pairs)
     rows = []
     for g in guests:
         data, counted, other, leads = records_of(g, acc)
@@ -243,6 +251,13 @@ def build(acc=None):
                                                                  key=lambda r: (decided(r), r["title"].lower()), reverse=True)],
             "leads": leads[:MAX_LEADS], "leads_total": len(leads),
         })
+        for r in rows[-1]["accepted_papers"]:
+            c = cites.get(re.sub(r"[^a-z0-9]", "", r["title"].lower()))
+            if c is not None:
+                r["cites"] = c
+            m = bsd.iclr_mean4(r) if r["venue_name"] == "ICLR" else None
+            if m is not None:
+                r["avg4"] = round(m, 2)
     order = {}
     for key in cutoffs:
         ranked = sorted(rows, key=lambda r: (not r["identified"], -r["periods"][key]["score"], -r["periods"][key]["accepted"], r["name"]))
