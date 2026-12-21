@@ -6,6 +6,8 @@ other = "Not tracked"
 other = "Feedback"
 [footer_data]
 other = "Data as of {{ .Date }}, covering {{ .First }}&ndash;{{ .Last }}."
+[footer_license]
+other = "Code <a href=\"{{ .Code }}\">AGPL-3.0</a>, data <a href=\"{{ .Data }}\">ODbL</a>, text <a href=\"{{ .Text }}\">CC BY-SA 4.0</a>, &copy; Thanh Le. Logos and photos belong to their owners."
 [footer_sources]
 other = "Sources and limits"
 [lang_switch]

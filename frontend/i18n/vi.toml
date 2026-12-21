@@ -6,6 +6,8 @@ other = "Không theo dõi"
 other = "Góp ý"
 [footer_data]
 other = "Số liệu cập nhật đến ngày {{ .Date }}, giai đoạn {{ .First }}&ndash;{{ .Last }}."
+[footer_license]
+other = "Mã nguồn <a href=\"{{ .Code }}\">AGPL-3.0</a>, dữ liệu <a href=\"{{ .Data }}\">ODbL</a>, văn bản <a href=\"{{ .Text }}\">CC BY-SA 4.0</a>, &copy; Thanh Le. Logo và ảnh thuộc về chủ sở hữu."
 [footer_sources]
 other = "Nguồn và giới hạn"
 [lang_switch]

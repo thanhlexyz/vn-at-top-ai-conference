@@ -91,3 +91,27 @@ make build     # Build production site with Hugo (must have zero warnings)
 make test      # Run all 33 backend unit tests
 make publish   # Build the production site and deploy to GitHub Pages
 ```
+
+## Licence
+
+Copyright (C) 2026 Thanh Le.
+
+- **Code** (`backend/code/`, `makefile`, `frontend/layouts/`, `frontend/static/*.js`, `frontend/static/*.css`,
+  `frontend/hugo.toml`, `frontend/publish.toml`): [GNU Affero General Public License](LICENSE), version 3 or (at your
+  option) any later version, as is every other file not listed below. A modified version passed on to others must
+  come with its source under the same licence.
+- **Data** (the database in `backend/data/csv/`, `backend/data/json/` and `frontend/data/`):
+  [Open Database License 1.0](LICENSE-ODbL). Whoever publicly uses a modified copy of the database, or a work made
+  from it such as a website, must share the modified database under the ODbL.
+- **Written content** (`frontend/content/`, `frontend/i18n/`, `README.md`, `AGENT.md`):
+  [Creative Commons Attribution-ShareAlike 4.0](LICENSE-CC-BY-SA).
+
+Not covered by these licences, and belonging to their owners: the institution logos in
+`frontend/static/img/institutions/`, the researchers' photos in `frontend/static/img/people/` and the conference logos
+in `frontend/static/img/venues/`, whose sources are listed in `backend/data/csv/images.csv`. Country flags in
+`frontend/static/img/flags/` are from [flag-icons](https://github.com/lipis/flag-icons) (MIT licence). The paper
+metadata comes from [dblp](https://dblp.org) and [OpenAlex](https://openalex.org) (both CC0), from OpenReview and from
+the conferences' own pages.
+
+Versions up to commit `53f1a48` (21 December 2026) were released into the public domain under the Unlicense and
+remain so; these licences apply from the next commit on.

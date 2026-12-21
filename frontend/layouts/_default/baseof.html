@@ -80,7 +80,8 @@
 </main>
 <footer>
 	{{ with hugo.Data.meta }}{{ T "footer_data" (dict "Date" .generated_date "First" .first_year "Last" .last_year) | safeHTML }}{{ end }}
-	<a href="{{ "about/" | relLangURL }}">{{ T "footer_sources" }}</a>
+	<a href="{{ "about/" | relLangURL }}">{{ T "footer_sources" }}</a><br>
+	{{ $r := printf "https://github.com/%s/blob/main/" site.Params.repository }}{{ T "footer_license" (dict "Code" (printf "%sLICENSE" $r) "Data" (printf "%sLICENSE-ODbL" $r) "Text" (printf "%sLICENSE-CC-BY-SA" $r)) | safeHTML }}
 </footer>
 <script src="{{ "site.js" | relURL }}?v={{ readFile "static/site.js" | md5 | truncate 10 "" }}" defer></script>
 {{- with site.Params.goatcounter }}{{ if not site.Params.local }}

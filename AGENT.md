@@ -17,7 +17,9 @@ the counterpart of International cooperation. Old addresses redirect (Hugo alias
 Internal names (data files such as `institutions.json`, `venues.json`, `graph_people.json`, `img/people/`) are unchanged.
 
 
-The top level holds only `backend/`, `frontend/`, `README.md`, `makefile`, `AGENT.md`, `LICENSE` and `.gitignore`.
+The top level holds only `backend/`, `frontend/`, `README.md`, `makefile`, `AGENT.md`, `LICENSE`, `LICENSE-ODbL`, `LICENSE-CC-BY-SA` and `.gitignore`.
+
+Licensing (the maintainer's choice, December 2026, same licences as `../awesome-nnv`; the README's Licence section has the details): code AGPL-3.0-or-later, the database (CSV and JSON) ODbL 1.0, written content CC BY-SA 4.0, copyright Thanh Le (personal work, not ROARS Lab). The three license files hold the verbatim texts and are never edited (GitHub detects `LICENSE`). Logos, photos and flags are third-party and excluded; a new kind of third-party file gets a line in the README's Licence section. No per-file license headers. Versions up to `53f1a48` stay under the Unlicense.
 
 - `backend/code/`: Python scripts that collect records and write the site data (`build_site_data.py` is the core), and
   `backend/code/tests/`. Run scripts from `backend/code/`.
