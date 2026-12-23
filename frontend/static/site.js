@@ -259,7 +259,7 @@
 		else shade(table);
 	});
 
-	document.querySelectorAll(".scope-switch").forEach(function (group) {
+	document.querySelectorAll(".scope-switch:not(.period-switch)").forEach(function (group) {
 		var buttons = group.querySelectorAll("button.scope");
 		buttons.forEach(function (button) {
 			button.addEventListener("click", function () {
@@ -275,6 +275,39 @@
 			});
 		});
 	});
+
+	(function () {
+		var stats = document.querySelector(".stats[data-stats]");
+		var periods = document.querySelectorAll(".period-switch button[data-period]");
+		if (!stats && !periods.length) return;
+		var data = stats ? JSON.parse(stats.dataset.stats) : null;
+		function state() {
+			var scope = document.querySelector(".scope-switch button.scope.on[data-scope]");
+			var period = document.querySelector(".period-switch button.on[data-period]");
+			return [scope ? scope.dataset.scope : "iclr", period ? period.dataset.period : "recent"];
+		}
+		function refresh() {
+			if (!data) return;
+			var s = state(), row = data[s[0] + "_" + s[1]];
+			stats.querySelectorAll("[data-k]").forEach(function (b) { b.textContent = row[b.dataset.k]; });
+		}
+		periods.forEach(function (button) {
+			button.addEventListener("click", function () {
+				periods.forEach(function (b) {
+					var on = b === button;
+					b.classList.toggle("on", on);
+					b.setAttribute("aria-pressed", on ? "true" : "false");
+				});
+				var recent = button.dataset.period === "recent";
+				document.querySelectorAll(".scope-view button.period-toggle").forEach(function (t) {
+					if (t.closest("table").classList.contains("recent") !== recent) t.click();
+				});
+				refresh();
+			});
+		});
+		document.querySelectorAll(".scope-switch button[data-scope]").forEach(function (b) { b.addEventListener("click", refresh); });
+		refresh();
+	})();
 
 	document.querySelectorAll("button.graph-period").forEach(function (button) {
 		button.parentNode.hidden = false;

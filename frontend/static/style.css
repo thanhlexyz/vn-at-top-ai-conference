@@ -663,3 +663,11 @@ th.ent { background: rgba(20, 160, 150, 0.55) ; width: 1px ; }
 .hist-median-label { fill: var(--fg) ; font-size: 12px ; font-weight: 600 ; }
 table.guests th.grank { background: rgba(217, 130, 43, 0.35) ; }
 table.recent tr[data-recent-empty] { display: none; }
+.stats { display: flex ; flex-wrap: wrap ; gap: 0.4em 2em ; margin: 0.6em 0 0.8em ; }
+.stat { color: inherit ; text-decoration: none ; }
+.stat b { font-size: 1.5em ; font-weight: 600 ; }
+.stat .lbl { color: var(--muted) ; }
+a.stat:hover .lbl { text-decoration: underline ; }
+.switches { display: flex ; flex-wrap: wrap ; gap: 0 0.8em ; }
+.scope-view .period-toggle { pointer-events: none ; cursor: default ; text-decoration: none ; }
+.scope-view .period-toggle::after { content: none ; }

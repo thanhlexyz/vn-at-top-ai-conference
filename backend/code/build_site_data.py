@@ -1953,8 +1953,29 @@ def main():
             [(f"cv{k}", VENUE_NAME[v], {y: (cov[(v, y)]["papers"], cov[(v, y)]["with_affiliation"] < 50)
                                         for y in YEARS if (v, y) in cov and cov[(v, y)]["papers"]})
              for k, v in enumerate(g["venues"])], top_value, words) for g in VENUE_GROUPS]
+    def stat_cards(iclr, recent):
+        keys, tried, profs, insts, confs = set(), set(), set(), set(), set()
+        for p in professors:
+            for r in (p.get("accepted_papers") or []) + (p.get("not_accepted_papers") or []):
+                won = r.get("status") == "accepted"
+                if not (won or (r.get("status") in NOT_ACCEPTED and not r.get("potential"))) or (iclr and r["venue"] != "iclr"):
+                    continue
+                if recent and not (r["year"] == LAST_YEAR if iclr else is_recent(r["venue"], r["year"])):
+                    continue
+                key = (r["venue"], r["year"], re.sub(r"\W", "", r["title"].lower()))
+                tried.add(key)
+                if not won:
+                    continue
+                keys.add(key)
+                profs.add(p["slug"])
+                insts.add(p["institution_slug"])
+                confs.add(r["venue"])
+        return {"professors": len(profs), "institutions": len(insts), "accepted": len(keys), "papers": len(tried),
+                "conferences": len(confs)}
+
     write_json(DATA / "meta.json", {
         "coverage_charts": coverage_charts,
+        "stats": {f"{sc}_{pe}": stat_cards(sc == "iclr", pe == "recent") for sc in ("iclr", "all") for pe in ("recent", "total")},
         "generated_date": now.strftime("%Y-%m-%d"),
         "first_year": YEARS[0], "last_year": YEARS[-1], "years": YEARS,
         "recent_from": RECENT_FROM[:7],

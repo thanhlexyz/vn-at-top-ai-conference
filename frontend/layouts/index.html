@@ -5,7 +5,15 @@
 {{ .Content }}
 {{- $meta := hugo.Data.meta }}
 {{- $ip := hugo.Data.professors_iclr }}
-<p class="scope-switch" role="group" aria-label="{{ T "scope_label" }}"><button type="button" class="scope on" data-scope="iclr" aria-pressed="true">{{ T "scope_iclr" (dict "Year" (mod $meta.last_year 100)) }}</button><button type="button" class="scope" data-scope="all" aria-pressed="false">{{ T "scope_all" }}</button></p>
+{{- with $meta.stats }}
+<div class="stats" data-stats='{{ jsonify . }}'>
+<a class="stat" href="#professors-iclr"><b data-k="professors">{{ .iclr_recent.professors }}</b> <span class="lbl">{{ T "stat_professors" }}</span></a>
+<a class="stat" href="{{ "universities/" | relLangURL }}"><b data-k="institutions">{{ .iclr_recent.institutions }}</b> <span class="lbl">{{ T "stat_institutions" }}</span></a>
+<a class="stat" href="{{ "papers/" | relLangURL }}"><b><span data-k="accepted">{{ .iclr_recent.accepted }}</span>/<span data-k="papers">{{ .iclr_recent.papers }}</span></b> <span class="lbl">{{ T "stat_accepted" }}</span></a>
+<a class="stat" href="{{ "conferences/" | relLangURL }}"><b data-k="conferences">{{ .iclr_recent.conferences }}</b> <span class="lbl">{{ T "stat_conferences" }}</span></a>
+</div>
+{{- end }}
+<div class="switches"><p class="scope-switch" role="group" aria-label="{{ T "scope_label" }}"><button type="button" class="scope on" data-scope="iclr" aria-pressed="true">{{ T "scope_iclr" (dict "Year" (mod $meta.last_year 100)) }}</button><button type="button" class="scope" data-scope="all" aria-pressed="false">{{ T "scope_all" }}</button></p><p class="scope-switch period-switch" role="group" aria-label="{{ T "period_label" }}"><button type="button" class="scope on" data-period="recent" aria-pressed="true">{{ T "th_last_year" }}</button><button type="button" class="scope" data-period="total" aria-pressed="false">{{ T "th_total" }}</button></p></div>
 <div class="scope-view" data-scope="iclr">
 <div class="table-box">
 <p class="table-tools"><button type="button" class="more-columns" aria-expanded="false" data-names="{{ T "cols_hidden" }}" aria-controls="professors-iclr" data-show="{{ T "cols_show" }}" data-show-one="{{ T "cols_show_one" }}" data-hide="{{ T "cols_hide" }}">{{ T "cols_show" }}</button></p>
