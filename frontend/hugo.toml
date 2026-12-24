@@ -2,6 +2,7 @@ baseURL = '/'
 defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = true
 title = 'Vietnam AIRankings'
+staticDir = ['static', 'static-local']
 disableKinds = ['taxonomy', 'term', 'rss']
 
 [outputFormats.llms]

@@ -29,6 +29,8 @@ Licensing (the maintainer's choice, December 2026, same licences as `../awesome-
   one small `static/site.js` (sorting, cups, pinned columns, graph hover, feedback e-mail).
 - `makefile`: `data`, `openreview`, `affiliations`, `homepages`, `refresh`, `run`, `build`, `publish`, `test`.
 - README figures live in `frontend/static/readme/` (screenshots of the built site, in English, light mode).
+- Local extensions: templates call `partials/local/*.html` only if the file exists, and `frontend/static-local/` is a second static
+  folder for the local preview only (`publish.toml` leaves it out). Both are untracked; if `backend/work/LOCAL.md` exists, read it.
 
 **No comments in the code** (the maintainer's rule, 2026-11-25): no comments or docstrings in Python, the makefile,
 templates (`{{/* */}}`, `<!-- -->`), JavaScript, CSS, TOML, SVG or `.gitignore`. Explanations belong in this file; commit 4118d8b is the last one with the old code comments.

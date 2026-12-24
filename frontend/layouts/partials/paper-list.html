@@ -11,6 +11,7 @@
 		{{- if .unofficial }}<span class="tag own">{{ T "unofficial" }}</span>{{ end }}
 		{{ with .spotlight_mean }} <span class="tag likely-spotlight" title="{{ T "tip_spotlight" (dict "Mean" .) }}">{{ T "likely_spotlight" }}</span> 🎉{{ end }}
 		{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}
+		{{- if templates.Exists "partials/local/paper.html" }}{{ partial "local/paper.html" .url }}{{ end }}
 		{{- with .reviews }} <span class="note scores" title="{{ T "tip_review_scores" }}">{{ T "th_review_scores" }}: {{ . }}</span>{{ end }}
 		{{- with .reason }}<br><span class="note">{{ T "not_counted" (dict "Reason" (partial "reason.html" .)) }}</span>{{ end }}
 		{{- if site.Params.local }}{{ with .note }}<br><span class="note">{{ . }}</span>{{ end }}{{ end }}

@@ -9,6 +9,7 @@
 	<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
 	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
 	<link rel="stylesheet" type="text/css" href="{{ "style.css" | relURL }}?v={{ readFile "static/style.css" | md5 | truncate 10 "" }}">
+	{{- if templates.Exists "partials/local/head.html" }}{{ partial "local/head.html" . }}{{ end }}
 	{{- $desc := partial "description.html" . }}
 	{{- $image := "" }}
 	{{- if and (eq .Section "professors") .Params.key }}{{ with index (where hugo.Data.professors "slug" .Params.key) 0 }}{{ $image = .image }}{{ end }}{{ end }}
