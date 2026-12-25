@@ -1,6 +1,5 @@
 ---
 title: "Hợp tác trong nước"
-aliases: ["/graph-people/", "/graph-professors/"]
 layout: "graph"
 data: "graph_people"
 description: "Mạng lưới đồng tác giả giữa các giảng viên tại Việt Nam qua các bài báo được nhận, bị từ chối và workshop."

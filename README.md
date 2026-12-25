@@ -1,4 +1,4 @@
-# Vietnam AIRankings
+# AIranking
 
 An open-source, data-driven bilingual (Vietnamese / English) static site that tracks and benchmarks scientific publications from faculty at Vietnamese universities at premier international conferences in artificial intelligence and robotics.
 
@@ -9,11 +9,11 @@ Publications are tracked from 2020 onward across thirteen flagship conferences i
 - **NLP:** ACL, EMNLP
 - **RB (robotics):** ICRA, IROS, RSS
 
-**Live Website:** <https://thanhle.xyz/ranking>
+**Live Website:** <https://airank.thanhle.xyz/>
 
 ### Sample data: top 10 by CSRankings score (2026-11-26)
 
-Accepted main-track papers per area (unofficial acceptances included) and the CSRankings score; the full table is on the [live site](https://thanhle.xyz/ranking).
+Accepted main-track papers per area (unofficial acceptances included) and the CSRankings score; the full table is on the [live site](https://airank.thanhle.xyz/).
 
 | # | Professor | University | AI | ML | CV | NLP | RB | CSRankings score |
 |---:|---|---|---:|---:|---:|---:|---:|---:|
@@ -28,11 +28,11 @@ Accepted main-track papers per area (unofficial acceptances included) and the CS
 | 9 | Quản Thành Thơ | HCMUT | 1 | 1 | 0 | 5 | 0 | 1.47 |
 | 10 | Phạm Văn Cảnh | Phenikaa | 4 | 1 | 0 | 0 | 0 | 1.25 |
 
-![Accepted, recorded rejected and estimated rejected papers of all listed professors per year](frontend/static/readme/submissions.png)
+![Accepted, recorded rejected and estimated rejected papers of all listed professors per year](frontend/readme/submissions.png)
 
 *Submissions per year across all listed faculty: accepted papers, recorded rejections (all ICLR submissions, public NeurIPS rejections, and Findings papers), and estimated submissions at non-disclosing venues projected from each professor's ICLR record using Laplace smoothing.*
 
-![Domestic cooperation graph: professors on the list joined by the papers they share](frontend/static/readme/domestic-cooperation.png)
+![Domestic cooperation graph: professors on the list joined by the papers they share](frontend/readme/domestic-cooperation.png)
 
 *Domestic cooperation: each circle is a professor on the list, coloured by university. Lines join co-authors, and the number on a line counts their shared papers.*
 
@@ -50,7 +50,7 @@ Accepted main-track papers per area (unofficial acceptances included) and the CS
 
 ## How to Maintain
 
-The site is designed to be maintained with the assistance of an AI coding agent (such as Claude Code or Gemini via Antigravity) through natural language requests. All operational rules and maintenance workflows are documented in [AGENT.md](AGENT.md).
+The site is designed to be maintained with the assistance of an AI coding agent (such as Gemini via Antigravity) through natural language requests. All operational rules and maintenance workflows are documented in [AGENT.md](AGENT.md).
 
 Common maintenance requests:
 - *"Track `<OpenReview profile URL>`, they are a lecturer at `<university>`."*

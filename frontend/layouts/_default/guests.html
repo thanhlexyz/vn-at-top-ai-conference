@@ -9,7 +9,7 @@
 	Papers count when they are on the person's OpenReview profile, when they are named on an acceptance the site records for a professor, when a publication title on that profile is in an official list, or when the paper lists them under their name at an institution from their OpenReview history. Name-only matches are leads, not counted.
 </p>
 <div class="scroll">
-<table class="guests" id="guests-table" data-shade>
+<table class="guests" id="guests-table" data-shade="grank:-1" data-default-total>
 	<thead>
 	<tr>
 		<th rowspan="2" class="l">Name</th>
@@ -27,7 +27,7 @@
 		{{- $te := $t.entropy }}{{ $re := $r.entropy }}
 		{{- $ts := cond (ne $te nil) (printf "background: rgba(20, 160, 150, %v)" (cond (ne $te nil) (index (default (dict) $te) "alpha") 0)) "" }}
 		{{- $rs := cond (ne $re nil) (printf "background: rgba(20, 160, 150, %v)" (cond (ne $re nil) (index (default (dict) $re) "alpha") 0)) "" }}
-		<td class="{{ if $te }}ent{{ else }}ent na{{ end }}" style="{{ $ts | safeCSS }}" title="{{ with $te }}{{ T "tip_entropy_cell" (dict "Papers" .papers "Mix" .mix) }}{{ else }}{{ T "tip_entropy_na" }}{{ end }}" data-style="{{ $ts }}" data-alt-style="{{ $rs }}" data-alt-class="{{ if $re }}ent{{ else }}ent na{{ end }}" data-alt-title="{{ with $re }}{{ T "tip_entropy_cell" (dict "Papers" .papers "Mix" .mix) }}{{ else }}{{ T "tip_entropy_na" }}{{ end }}" data-alt="{{ with $re }}{{ printf "%.2f" (float .value) }}{{ else }}&ndash;{{ end }}">{{ with $te }}{{ printf "%.2f" (float .value) }}{{ else }}&ndash;{{ end }}</td>
+		<td class="{{ if $te }}ent{{ else }}ent na{{ end }}" style="{{ $ts | safeCSS }}" title="{{ with $te }}{{ T "tip_entropy_cell" (dict "Papers" .papers "Mix" .mix) }}{{ else }}{{ T "tip_entropy_na" }}{{ end }}" data-alt-style="{{ $rs }}" data-alt-class="{{ if $re }}ent{{ else }}ent na{{ end }}" data-alt-title="{{ with $re }}{{ T "tip_entropy_cell" (dict "Papers" .papers "Mix" .mix) }}{{ else }}{{ T "tip_entropy_na" }}{{ end }}" data-alt="{{ with $re }}{{ printf "%.2f" (float .value) }}{{ else }}&ndash;{{ end }}">{{ with $te }}{{ printf "%.2f" (float .value) }}{{ else }}&ndash;{{ end }}</td>
 		<td class="grank" data-alt-class="grank" data-alt="{{ with $r.rank }}{{ . }} / {{ $d.professors }}{{ else }}–{{ end }}">{{ with $t.rank }}{{ . }} / {{ $d.professors }}{{ else }}–{{ end }}</td>
 		<td class="good" data-alt-class="good" data-alt="{{ $r.accepted }}">{{ $t.accepted }}</td>
 		<td class="bad" data-alt-class="bad" data-alt="{{ $r.not_accepted }}">{{ $t.not_accepted }}</td>

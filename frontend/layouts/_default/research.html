@@ -14,7 +14,9 @@ ul.ch-index .gist a { color: var(--fg) ; font-weight: normal ; text-decoration: 
 ul.ch-index .gist a:hover, ul.ch-index .gist a:focus-visible { color: var(--link) ; text-decoration-color: var(--link) ; }
 ul.ch-index > li > a:not(.lg) { font-weight: 700 ; }
 ul.ch-index ul.gl { margin: 0.2em 0 0 0 ; padding-left: 1.3em ; list-style: disc ; }
+ul.ch-index ul.gl.one { list-style: none ; padding-left: 0 ; }
 ul.ch-index ul.gl li { margin: 0.2em 0 ; }
+ul.ch-index ul.gl li[hidden] { display: none ; }
 ul.ch-index .cnt { color: var(--muted) ; font-size: 0.88em ; white-space: nowrap ; }
 ul.ch-index .inst { color: var(--muted) ; font-size: 0.9em ; }
 .ch-filter { display: flex ; flex-wrap: wrap ; gap: 0.4em ; position: sticky ; top: 0 ; z-index: 5 ; background: color-mix(in srgb, var(--link) 12%, var(--bg)) ; padding: 0.6em 0.8em ; border: 1px solid color-mix(in srgb, var(--link) 35%, var(--bg)) ; border-radius: 6px ; }
@@ -31,13 +33,12 @@ h2.ch-area .n { color: var(--muted) ; font-weight: normal ; font-size: 0.85em ; 
 {{- $pending := where .professors "done" false }}
 {{- if $pending }}<p class="note">✅ {{ T "ch_done" }} · 🚧 {{ T "ch_building" }}</p>{{ end }}
 <p class="ch-filter"><button type="button" data-area="" aria-pressed="true">{{ T "ch_all_topics" }} ({{ len .professors }})</button> {{ range .areas }}<button type="button" data-area="{{ .key }}" aria-pressed="false">{{ if $vi }}{{ .title_vi }}{{ else }}{{ .title }}{{ end }} ({{ .count }})</button> {{ end }}</p>
-<ul class="ch-index" id="ch-list">
+<ul class="ch-index" id="ch-list" data-tip-score="{{ T "ch_top_score_tip" }}" data-tip-line="{{ T "ch_line_tip" }}">
 {{- range .professors }}{{ $p := . }}
-	<li data-areas="{{ range .areas }}{{ .key }}:{{ .score }} {{ end }}" data-score="{{ .score }}">{{ if $pending }}<span class="st" title="{{ cond .done (T "ch_done") (T "ch_building") }}">{{ if .done }}✅{{ else }}🚧{{ end }}</span>{{ end }}{{ with .logo }} <a class="lg" href="{{ printf "universities/%s/" $p.institution_slug | relLangURL }}" tabindex="-1"><img class="mini" src="{{ . | relURL }}" alt="{{ $p.institution }}" title="{{ $p.institution_name }}" loading="lazy"></a>{{ else }}<span class="lgph"></span>{{ end }} <a href="{{ printf "research/%s/" .slug | relLangURL }}"><strong>{{ if $vi }}{{ .name_vi }}{{ else }}{{ .name }}{{ end }}</strong></a> <span class="inst">({{ .institution }} · <span class="sc" title="{{ T "ch_top_score_tip" }}"><b>{{ printf "%.2f" .score }}</b></span>)</span> {{- $base := printf "href=\"%s#" (printf "research/%s/" .slug | relLangURL) }}
-	<div class="gist" data-area="">
-	{{- if .gist_list }}<ul class="gl">{{ range .gist_list }}<li data-topic="{{ .key }}"{{ if not .score }} class="zero"{{ end }}>{{ replace (cond $vi .vi .en) "href=\"#" $base | safeHTML }} <span class="cnt" title="{{ T "ch_line_tip" }}">({{ T "ch_n_papers" (int .n) }} · {{ printf "%.2f" .score }})</span></li>{{ end }}</ul>
-	{{- else }}{{ if $vi }}{{ .focus_vi }}{{ else }}{{ .focus }}{{ end }}{{ end }}</div>
-	{{- range $k, $v := .gists }}<div class="gist" data-area="{{ $k }}" hidden>{{ replace (cond $vi $v.vi $v.en) "href=\"#" $base | safeHTML }} <span class="cnt" title="{{ T "ch_line_tip" }}">({{ T "ch_n_papers" (int $v.n) }} · {{ printf "%.2f" $v.score }})</span></div>{{ end }}</li>
+	<li data-areas="{{ range .areas }}{{ .key }}:{{ .score }} {{ end }}" data-score="{{ .score }}">{{ if $pending }}<span class="st" title="{{ cond .done (T "ch_done") (T "ch_building") }}">{{ if .done }}✅{{ else }}🚧{{ end }}</span>{{ end }}{{ with .logo }} <a class="lg" href="{{ printf "universities/%s/" $p.institution_slug | relLangURL }}" tabindex="-1"><img class="mini" src="{{ . | relURL }}" alt="{{ $p.institution }}" title="{{ $p.institution_name }}" loading="lazy"></a>{{ else }}<span class="lgph"></span>{{ end }} <a href="{{ printf "research/%s/" .slug | relLangURL }}"><strong>{{ if $vi }}{{ .name_vi }}{{ else }}{{ .name }}{{ end }}</strong></a> <span class="inst">({{ .institution }} · <span class="sc"><b>{{ printf "%.2f" .score }}</b></span>)</span> {{- $base := printf "href=\"%s#" (printf "research/%s/" .slug | relLangURL) }}
+	<div class="gist">
+	{{- if .gist_list }}<ul class="gl">{{ range .gist_list }}<li data-topic="{{ .key }}"{{ if not .score }} class="zero"{{ end }}>{{ replace (cond $vi .vi .en) "href=\"#" $base | safeHTML }} <span class="cnt">({{ T "ch_n_papers" (int .n) }} · {{ printf "%.2f" .score }})</span></li>{{ end }}</ul>
+	{{- else }}{{ if $vi }}{{ .focus_vi }}{{ else }}{{ .focus }}{{ end }}{{ end }}</div></li>
 {{- end }}
 </ul>
 <p class="table-tools"><button type="button" class="ch-more" hidden data-show="{{ T "ch_more_show" }}" data-hide="{{ T "ch_more_hide" }}"></button></p>
@@ -45,6 +46,8 @@ h2.ch-area .n { color: var(--muted) ; font-weight: normal ; font-size: 0.85em ; 
 (function () {
 	var list = document.getElementById("ch-list"), items = Array.prototype.slice.call(list.children);
 	var buttons = document.querySelectorAll(".ch-filter button");
+	if (list.dataset.tipScore) list.querySelectorAll(".sc").forEach(function (el) { el.title = list.dataset.tipScore; });
+	if (list.dataset.tipLine) list.querySelectorAll(".cnt").forEach(function (el) { el.title = list.dataset.tipLine; });
 	function scoreIn(li, key) {
 		if (!key) return parseFloat(li.dataset.score) || 0;
 		var m = (" " + li.dataset.areas).match(new RegExp(" " + key + ":([0-9.]+)"));
@@ -54,7 +57,7 @@ h2.ch-area .n { color: var(--muted) ; font-weight: normal ; font-size: 0.85em ; 
 	more.addEventListener("click", function () { list.classList.toggle("all"); label(); stripe(); });
 	function label() {
 		var n = Array.prototype.filter.call(list.querySelectorAll("li.zero:not([hidden])"), function (el) {
-			return !(el.parentElement && el.parentElement.closest("li.zero"));
+			return !(el.parentElement && el.parentElement.closest("li.zero")) && !el.closest("li[hidden]");
 		}).length;
 		more.hidden = n === 0;
 		more.textContent = list.classList.contains("all") ? more.dataset.hide : more.dataset.show.replace("{n}", n);
@@ -71,9 +74,14 @@ h2.ch-area .n { color: var(--muted) ; font-weight: normal ; font-size: 0.85em ; 
 		items.sort(function (a, b) { return scoreIn(b, key) - scoreIn(a, key); });
 		items.forEach(function (li) {
 			var v = scoreIn(li, key);
-			li.hidden = key && v < 0;
-			var pick = li.querySelector('.gist[data-area="' + key + '"]') || li.querySelector('.gist[data-area=""]');
-			li.querySelectorAll(".gist").forEach(function (g) { g.hidden = g !== pick; });
+			li.hidden = !!(key && v < 0);
+			var ul = li.querySelector("ul.gl");
+			if (ul) {
+				ul.classList.toggle("one", !!key);
+				Array.prototype.forEach.call(ul.children, function (sub) {
+					sub.hidden = !!(key && sub.dataset.topic !== key);
+				});
+			}
 			li.classList.toggle("zero", v === 0);
 			var sc = li.querySelector(".sc b");
 			if (sc && v >= 0) sc.textContent = v.toFixed(2);

@@ -5,14 +5,14 @@ lecturers and professors in Vietnam at thirteen AI and robotics conferences, gro
 file tells you how to carry them out. Read it before changing anything. It is the only instruction file: keep it up to date
 when the code or the rules change.
 
-Live site: <https://thanhlexyz.github.io/vn-at-top-ai-conference/>
+Live site: <https://airank.thanhle.xyz/>
 
 ## Layout
 
 Naming (the maintainer's choice, 2026-11-25), in both languages and in the addresses: **universities**
 (`/universities/`, formerly `/institutions/`), **conferences** (`/conferences/`, formerly `/venues/`), **professors**,
 and the professors' graph is **Domestic cooperation** (`/domestic/`, formerly `/graph-people/` and `/graph-professors/`),
-the counterpart of International cooperation. Old addresses redirect (Hugo aliases; `write_stubs(..., former=...)`).
+the counterpart of International cooperation. `professors/_index.*.md` sets `build: { render: never }` so `/professors/` is not rendered alongside the front page.
 "Institutions" stays only where companies and institutes are included (the co-author institutions on university pages).
 Internal names (data files such as `institutions.json`, `venues.json`, `graph_people.json`, `img/people/`) are unchanged.
 
@@ -28,7 +28,7 @@ Licensing (the maintainer's choice, December 2026, same licences as `../awesome-
 - `frontend/`: Hugo site, own layouts (no theme), data in `frontend/data/*.json`, strings in `frontend/i18n/{en,vi}.toml`,
   one small `static/site.js` (sorting, cups, pinned columns, graph hover, feedback e-mail).
 - `makefile`: `data`, `openreview`, `affiliations`, `homepages`, `refresh`, `run`, `build`, `publish`, `test`.
-- README figures live in `frontend/static/readme/` (screenshots of the built site, in English, light mode).
+- README figures live in `frontend/readme/` (screenshots of the built site, in English, light mode).
 - Local extensions: templates call `partials/local/*.html` only if the file exists, and `frontend/static-local/` is a second static
   folder for the local preview only (`publish.toml` leaves it out). Both are untracked; if `backend/work/LOCAL.md` exists, read it.
 
@@ -478,8 +478,8 @@ and needs the OpenReview variables; extend its `PMLR_VOLUME` (ICML) and `DOMAINS
 
 - Commit with the repository's own identity and a UTC date: `TZ=UTC git commit ...`, author
   `thanhlexyz <thanhlexyz@users.noreply.github.com>` (repo-local config). End the message with the attribution
-  trailer your harness gives (currently `Co-Authored-By: Claude ... <noreply@anthropic.com>`). Never commit with
-  the local time zone; check `git log --format=%ad` if unsure.
+  trailer your harness gives for Gemini, if any. Never commit with the local time zone; check `git log --format=%ad`
+  if unsure.
 - `git push origin main`, then `make publish PYTHON=<python>`: it prints open flags (`open_flags.py`), builds with
   `frontend/publish.toml`, commits the built site in a throwaway repository (UTC date, repository identity) and
   force-pushes it to the `gh-pages` branch (GitHub Pages, "Deploy from a branch"), then asks GitHub Pages to build

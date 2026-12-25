@@ -1,7 +1,7 @@
 baseURL = '/'
 defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = true
-title = 'Vietnam AIRankings'
+title = 'AIranking'
 staticDir = ['static', 'static-local']
 disableKinds = ['taxonomy', 'term', 'rss']
 
@@ -18,21 +18,21 @@ disableKinds = ['taxonomy', 'term', 'rss']
   showNonAcceptedTitles = true
   showOtdScores = true
   local = true
-  repository = 'thanhlexyz/vn-at-top-ai-conference'
+  repository = 'thanhlexyz/airank'
 
 [languages]
   [languages.en]
     label = 'English'
     locale = 'en-us'
     weight = 2
-    title = 'Vietnam AIRankings'
+    title = 'AIranking'
     [languages.en.params]
       description = 'Papers of professors and lecturers in Vietnam at thirteen top AI and robotics conferences (AAAI, IJCAI, ICLR, NeurIPS, ICML, CVPR, ICCV, ECCV, ACL, EMNLP, ICRA, IROS, RSS) since 2020, ranked by CSRankings score.'
   [languages.vi]
     label = 'Tiếng Việt'
     locale = 'vi-vn'
     weight = 1
-    title = 'Vietnam AIRankings'
+    title = 'AIranking'
     [languages.vi.params]
       description = 'Số bài của giảng viên tại Việt Nam ở mười ba hội nghị AI và robot hàng đầu (AAAI, IJCAI, ICLR, NeurIPS, ICML, CVPR, ICCV, ECCV, ACL, EMNLP, ICRA, IROS, RSS) từ năm 2020, xếp hạng theo điểm CSRankings.'
 

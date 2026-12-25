@@ -26,7 +26,7 @@ build:
 	rm -rf frontend/public
 	cd frontend && hugo
 
-PAGES_REPO ?= thanhlexyz/vn-at-top-ai-conference
+PAGES_REPO ?= thanhlexyz/airank
 PAGES_REMOTE ?= $(shell git remote get-url origin)
 GIT_NAME := $(shell git config user.name)
 GIT_EMAIL := $(shell git config user.email)
@@ -34,8 +34,8 @@ GIT_EMAIL := $(shell git config user.email)
 publish:
 	@cd backend/code && $(PYTHON) open_flags.py
 	rm -rf frontend/public
-	cd frontend && hugo --config hugo.toml,publish.toml
-	$(PYTHON) backend/code/old_vi_redirects.py frontend/public https://thanhlexyz.github.io/vn-at-top-ai-conference/
+	cd frontend && hugo --config hugo.toml,publish.toml --minify
+	cp frontend/public/en/llms.txt frontend/public/llms.txt
 	touch frontend/public/.nojekyll
 	cd frontend/public && git init -q -b gh-pages --object-format=sha1 && git add -A \
 		&& TZ=UTC git -c user.name="$(GIT_NAME)" -c user.email="$(GIT_EMAIL)" commit -q -m "site of $$(date -u +%F)" \

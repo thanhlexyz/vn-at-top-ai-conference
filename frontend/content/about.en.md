@@ -3,7 +3,7 @@ title: "About"
 toc: true
 ---
 
-**Vietnam AIRankings** is an open-source, data-driven project that tracks publications by Vietnamese university faculty at premier international artificial intelligence and robotics conferences.
+**AIranking** is an open-source, data-driven project that tracks publications by Vietnamese university faculty at premier international artificial intelligence and robotics conferences.
 
 In computer science, peer-reviewed flagship conferences are the primary conferences for publishing cutting-edge research. By tracking publications from 2020 onward across 13 top conferences in AI, Machine Learning, Computer Vision, Natural Language Processing, and Robotics, this site aims to provide a transparent, objective overview of academic AI research originating from universities in Vietnam.
 
@@ -88,9 +88,9 @@ These pages provide summaries rather than qualitative evaluations. They contain 
 
 ## Credits & Resources
 
-This project was conceived, designed, and curated by **Thanh Le** ([thanhle.xyz](http://thanhle.xyz)), built with the assistance of [Claude](https://www.anthropic.com/claude), with writing and editorial revisions assisted by [Gemini](https://gemini.google.com/). I created this site out of personal curiosity to offer a transparent reference for the Vietnamese academic community and anyone following AI research in Vietnam.
+This project was conceived, designed, and curated by **Thanh Le** ([thanhle.xyz](http://thanhle.xyz)), built with the assistance of [Gemini](https://gemini.google.com/). I created this site out of personal curiosity to offer a transparent reference for the Vietnamese academic community and anyone following AI research in Vietnam.
 
-The code and data are open source on [GitHub](https://github.com/thanhlexyz/vn-at-top-ai-conference). If you find this site useful, please consider giving it a ⭐ on GitHub, and feel free to submit corrections on the [Feedback](../feedback/) page. Visitor statistics use [GoatCounter](https://www.goatcounter.com/), which sets no cookies and stores no personal data.
+The code and data are open source on [GitHub](https://github.com/thanhlexyz/airank). If you find this site useful, please consider giving it a ⭐ on GitHub, and feel free to submit corrections on the [Feedback](../feedback/) page. Visitor statistics use [GoatCounter](https://www.goatcounter.com/), which sets no cookies and stores no personal data.
 
 **Acknowledgements:**
 - **Dr. [Vo Sy Nam](https://vingen.vinbigdata.org/teams/vo-sy-nam/):** For insightful feedback and suggesting a recent view of the numbers, now the **Last year** view that the tables and graphs open on, starting from the [front page](../).

@@ -1,6 +1,5 @@
 ---
 title: "Domestic cooperation"
-aliases: ["/graph-people/", "/graph-professors/"]
 layout: "graph"
 data: "graph_people"
 description: "Co-authorship network among faculty in Vietnam across accepted, rejected, and workshop papers."

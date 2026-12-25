@@ -3,7 +3,7 @@ title: "Giới thiệu"
 toc: true
 ---
 
-**Vietnam AIRankings** là dự án mã nguồn mở định hướng dữ liệu (open-source, data-driven), nhằm theo dõi và thống kê các công bố khoa học của đội ngũ giảng viên tại các trường đại học ở Việt Nam tại các hội nghị quốc tế hàng đầu về trí tuệ nhân tạo.
+**AIranking** là dự án mã nguồn mở định hướng dữ liệu (open-source, data-driven), nhằm theo dõi và thống kê các công bố khoa học của đội ngũ giảng viên tại các trường đại học ở Việt Nam tại các hội nghị quốc tế hàng đầu về trí tuệ nhân tạo.
 
 Trong ngành khoa học máy tính, các hội nghị chuyên ngành hàng đầu (top-tier conferences) là nơi công bố những nghiên cứu mới nhất và có sức ảnh hưởng học thuật lớn nhất. Bằng việc theo dõi dữ liệu từ năm 2020 đến nay tại 13 hội nghị hàng đầu thuộc năm phân ngành (AI, Machine Learning, Computer Vision, NLP và Robotics), dự án hướng tới cung cấp một góc nhìn khách quan, minh bạch và toàn diện về năng lực nghiên cứu AI tại các trường đại học ở Việt Nam.
 
@@ -90,9 +90,9 @@ Các trang nội dung này mang tính tóm tắt tổng hợp chứ không phả
 
 ## Thông tin dự án và lời cảm ơn
 
-Dự án này do **Lê Thành** ([thanhle.xyz](http://thanhle.xyz)) lên ý tưởng, thiết kế và quản lý nội dung, được xây dựng với sự trợ giúp của [Claude](https://www.anthropic.com/claude) và biên tập, hoàn thiện văn phong với sự hỗ trợ của [Gemini](https://gemini.google.com/). Tôi thực hiện trang web này từ sự tò mò cá nhân, với hy vọng đóng góp một nguồn tham khảo minh bạch, hữu ích cho cộng đồng học thuật và những ai quan tâm đến nghiên cứu AI tại Việt Nam.
+Dự án này do **Lê Thành** ([thanhle.xyz](http://thanhle.xyz)) lên ý tưởng, thiết kế và quản lý nội dung, được xây dựng với sự hỗ trợ của [Gemini](https://gemini.google.com/). Tôi thực hiện trang web này từ sự tò mò cá nhân, với hy vọng đóng góp một nguồn tham khảo minh bạch, hữu ích cho cộng đồng học thuật và những ai quan tâm đến nghiên cứu AI tại Việt Nam.
 
-Toàn bộ mã nguồn và dữ liệu được công khai tại [GitHub](https://github.com/thanhlexyz/vn-at-top-ai-conference). Nếu thấy trang hữu ích, bạn có thể tặng dự án một ngôi sao ⭐ trên GitHub, hoặc gửi thông tin bổ sung, đính chính qua trang [Góp ý](../feedback/). Lượt truy cập được thống kê bằng [GoatCounter](https://www.goatcounter.com/) (không dùng cookie và không lưu dữ liệu cá nhân).
+Toàn bộ mã nguồn và dữ liệu được công khai tại [GitHub](https://github.com/thanhlexyz/airank). Nếu thấy trang hữu ích, bạn có thể tặng dự án một ngôi sao ⭐ trên GitHub, hoặc gửi thông tin bổ sung, đính chính qua trang [Góp ý](../feedback/). Lượt truy cập được thống kê bằng [GoatCounter](https://www.goatcounter.com/) (không dùng cookie và không lưu dữ liệu cá nhân).
 
 **Lời cảm ơn:**
 - **TS. [Võ Sỹ Nam](https://vingen.vinbigdata.org/teams/vo-sy-nam/):** Đã góp ý và gợi ý xem riêng số liệu gần đây để thấy rõ bước chuyển của nghiên cứu AI, nay là chế độ **Năm qua** mà các bảng và đồ thị hiển thị đầu tiên, bắt đầu từ [trang chủ](../).

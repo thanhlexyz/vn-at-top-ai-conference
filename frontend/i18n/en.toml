@@ -116,16 +116,10 @@ other = "same university*"
 other = "average number of co-authors per paper who are at the professor's own university"
 [th_other_institutions]
 other = "other institutions*"
-[th_not_judged]
-other = "Not judged"
 [th_public]
 other = "Rejected papers public?"
-[tip_rejected]
-other = "rejected, withdrawn or desk-rejected"
 [tip_rejected_total]
 other = "rejected, withdrawn or desk-rejected, where public: all of ICLR, and the papers authors made public elsewhere"
-[tip_rejected_est]
-other = "rejections on record (ICLR, public NeurIPS rejections, Findings) plus the papers estimated to have been rejected at the conferences that hide them, from each professor's own ICLR record (see About)"
 [tip_rejected_est_venue]
 other = "counted at ICLR; estimated elsewhere from the ICLR record of each paper's listed authors"
 [tip_own_institution]
@@ -144,8 +138,6 @@ other = "most co-authors on one paper, accepted or not, workshop papers included
 other = "average number of co-authors per paper who are at an institution outside Vietnam"
 [tip_other_institutions]
 other = "average number of co-authors per paper who are at another university or institution, in Vietnam or abroad"
-[tip_not_judged]
-other = "accepted papers without an affiliation for each author, left out"
 [tip_rejected_where_public]
 other = "rejected, withdrawn or desk-rejected, where public"
 
@@ -250,15 +242,6 @@ other = "Workshop papers found on OpenReview and papers placed in Findings, for 
 other = "Before joining a Vietnamese university"
 [before_vietnam_note]
 other = "Papers from before the year this person's post in Vietnam began, which the site does not count."
-
-[prof_list_majority]
-other = "Papers with a majority of authors from the professor's university"
-[prof_list_majority_note]
-other = "Accepted papers on which more than half of the authors list the professor's current university; papers without an affiliation for each author are left out of this table and the next."
-[prof_list_first]
-other = "Papers with a first author from the professor's university"
-[prof_list_first_note]
-other = "Accepted papers whose first author lists the professor's current university."
 
 [inst_professors]
 other = "Professors"

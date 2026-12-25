@@ -184,7 +184,12 @@
 
 	function shade(table) {
 		if (!table.hasAttribute("data-shade")) return;
-		[["score", 1], ["grank", -1], ["good", 1], ["bad", 1], ["sub", 1], ["rate", 1]].forEach(function (pair) {
+		var cols = [["score", 1], ["good", 1], ["bad", 1], ["sub", 1], ["rate", 1]];
+		(table.dataset.shade || "").split(/\s+/).filter(Boolean).forEach(function (spec) {
+			var parts = spec.split(":");
+			cols.push([parts[0], parseInt(parts[1], 10) || 1]);
+		});
+		cols.forEach(function (pair) {
 			var cells = Array.prototype.filter.call(table.tBodies[0].querySelectorAll("td." + pair[0]), function (td) {
 				return !td.classList.contains("na") && !td.hasAttribute("data-last") && number(td.textContent.trim()) !== null;
 			});
@@ -203,6 +208,13 @@
 			});
 		});
 	}
+
+	document.querySelectorAll("table[data-tip-bad], table[data-tip-trivial], table[data-tip-ent-na]").forEach(function (table) {
+		var b = table.dataset.tipBad, t = table.dataset.tipTrivial, e = table.dataset.tipEntNa;
+		if (b) table.querySelectorAll("td.bad:not([title])").forEach(function (td) { td.title = b; });
+		if (t) table.querySelectorAll("td.rate.trivial:not([title])").forEach(function (td) { td.title = t; });
+		if (e) table.querySelectorAll("td.ent.na:not([title]):not([data-alt-title])").forEach(function (td) { td.title = e; });
+	});
 
 	document.querySelectorAll("button.period-toggle").forEach(function (button) {
 		var table = button.closest("table");
@@ -226,13 +238,13 @@
 			flip(button, "title", "data-alt-title");
 			table.querySelectorAll("td[data-alt]").forEach(function (td) {
 				flip(td, "html", "data-alt");
-				flip(td, "class", "data-alt-class");
-				flip(td, "title", "data-alt-title");
-				flip(td, "last", "data-alt-last");
-				if (/^(avg|ent)( na)?$/.test(td.className) || /^(avg|ent)( na)?$/.test(td.getAttribute("data-alt-class") || "")) {
+				if (td.hasAttribute("data-alt-class")) flip(td, "class", "data-alt-class");
+				if (td.hasAttribute("data-alt-title")) flip(td, "title", "data-alt-title");
+				if (td.hasAttribute("data-alt-last")) flip(td, "last", "data-alt-last");
+				if (td.hasAttribute("data-alt-style")) {
 					var now = td.getAttribute("data-alt-style") || "";
 					td.setAttribute("data-alt-style", td.getAttribute("style") || "");
-					td.setAttribute("style", now);
+					if (now) td.setAttribute("style", now); else td.removeAttribute("style");
 				}
 			});
 			Array.prototype.forEach.call(body.rows, function (tr) {
@@ -255,7 +267,7 @@
 			shade(table);
 			window.dispatchEvent(new Event("resize"));
 		});
-		if (table.id !== "guests-table") button.click();
+		if (!table.hasAttribute("data-default-total")) button.click();
 		else shade(table);
 	});
 

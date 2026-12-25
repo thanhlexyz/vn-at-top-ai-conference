@@ -1,28 +1,17 @@
-{{- $rows := . }}{{ $id := "professors-table" }}{{ $marks := true }}{{ $avg := false }}{{ $ent := false }}{{ $areas := true }}{{ $compact := false }}{{ $podium := false }}{{ $rank := false }}{{ $brief := false }}{{ $lite := false }}
-{{- if reflect.IsMap . }}{{ with .id }}{{ $id = . }}{{ end }}{{ if .nomarks }}{{ $marks = false }}{{ end }}{{ if .avg }}{{ $avg = true }}{{ end }}{{ if .ent }}{{ $ent = true }}{{ end }}{{ if .noareas }}{{ $areas = false }}{{ end }}{{ $rows = .rows }}{{ $compact = .compact }}{{ $podium = .podium }}{{ $rank = or .rank .podium }}{{ $brief = .brief }}{{ $lite = .lite }}{{ end }}
-{{- $period := or $brief $lite }}
-{{- $last := hugo.Data.meta.last_year }}
+{{- $rows := .rows }}{{ $id := .id | default "professors-table" }}{{ $marks := not .nomarks }}{{ $avg := .avg }}{{ $ent := .ent }}{{ $areas := not .noareas }}{{ $podium := .podium }}{{ $rank := or .rank .podium }}{{ $brief := .brief }}{{ $lite := .lite }}
 {{- $topics := (hugo.Data.challenge_topics.topics | default slice) }}
 {{- $from := time.Format (T "recent_from_layout") (time.AsTime (printf "%s-01" hugo.Data.meta.recent_from)) }}
 <div class="scroll pinned top">
-<table{{ if $podium }} class="podium{{ if $brief }} collapsed rows-collapsed{{ end }}{{ if $lite }} collapsed{{ end }}"{{ else if $brief }} class="collapsed rows-collapsed"{{ else if $lite }} class="collapsed"{{ end }}{{ if $brief }} id="{{ $id }}" data-shade data-collapsible data-rows-collapsible{{ end }}{{ if $lite }} id="inst-professors" data-collapsible{{ end }}>
+<table{{ if $podium }} class="podium{{ if $brief }} collapsed rows-collapsed{{ end }}{{ if $lite }} collapsed{{ end }}"{{ else if $brief }} class="collapsed rows-collapsed"{{ else if $lite }} class="collapsed"{{ end }}{{ if $brief }} id="{{ $id }}" data-shade data-collapsible data-rows-collapsible{{ end }}{{ if $lite }} id="inst-professors" data-collapsible{{ end }} data-tip-bad="{{ T "tip_rejected_where_public" }}" data-tip-trivial="{{ T "tip_rate_trivial" }}"{{ if $ent }} data-tip-ent-na="{{ T "tip_entropy_na" (dict "Min" 4) }}"{{ end }}>
 	<thead>
 	<tr>
 		{{- if $rank }}<th rowspan="2" class="pin0 rank" data-nosort>#</th>{{ end }}
 		<th rowspan="2" class="l pin1">{{ T "th_professor" }}</th>
 		<th rowspan="2" class="l pin2">{{ T "th_institution" }}</th>
-		{{- if not $compact }}
-		<th colspan="3">ICLR</th>
-		<th colspan="{{ sub (len hugo.Data.meta.venues) 1 }}">{{ T "th_accepted_at" }}</th>
-		{{- end }}
-		{{- if and $compact $areas }}
+		{{- if $areas }}
 		<th colspan="{{ len hugo.Data.meta.venue_groups }}"{{ if $brief }} data-extra{{ end }}>{{ T "th_accepted_at" }}</th>
 		{{- end }}
-		{{- if $period }}
 		<th colspan="{{ add 5 (cond $avg 1 0) (cond $ent 1 0) }}" class="period"><button type="button" class="period-toggle" aria-pressed="false" data-alt="{{ T "th_last_year" }}" data-alt-title="{{ T "tip_period_total" }}" title="{{ T "tip_period_recent" (dict "From" $from) }}">{{ T "th_total" }}</button></th>
-		{{- else }}
-		<th colspan="6">{{ T "th_total" }}</th>
-		{{- end }}
 		<th rowspan="2" class="ws"{{ if or $brief $lite }} data-extra{{ end }} title="{{ T "tip_workshop" }}">{{ T "th_workshop" }}</th>
 		{{- if not $brief }}
 		<th colspan="2"{{ if $lite }} data-extra{{ end }} title="{{ T "tip_own_institution" }}">{{ T "th_own_institution" }}</th>
@@ -32,13 +21,7 @@
 		<th colspan="3"{{ if $lite }} data-extra{{ end }} title="{{ T "tip_scholar" }}">Google Scholar</th>
 	</tr>
 	<tr>
-		{{- if not $compact }}
-		<th>{{ T "th_submitted" }}</th>
-		<th class="good">{{ T "th_accepted" }}</th>
-		<th class="bad" title="{{ T "tip_rejected" }}">{{ T "th_rejected" }}</th>
-		{{- range after 1 hugo.Data.meta.venues }}<th>{{ .name }}</th>{{ end }}
-		{{- end }}
-		{{- if and $compact $areas }}
+		{{- if $areas }}
 		{{ partial "group-heads.html" (dict "extra" $brief) }}
 		{{- end }}
 		<th class="score"{{ if $podium }} data-podium{{ end }} title="{{ T "tip_score" }}">{{ T "th_score" }}</th>
@@ -46,7 +29,6 @@
 		{{- if $avg }}<th class="avg" title="{{ T "tip_avg_review" (dict "Year" hugo.Data.meta.last_year) }}">{{ T "th_avg_review" }}</th>{{ end }}
 		<th class="good">{{ T "th_accepted" }}</th>
 		<th class="bad" title="{{ T "tip_rejected_total" }}">{{ T "th_rejected" }}</th>
-		{{- if not $period }}<th class="est" title="{{ T "tip_rejected_est" }}">{{ T "th_rejected_est" }}</th>{{ end }}
 		<th class="sub"{{ if not $avg }} title="{{ T "tip_submitted_est" }}"{{ end }}>{{ if $avg }}{{ T "th_submitted" }}{{ else }}{{ T "th_submitted_est_col" }}{{ end }}</th>
 		<th class="rate"{{ if not $avg }} title="{{ T "tip_rate_est" }}"{{ end }}>{{ if $avg }}{{ T "th_rate" }}{{ else }}{{ T "th_rate_est" }}{{ end }}</th>
 		{{- if not $brief }}
@@ -68,7 +50,6 @@
 	<tbody>
 	{{- range $n, $_ := $rows }}
 	{{- $p := . }}
-	{{- $iclr := .venues.iclr }}
 	{{- $r := .recent }}
 	<tr{{ if and $brief (eq (int .accepted) 0) }} class="more-row"{{ end }}{{ if $brief }} data-alt-more="{{ eq (int $r.accepted) 0 }}"{{ end }}{{ if and $avg (eq (add (int $r.accepted) (int $r.rejected)) 0) }} data-recent-empty{{ end }}>
 		{{- if $rank }}<td class="pin0 rank">{{ if $podium }}<span class="cup"></span>{{ end }}<span class="n">{{ add $n 1 }}</span></td>{{ end }}
@@ -76,41 +57,10 @@
 			{{- if and $brief $marks (gt .score 0.0) }}{{ partial "rank-mark.html" (dict "before" .rank_before "change" .rank_change "cls" "rk-all") }}{{ end }}
 			{{- if and $brief $marks (gt (float .recent.score) 0.0) }}{{ partial "rank-mark.html" (dict "before" .rank_before_recent "change" .rank_change_recent "cls" "rk-recent") }}{{ end }}</td>
 		<td class="l pin2"><a href="{{ printf "universities/%s/" .institution_slug | relLangURL }}">{{ .institution_short }}</a></td>
-		{{- if not $compact }}
-		{{- if .iclr_complete }}
-		{{ partial "num.html" $iclr.submitted }}
-		{{ partial "acc.html" (merge $iclr (dict "cls" "good")) }}
-		{{ partial "numc.html" (dict "v" $iclr.not_accepted "cls" "bad") }}
-		{{- else }}
-		<td class="na">&ndash;</td>
-		{{ partial "acc.html" (merge $iclr (dict "cls" "good")) }}
-		<td class="na">&ndash;</td>
-		{{- end }}
-		{{- range after 1 hugo.Data.meta.venue_keys }}
-		{{ partial "acc.html" (index $p.venues .) }}
-		{{- end }}
-		{{- end }}
-		{{- if and $compact $areas }}
+		{{- if $areas }}
 		{{ partial "group-cells.html" .venues }}
 		{{- end }}
-		{{- if $period }}
 		{{ partial "recent-cells.html" (dict "p" . "r" $r "avg" $avg "ent" $ent) }}
-		{{- else }}
-		<td class="score">{{ printf "%.2f" .score }}</td>
-		<td class="total good">{{ .official }}{{ if gt (int .own_page) 0 }} <span class="own" title="{{ T "own_page_more" (dict "Count" .own_page) }}">+{{ .own_page }}</span>{{ end }}</td>
-		{{ partial "rejected-total.html" .venues }}
-		{{- if eq .rejected_estimated nil }}
-		{{- if not $brief }}<td class="na est">&ndash;</td>{{ end }}
-		<td class="na sub">&ndash;</td>
-		<td class="na rate">&ndash;</td>
-		{{- else }}
-		{{ partial "numc.html" (dict "v" .rejected_estimated "cls" "total est") }}
-		{{ partial "numc.html" (dict "v" (add (int .accepted) (int .rejected_estimated)) "cls" "total sub") }}
-		{{- if eq .acceptance_rate nil }}<td class="na rate">&ndash;</td>
-		{{- else if ne .projection.basis "own" }}<td class="rate trivial" data-last title="{{ T "tip_rate_trivial" }}">{{ .acceptance_rate }}%</td>
-		{{- else }}<td class="rate">{{ .acceptance_rate }}%</td>{{ end }}
-		{{- end }}
-		{{- end }}
 		{{ partial "num.html" (len (.workshop_papers | default slice)) }}
 		{{- if $brief }}
 		{{- else if eq (int .accepted) 0 }}

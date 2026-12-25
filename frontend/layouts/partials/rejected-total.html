@@ -1,2 +1,0 @@
-{{- $r := 0 }}{{ range . }}{{ $r = add $r (int .not_accepted) }}{{ end -}}
-<td class="total bad{{ if eq $r 0 }} zero{{ end }}" title="{{ T "tip_rejected_where_public" }}">{{ $r }}</td>
